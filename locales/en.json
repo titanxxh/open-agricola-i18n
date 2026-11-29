@@ -1652,7 +1652,8 @@
       "woodPlaced": "{count} wood placed",
       "foodCount": "{count} food",
       "cards": "{count} cards",
-      "borrowedVegetables": "Vegetables owed: {count}"
+      "borrowedVegetables": "Vegetables owed: {count}",
+      "stable": "{count} stable on this card"
     },
     "preferences": {
       "autoResolveReactions": "Resolve same-timing effects that need no choice automatically",

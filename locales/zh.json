@@ -1652,7 +1652,8 @@
       "woodPlaced": "已放 {count} 木材",
       "foodCount": "{count} 食物",
       "cards": "{count} 张牌",
-      "borrowedVegetables": "待归还蔬菜 {count} 份"
+      "borrowedVegetables": "待归还蔬菜 {count} 份",
+      "stable": "此卡上有 {count} 个马厩"
     },
     "preferences": {
       "autoResolveReactions": "自动结算无需选择的同时机效果",
@@ -7652,7 +7653,7 @@
     },
     "CWM110_StorageShed": {
       "name": "工具间",
-      "description": "将你已建造的1个马厩放到此卡上，你不能再建造此马厩。每当你打出次要发展卡前，你可以获得1个任意建筑资源",
+      "description": "将你已建造的 1 个<STABLE>移到此卡上（之后不能再建造它）。每当你打出次要发展卡时，在支付费用前从公共供应区拿取 1 个任意建筑资源。",
       "rules": "",
       "prerequisite": "马厩×1"
     },
@@ -12436,7 +12437,7 @@
     },
     "CWM017_Engineer": {
       "name": "工程师",
-      "description": "每当你打出1张发展卡前，你获得1份食物。如果这张印在该发展卡上的费用包含至少1石头，则改为2份食物。",
+      "description": "每当你打出发展卡时，在支付费用前获得 1 <FOOD>；如果该发展卡印有<STONE>费用，改为获得 2 <FOOD>。",
       "rules": "",
       "prerequisite": ""
     },
