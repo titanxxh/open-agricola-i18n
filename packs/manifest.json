@@ -10,8 +10,8 @@
         "sha256": "f085a4797912b633d1ce7be189de1d65824299ba6c583a515e4dfc44d67473e3"
       },
       "cards": {
-        "file": "en-cards.13ad1080fc6fab2d.json",
-        "sha256": "13ad1080fc6fab2da177a927b4d872e77f16a7f118e17ebf38eaf429089f5edf"
+        "file": "en-cards.fba864ee226f974c.json",
+        "sha256": "fba864ee226f974c945e70d84888f0a54f060aec6e4e3a1e76a23e49f0441b36"
       },
       "sourceSha256": "d0723dac1d25d5c4b2f89eb47ea2ed975eaa3bca664b87b3340b1e19b0fa4e68"
     },
@@ -23,10 +23,10 @@
         "sha256": "f0fcbf071e0e20634717d6727d67794595f435e7b63e516534ef4a3c6f570e78"
       },
       "cards": {
-        "file": "zh-cards.543eac3f57c9a248.json",
-        "sha256": "543eac3f57c9a248a4efda49c6df196a3632f1f347f876d0220c66ad4f7c56e1"
+        "file": "zh-cards.01e2860838438614.json",
+        "sha256": "01e286083843861411b229b608d0d4bff5c193654df2ee6fc28261508b7699bd"
       },
-      "sourceSha256": "62c94861dacddcef311afe4fae3afcdcccfcfdb952127946c11cbe02f76c806c"
+      "sourceSha256": "a9669e997421763ffb540ab61f09bf4ed8cfdf350d80d1f5c8886361f5fff308"
     }
   ]
 }
