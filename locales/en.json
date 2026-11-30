@@ -583,6 +583,11 @@
     "interactionPlaceFarmerExtra": "Place an additional worker on an action space",
     "interactionActionOrReplace": "{action} or replace",
     "interactionUseCard": "Use {card}",
+    "pledgeImprovementOption": "Pledge {card}: {vp} <SCORE> for {food} <FOOD>",
+    "pledgedImprovement": {
+      "badge": "Pledged",
+      "tooltip": "Pledged by {card}: its printed points score 0 and it cannot be returned or removed"
+    },
     "interactionStockProtectorPlace": "{card:B094_StockProtector}: Place another worker?",
     "interactionLazySowmanPlace": "{card:A094_LazySowman}: Place a worker instead of sowing?",
     "interactionFreshmanOccupation": "{card:A097_Freshman}: Play an occupation for free?",
@@ -1434,6 +1439,7 @@
       "cardResources": "Card resources: {card} {sign} {resources}",
       "cardSwapped": "Card swapped: {from} -> {to}",
       "cardReturned": "Card returned: {card}",
+      "cardPledged": "Improvement pledged: {card}",
       "fencesUpdated": "Farm fences updated"
     },
     "wechatCommunity": {
@@ -2101,6 +2107,9 @@
       },
       "return-card-to-board": {
         "name": "Return card"
+      },
+      "pledge-improvement": {
+        "name": "Pledge improvement"
       },
       "set-flag": {
         "name": "Mark card effect"
@@ -3900,6 +3909,7 @@
     "cardResourcePairsStored": "{player} stores {pairs} on {cardId}",
     "cardSwappedWithBoard": "{player} swaps {fromCardId} with {toCardId}",
     "cardReturnedToBoard": "{player} returns {cardId} to the board",
+    "cardPledged": "{player} pledges {cardId} with {sourceCardId}",
     "cardDestroyed": "{player} removes {cardId}",
     "cardPassed": "{fromPlayer} passes {cardId} to {toPlayer}",
     "farmCropAdded": "{player} adds {crops}",
