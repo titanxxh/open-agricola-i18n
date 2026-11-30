@@ -7497,7 +7497,7 @@
     },
     "CWM084_FriendlyPastures": {
       "name": "友谊牧场",
-      "description": "你每个有马厩的圈地能饲养不同种类的动物。(不改变原有饲养空间)",
+      "description": "你有<STABLE>的圈地可以饲养 2 种不同的动物。（此牌不改变你圈地的容量。）",
       "rules": "",
       "prerequisite": ""
     },
