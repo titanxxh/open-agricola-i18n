@@ -10361,7 +10361,7 @@
     },
     "CFL052_Scribbler": {
       "name": "三流作家",
-      "description": "每当其他玩家使用__space:day-laborer|打零工__行动格，你和该玩家各额外获得 1 <FOOD>。每轮工作阶段结束时，如果本轮无人使用__space:day-laborer|打零工__，从公共供应取 1 <FOOD> 放在此牌上。打出职业牌时，你可以用此牌上的<FOOD>支付费用。游戏结束时，此牌上有 4／6／8／10 个或更多<FOOD>，分别获得 1／2／3／4 奖励<SCORE>。",
+      "description": "每当其他玩家使用__space:day-laborer|打零工__行动格，你和该玩家各额外获得 1 <FOOD>。每轮结束时，如果本轮无人使用__space:day-laborer|打零工__，从公共供应取 1 <FOOD> 放在此牌上。打出职业牌时，你可以用此牌上的<FOOD>支付费用。游戏结束时，此牌上有 4／6／8／10 个或更多<FOOD>，分别获得 1／2／3／4 奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },

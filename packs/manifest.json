@@ -23,10 +23,10 @@
         "sha256": "a1e808e0c5423cb23496ecea1ff3de829e47e101283b8c82fdec6b3c057a9044"
       },
       "cards": {
-        "file": "zh-cards.02f5cd81777febe3.json",
-        "sha256": "02f5cd81777febe39550c505a04b5821a0742528e4a537d86744c1bca90ee5a4"
+        "file": "zh-cards.adc67e73144a853b.json",
+        "sha256": "adc67e73144a853b2f6861c67d172723b53134ad1f46c93eefb6077e3d9ac878"
       },
-      "sourceSha256": "08dc3e40d54cd16c8d8cb88f8084a6f1439afdeceb6dd8999362af1eb78703ee"
+      "sourceSha256": "fcdfd9ca9d6c45d5121cc376bbd19729f00ea72bd094b1916fd6d42f1ed093b0"
     }
   ]
 }
