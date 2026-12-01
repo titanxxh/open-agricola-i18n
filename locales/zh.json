@@ -262,6 +262,9 @@
         "markSpaces": {
           "prompt": "选择要为多少个未使用农场格支付食物"
         }
+      },
+      "CFL025_Cockaigne": {
+        "stayHome": "本轮不派遣任何家庭成员或食客，获得 7 奖励分？"
       }
     },
     "defaultPlayerName": "玩家 {number}",
@@ -5418,9 +5421,9 @@
     },
     "CFL025_Cockaigne": {
       "name": "安乐乡",
-      "description": "限1次：如果你有1食物+1小麦+1蔬菜+1羊+1猪+1石头，你可以选择在本回合不放置任何家庭成员并获得7分",
+      "description": "每局限一次。如果你的个人供应区至少有 1 <FOOD>、1 <GRAIN> 和 1 <VEGETABLE>，且农场里至少有 1 <SHEEP> 和 1 <PIG>，你可以选择本轮不派遣任何家庭成员或食客，获得 7 奖励<SCORE>。",
       "rules": "",
-      "prerequisite": "职业≤1"
+      "prerequisite": "至多 1 个职业"
     },
     "CFL026_SpeculoosBakery": {
       "name": "焦糖饼干店",
@@ -10358,7 +10361,7 @@
     },
     "CFL052_Scribbler": {
       "name": "三流作家",
-      "description": "每当其他玩家使用临时工行动格时，你和他各额外获得1份食物。每个工作阶段结束时，如果无人使用临时工，从游戏供应区放置1份食物到此卡上，你打职业卡可以花费此卡上的食物(包括情圣花费等)。游戏结束时，此卡上如果有4/6/8/10+份食物，你获得1/2/3/4分。",
+      "description": "每当其他玩家使用__space:day-laborer|打零工__行动格，你和该玩家各额外获得 1 <FOOD>。每轮工作阶段结束时，如果本轮无人使用__space:day-laborer|打零工__，从公共供应取 1 <FOOD> 放在此牌上。打出职业牌时，你可以用此牌上的<FOOD>支付费用。游戏结束时，此牌上有 4／6／8／10 个或更多<FOOD>，分别获得 1／2／3／4 奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },

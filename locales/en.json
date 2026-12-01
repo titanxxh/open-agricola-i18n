@@ -262,6 +262,9 @@
         "markSpaces": {
           "prompt": "Choose how many food to pay for unused farmyard spaces"
         }
+      },
+      "CFL025_Cockaigne": {
+        "stayHome": "Place no people this round to gain 7 bonus points?"
       }
     },
     "defaultPlayerName": "Player {number}",
@@ -3147,6 +3150,12 @@
       "description": "At the end of the game, you receive 1 negative <SCORE> for each card in your hand. (Cards must be played and cannot be discarded.)",
       "rules": "",
       "prerequisite": "No Occupations"
+    },
+    "CFL025_Cockaigne": {
+      "name": "Cockaigne",
+      "description": "Once during the game, when you have at least 1 <FOOD>, 1 <GRAIN>, and 1 <VEGETABLE> in your personal supply and 1 <SHEEP> and 1 <PIG> on your farmyard, you may choose not to place any people in a round and instead receive 7 bonus <SCORE>.",
+      "rules": "",
+      "prerequisite": "At most 1 Occupation"
     }
   },
   "occupations": {
@@ -3845,6 +3854,12 @@
     "CFL034_FranciscanMonk": {
       "name": "Franciscan Monk",
       "description": "When you play this card, you receive 1 <GRAIN>. You may immediately discard a begging card. At any time, you may exchange 1 minor improvement from your hand for 1 new occupation taken randomly from the deck.",
+      "rules": "",
+      "prerequisite": ""
+    },
+    "CFL052_Scribbler": {
+      "name": "Scribbler",
+      "description": "Whenever another player uses __space:day-laborer|Day Laborer__, you both receive 1 additional <FOOD>. In each round that __space:day-laborer|Day Laborer__ is not used, add 1 <FOOD> from the general supply to this card. Whenever you play an Occupation, you may pay any costs using <FOOD> from this card. At the end of the game, you receive 1/2/3/4 bonus <SCORE> for 4/6/8/10+ <FOOD> on this card.",
       "rules": "",
       "prerequisite": ""
     }
