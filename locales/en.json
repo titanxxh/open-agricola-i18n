@@ -41,6 +41,10 @@
     }
   },
   "ui": {
+    "outcomeRehearsalStart": "Rehearse all outcomes",
+    "outcomeRehearsalProgress": "{position}/{total}: Suppose you draw {candidate}",
+    "outcomeRehearsalAbandon": "Abandon rehearsal",
+    "outcomeRehearsalFailed": "The rehearsal for {candidate} failed.",
     "guest": {
       "dispatch": "Dispatch Guest ({card})",
       "marker": "{player}'s Guest ({card})",
