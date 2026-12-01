@@ -46,7 +46,12 @@ describe('classic translation sources', () => {
     expect(cards(chinese)).toHaveLength(1010)
     expect(cards(deferred)).toHaveLength(14)
     expect(new Set([...cards(chinese), ...cards(deferred)]).size).toBe(1024)
-    expect(cards(english).sort()).toEqual(['CE203_Shepherd', 'CI097_Slaughterhouse'])
+    expect(cards(english).sort()).toEqual([
+      'CE203_Shepherd',
+      'CFL016_JannekenPis',
+      'CFL017_BobbinTable',
+      'CI097_Slaughterhouse',
+    ])
     const en = compileLanguagePack('en', english, english, {}).messages
     const zh = compileLanguagePack('zh', chinese, english, {}).messages
     for (const id of cards(deferred)) {
