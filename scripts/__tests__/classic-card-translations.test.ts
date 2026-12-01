@@ -54,6 +54,8 @@ describe('classic translation sources', () => {
       'CFL025_Cockaigne',
       'CFL034_FranciscanMonk',
       'CFL052_Scribbler',
+      'CFL055_Recluse',
+      'CFL056_FlemishPatriot',
       'CI097_Slaughterhouse',
     ])
     const en = compileLanguagePack('en', english, english, {}).messages
