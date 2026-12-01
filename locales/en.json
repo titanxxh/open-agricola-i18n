@@ -3862,6 +3862,18 @@
       "description": "Whenever another player uses __space:day-laborer|Day Laborer__, you both receive 1 additional <FOOD>. In each round that __space:day-laborer|Day Laborer__ is not used, add 1 <FOOD> from the general supply to this card. Whenever you play an Occupation, you may pay any costs using <FOOD> from this card. At the end of the game, you receive 1/2/3/4 bonus <SCORE> for 4/6/8/10+ <FOOD> on this card.",
       "rules": "",
       "prerequisite": ""
+    },
+    "CFL055_Recluse": {
+      "name": "Recluse",
+      "description": "At the end of a Work phase, if one or more of your people are the only people in a column of the board, you receive 1 <FOOD>. You can receive at most 1 <FOOD> from this card each round.",
+      "rules": "The round 12 and 13 spaces form a column on the classic board. On the revised board used in Open Agricola, they are in different columns.",
+      "prerequisite": ""
+    },
+    "CFL056_FlemishPatriot": {
+      "name": "Flemish Patriot",
+      "description": "In each even-numbered round, you receive 1 <FOOD> after you use your first Action space. Then place 1 <FOOD> from the general supply on each unoccupied Action space in the same column. The next player to use each space receives its <FOOD>, even in a later round.",
+      "rules": "",
+      "prerequisite": ""
     }
   },
   "log": {
