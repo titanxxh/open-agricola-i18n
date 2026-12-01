@@ -51,7 +51,9 @@ describe('classic translation sources', () => {
       'CFL016_JannekenPis',
       'CFL017_BobbinTable',
       'CFL019_LanternWonder',
+      'CFL025_Cockaigne',
       'CFL034_FranciscanMonk',
+      'CFL052_Scribbler',
       'CI097_Slaughterhouse',
     ])
     const en = compileLanguagePack('en', english, english, {}).messages
