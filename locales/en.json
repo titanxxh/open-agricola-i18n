@@ -263,6 +263,9 @@
           "prompt": "Choose how many food to pay for unused farmyard spaces"
         }
       },
+      "CFL008_WoodenDraisine": {
+        "leaveTwo": "Choose which 2 goods to leave on this space."
+      },
       "CFL025_Cockaigne": {
         "stayHome": "Place no people this round to gain 7 bonus points?"
       }
@@ -3131,6 +3134,12 @@
       "name": "Slaughterhouse",
       "description": "Whenever another player converts at least 1 animal into <FOOD>, you receive 1 <FOOD>. During the feeding phase of each harvest, you feed after the other players.",
       "rules": "If both __Slaughterman__ and __Slaughterhouse__ are in play, their owners feed in their normal relative turn order.",
+      "prerequisite": ""
+    },
+    "CFL008_WoodenDraisine": {
+      "name": "Wooden Draisine",
+      "description": "You can use 2 orthogonally adjacent accumulation spaces on the same game board with 1 person by placing the person between the spaces. (Afterward, both spaces count as occupied.) You must leave 2 of the goods on each space.",
+      "rules": "Food counts as a good.",
       "prerequisite": ""
     },
     "CFL016_JannekenPis": {

@@ -48,6 +48,7 @@ describe('classic translation sources', () => {
     expect(new Set([...cards(chinese), ...cards(deferred)]).size).toBe(1024)
     expect(cards(english).sort()).toEqual([
       'CE203_Shepherd',
+      'CFL008_WoodenDraisine',
       'CFL016_JannekenPis',
       'CFL017_BobbinTable',
       'CFL019_LanternWonder',
