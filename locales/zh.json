@@ -5402,10 +5402,10 @@
       "prerequisite": "见下文"
     },
     "CFL022_CornMaze": {
-      "name": "麦田迷宫",
-      "description": "每回合开始时，如果你有2×2布置的麦田，你获得1根木头+1捆芦苇。",
-      "rules": "",
-      "prerequisite": "麦田×2"
+      "name": "玉米迷宫",
+      "description": "每轮开始时，如果你的农场上有 4 块谷物田排成 2×2 的方阵，你获得 1 <WOOD> 和 1 <REED>。（若进行收获，不可跳过其中的田地阶段。）",
+      "rules": "若你进行收获，就必须进行田地阶段。你仍可用其他牌的效果跳过整场收获。",
+      "prerequisite": "2 块谷物田"
     },
     "CFL023_CarrotMuseum": {
       "name": "胡萝卜博物馆",
@@ -10397,8 +10397,8 @@
     },
     "CFL058_GoldWeigher": {
       "name": "称金人",
-      "description": "每当其他玩家打出至少价值2分的发展卡前，必须先支付你1份食物。注：价值2分指的是画在发展卡上的分数。不包括奖励分数。",
-      "rules": "",
+      "description": "其他玩家打出牌面分数至少为 2 <SCORE>（不含奖励<SCORE>）的改良牌时，必须先付给你 1 <FOOD>。",
+      "rules": "买家选择改良牌前，个人供应中须已有 1 <FOOD>，可以事先通过随时行动兑换。",
       "prerequisite": ""
     },
     "CFL059_PillarBiter": {
