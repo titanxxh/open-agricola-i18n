@@ -3151,6 +3151,12 @@
       "rules": "",
       "prerequisite": "No Occupations"
     },
+    "CFL022_CornMaze": {
+      "name": "Corn Maze",
+      "description": "At the start of each round, you receive 1 <WOOD> and 1 <REED> if you have 4 <GRAIN> <FIELD> arranged 2×2. (In the field phase of each harvest, you may not skip harvesting.)",
+      "rules": "If you take part in a harvest, you must carry out its field phase. You can still use an effect that lets you skip the entire harvest.",
+      "prerequisite": "2 grain fields"
+    },
     "CFL025_Cockaigne": {
       "name": "Cockaigne",
       "description": "Once during the game, when you have at least 1 <FOOD>, 1 <GRAIN>, and 1 <VEGETABLE> in your personal supply and 1 <SHEEP> and 1 <PIG> on your farmyard, you may choose not to place any people in a round and instead receive 7 bonus <SCORE>.",
@@ -3873,6 +3879,12 @@
       "name": "Flemish Patriot",
       "description": "In each even-numbered round, you receive 1 <FOOD> after you use your first Action space. Then place 1 <FOOD> from the general supply on each unoccupied Action space in the same column. The next player to use each space receives its <FOOD>, even in a later round.",
       "rules": "",
+      "prerequisite": ""
+    },
+    "CFL058_GoldWeigher": {
+      "name": "Gold Weigher",
+      "description": "Whenever another player plays an improvement with 2 or more printed <SCORE> (excluding bonus <SCORE>), they must first pay you 1 <FOOD>.",
+      "rules": "The buyer must have 1 <FOOD> in their supply before choosing the improvement. They may use an anytime conversion beforehand.",
       "prerequisite": ""
     }
   },
