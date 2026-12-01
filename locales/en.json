@@ -370,6 +370,7 @@
     "snakeOpeningSecondPlacement": "2nd placement",
     "confirmNextPlayer": "Action completed. Confirm switch to next player.",
     "confirmPlayerSwitch": "Confirm switch",
+    "confirmPlayerSwitchUnpayable": "You can't pay for your mandatory follow-up yet. After you confirm, {player} chooses. If you still can't pay, the game returns to before this step.",
     "interactionConfirmNext": "Action completed. Confirm switch to next player.",
     "interactionChooseOne": "Please choose an option",
     "interactionNextPlayer": "Next player: {player}",

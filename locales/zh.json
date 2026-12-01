@@ -370,6 +370,7 @@
     "snakeOpeningSecondPlacement": "第二次放置",
     "confirmNextPlayer": "玩家已完成行动，请确认切换到下一位玩家",
     "confirmPlayerSwitch": "确认切换",
+    "confirmPlayerSwitchUnpayable": "你的必做后续现在还付不起。确认后轮到 {player} 选择。如果之后仍付不起，对局会退回到你这一步之前。",
     "interactionConfirmNext": "玩家已完成行动，请确认切换到下一位玩家",
     "interactionChooseOne": "请选择一项执行",
     "interactionNextPlayer": "下一位玩家：{player}",
