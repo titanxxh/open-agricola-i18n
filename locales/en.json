@@ -3141,6 +3141,12 @@
       "description": "This card is an additional action space for you only. Each time you use it, you may use occupied action spaces until the next harvest begins.",
       "rules": "",
       "prerequisite": ""
+    },
+    "CFL019_LanternWonder": {
+      "name": "Lantern Wonder",
+      "description": "At the end of the game, you receive 1 negative <SCORE> for each card in your hand. (Cards must be played and cannot be discarded.)",
+      "rules": "",
+      "prerequisite": "No Occupations"
     }
   },
   "occupations": {
@@ -3833,6 +3839,12 @@
     "CE203_Shepherd": {
       "name": "Shepherd",
       "description": "During each breeding phase, if you have at least 4 <SHEEP>, your <SHEEP> produce 2 offspring instead of 1, as long as you have room for them.",
+      "rules": "",
+      "prerequisite": ""
+    },
+    "CFL034_FranciscanMonk": {
+      "name": "Franciscan Monk",
+      "description": "When you play this card, you receive 1 <GRAIN>. You may immediately discard a begging card. At any time, you may exchange 1 minor improvement from your hand for 1 new occupation taken randomly from the deck.",
       "rules": "",
       "prerequisite": ""
     }
@@ -4717,6 +4729,9 @@
     "CFL013_GiftTable": {
       "buy": "Buy the top good",
       "exchange": "Exchange the gift sheep for 2 food"
+    },
+    "CFL034_FranciscanMonk": {
+      "exchange": "Exchange a minor improvement for an occupation"
     },
     "CFL036_VegetableSeller": {
       "borrow": "Borrow a vegetable for 2 food",

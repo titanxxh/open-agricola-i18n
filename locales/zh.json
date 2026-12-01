@@ -5382,9 +5382,9 @@
     },
     "CFL019_LanternWonder": {
       "name": "灯笼奇观",
-      "description": "游戏结束时，你手中每剩1张卡牌便扣1分。无论如何，你都不能弃除手中的卡牌了。若你已通过某种方式弃除过卡牌，则不能打出此卡。",
+      "description": "游戏结束时，每剩 1 张手牌扣 1 <SCORE>。手牌只能打出，不能弃掉。",
       "rules": "",
-      "prerequisite": "职业=0"
+      "prerequisite": "当前没有职业"
     },
     "CFL020_LoveGarden": {
       "name": "爱情花园",
@@ -10250,7 +10250,7 @@
     },
     "CFL034_FranciscanMonk": {
       "name": "方济会修士",
-      "description": "打出此卡时，获得1份小麦，并且可以弃掉1张乞讨卡。任意时刻，你可以弃掉手牌中的1张次要发展卡，然后从牌库中随机抽取1张职业卡加入手牌。",
+      "description": "打出此牌时，获得 1 <GRAIN>，并可立即弃掉 1 张乞讨卡。你可以随时弃掉手中的 1 张小改良，从职业牌堆随机抽 1 张职业牌。",
       "rules": "",
       "prerequisite": ""
     },
@@ -13631,6 +13631,9 @@
     "CFL013_GiftTable": {
       "buy": "购买最上面的物品",
       "exchange": "将礼品羊换成 2 份食物"
+    },
+    "CFL034_FranciscanMonk": {
+      "exchange": "用一张小改良换一张职业"
     },
     "CFL036_VegetableSeller": {
       "borrow": "借 1 份蔬菜换 2 份食物",
