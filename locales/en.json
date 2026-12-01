@@ -3129,6 +3129,18 @@
       "description": "Whenever another player converts at least 1 animal into <FOOD>, you receive 1 <FOOD>. During the feeding phase of each harvest, you feed after the other players.",
       "rules": "If both __Slaughterman__ and __Slaughterhouse__ are in play, their owners feed in their normal relative turn order.",
       "prerequisite": ""
+    },
+    "CFL016_JannekenPis": {
+      "name": "Jeanneke-Pis",
+      "description": "Each __Well__ you have is an additional action space for you only. Whenever you use a Well this way, activate its effect again. A Well is a card whose English name ends with the word \"Well\".",
+      "rules": "When you use __Backyard Well__ this way, place 1 <FOOD> on each of the next 3 round spaces. The <STONE> stays in the supply. If you have yet to use the Well’s once-per-game ability, it remains available.",
+      "prerequisite": "Have a Well"
+    },
+    "CFL017_BobbinTable": {
+      "name": "Bobbin Table",
+      "description": "This card is an additional action space for you only. Each time you use it, you may use occupied action spaces until the next harvest begins.",
+      "rules": "",
+      "prerequisite": ""
     }
   },
   "occupations": {
