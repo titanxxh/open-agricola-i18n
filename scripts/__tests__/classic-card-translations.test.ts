@@ -50,6 +50,8 @@ describe('classic translation sources', () => {
       'CE203_Shepherd',
       'CFL016_JannekenPis',
       'CFL017_BobbinTable',
+      'CFL019_LanternWonder',
+      'CFL034_FranciscanMonk',
       'CI097_Slaughterhouse',
     ])
     const en = compileLanguagePack('en', english, english, {}).messages
