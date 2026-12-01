@@ -44,7 +44,7 @@
     "outcomeRehearsalStart": "演练所有结果",
     "outcomeRehearsalProgress": "{position}/{total}：假设抽到 {candidate}",
     "outcomeRehearsalAbandon": "放弃演练",
-    "outcomeRehearsalFailed": "假设抽到 {candidate} 时，演练失败。",
+    "outcomeRehearsalFailed": "假设抽到 {candidate} 时，必选后续无法确定完成。",
     "guest": {
       "dispatch": "派遣食客（{card}）",
       "marker": "{player}的食客（{card}）",

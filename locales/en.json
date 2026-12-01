@@ -44,7 +44,7 @@
     "outcomeRehearsalStart": "Rehearse all outcomes",
     "outcomeRehearsalProgress": "{position}/{total}: Suppose you draw {candidate}",
     "outcomeRehearsalAbandon": "Abandon rehearsal",
-    "outcomeRehearsalFailed": "The rehearsal for {candidate} failed.",
+    "outcomeRehearsalFailed": "Suppose you draw {candidate}: the mandatory follow-up can't be guaranteed.",
     "guest": {
       "dispatch": "Dispatch Guest ({card})",
       "marker": "{player}'s Guest ({card})",
