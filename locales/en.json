@@ -3935,6 +3935,7 @@
     "familyGrowthFail": "{player} failed to grow family (not enough rooms)",
     "familyFull": "{player} failed to grow family (all workers already active)",
     "takeAction": "{player} takes {action}",
+    "workerRecalledHome": "{player} brings a person home from {fromSpace}",
     "workerMovedToCard": "{player} moves a person from {fromSpace} to {cardId}",
     "cardPersonPlaced": "{player} places a person on {cardId} (placement {placementOrdinal} this round)",
     "placeFarmer": "{player} places a farmer: {action}",
