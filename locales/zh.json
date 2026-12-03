@@ -12795,6 +12795,7 @@
     "familyGrowthFail": "{player} 家庭增长失败（房间不足）",
     "familyFull": "{player} 家庭增长失败（所有工人已激活）",
     "takeAction": "{player} 选择 {action}",
+    "workerMovedToCard": "{player} 将一名工人从「{fromSpace}」移到了「{cardId}」上",
     "cardPersonPlaced": "{player} 将本轮第 {placementOrdinal} 名工人放到了「{cardId}」上",
     "placeFarmer": "{player} 放置工人：{action}",
     "action": "{player} 执行 {action}",
