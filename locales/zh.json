@@ -41,6 +41,7 @@
     }
   },
   "ui": {
+    "outcomeRehearsalLog": "演练日志（仅自己可见）",
     "outcomeRehearsalStart": "演练所有结果",
     "outcomeRehearsalOffer": "请先演练每种抽牌结果。",
     "outcomeRehearsalOfferWithAction": "这次行动必须完成{action}。请先演练每种抽牌结果。",

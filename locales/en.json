@@ -41,6 +41,7 @@
     }
   },
   "ui": {
+    "outcomeRehearsalLog": "Rehearsal log (only you)",
     "outcomeRehearsalStart": "Rehearse all outcomes",
     "outcomeRehearsalOffer": "Rehearse each possible draw before drawing a card.",
     "outcomeRehearsalOfferWithAction": "You must complete {action}. Rehearse each possible draw first.",
