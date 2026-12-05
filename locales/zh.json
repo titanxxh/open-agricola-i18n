@@ -49,6 +49,7 @@
     "outcomeRehearsalPassed": "已满足必做行动要求。",
     "outcomeRehearsalPassedWithAction": "已满足{action}要求。",
     "outcomeRehearsalNext": "进入下一项演练",
+    "outcomeRehearsalFinish": "完成演练并抽牌",
     "outcomeRehearsalAbandon": "放弃演练",
     "outcomeRehearsalFailed": "假设抽到 {candidate} 时，必选后续无法确定完成。",
     "outcomeRehearsalFailedWithAction": "假设抽到 {candidate}，这次演练未能完成{action}。",
