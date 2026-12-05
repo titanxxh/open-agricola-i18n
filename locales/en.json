@@ -49,6 +49,7 @@
     "outcomeRehearsalPassed": "The mandatory follow-up is guaranteed.",
     "outcomeRehearsalPassedWithAction": "The requirements for {action} are met.",
     "outcomeRehearsalNext": "Start next rehearsal",
+    "outcomeRehearsalFinish": "Finish rehearsal and draw",
     "outcomeRehearsalAbandon": "Abandon rehearsal",
     "outcomeRehearsalFailed": "Suppose you draw {candidate}: the mandatory follow-up can't be guaranteed.",
     "outcomeRehearsalFailedWithAction": "With {candidate}, the rehearsal could not complete {action}.",
