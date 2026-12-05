@@ -42,9 +42,13 @@
   },
   "ui": {
     "outcomeRehearsalStart": "演练所有结果",
+    "outcomeRehearsalOffer": "请先演练每种抽牌结果。",
+    "outcomeRehearsalOfferWithAction": "这次行动必须完成{action}。请先演练每种抽牌结果。",
     "outcomeRehearsalProgress": "{position}/{total}：假设抽到 {candidate}",
     "outcomeRehearsalAbandon": "放弃演练",
     "outcomeRehearsalFailed": "假设抽到 {candidate} 时，必选后续无法确定完成。",
+    "outcomeRehearsalFailedWithAction": "假设抽到 {candidate}，这次演练未能完成{action}。",
+    "outcomeRehearsalRestored": "已回到演练前的选择。",
     "guest": {
       "dispatch": "派遣食客（{card}）",
       "marker": "{player}的食客（{card}）",

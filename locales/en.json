@@ -42,9 +42,13 @@
   },
   "ui": {
     "outcomeRehearsalStart": "Rehearse all outcomes",
+    "outcomeRehearsalOffer": "Rehearse each possible draw before drawing a card.",
+    "outcomeRehearsalOfferWithAction": "You must complete {action}. Rehearse each possible draw first.",
     "outcomeRehearsalProgress": "{position}/{total}: Suppose you draw {candidate}",
     "outcomeRehearsalAbandon": "Abandon rehearsal",
     "outcomeRehearsalFailed": "Suppose you draw {candidate}: the mandatory follow-up can't be guaranteed.",
+    "outcomeRehearsalFailedWithAction": "With {candidate}, the rehearsal could not complete {action}.",
+    "outcomeRehearsalRestored": "You are back at your previous choice.",
     "guest": {
       "dispatch": "Dispatch Guest ({card})",
       "marker": "{player}'s Guest ({card})",
