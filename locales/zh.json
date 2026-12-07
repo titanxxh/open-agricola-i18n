@@ -735,6 +735,7 @@
     "devTargetHint": "↓ 以下操作针对该玩家",
     "cardCopy": "复制ID",
     "cardCopied": "已复制!",
+    "cardCopyFailed": "复制失败，请选中 ID 手动复制。",
     "cardDetails": "卡牌详情",
     "cardPlay": "打出此牌",
     "showMajorImprovements": "展开主要改良（{count}）",

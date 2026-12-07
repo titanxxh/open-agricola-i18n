@@ -735,6 +735,7 @@
     "devTargetHint": "↓ Actions below target this player",
     "cardCopy": "Copy ID",
     "cardCopied": "Copied!",
+    "cardCopyFailed": "Copy failed. Select the ID and copy it manually.",
     "cardDetails": "Card details",
     "cardPlay": "Play this card",
     "showMajorImprovements": "Show major improvements ({count})",
