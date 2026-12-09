@@ -1658,6 +1658,9 @@
       "confirm": "在此农场建造"
     },
     "harvestRequirementsTitle": "下次收获 · 第{round}回合",
+    "harvestThisRound": "本回合收获",
+    "harvestInOneRound": "还有 1 回合收获",
+    "harvestInRounds": "还有 {remaining} 回合收获",
     "harvestRequirementsFood": "喂养需要{count}食物",
     "harvestRequirementsFuel": "供暖需要{count}燃料",
     "harvestRequirementsHint": "按当前家庭成员、房屋和已打出的卡牌计算。",

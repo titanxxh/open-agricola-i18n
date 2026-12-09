@@ -1658,6 +1658,9 @@
       "confirm": "Build on this farm"
     },
     "harvestRequirementsTitle": "Next harvest · Round {round}",
+    "harvestThisRound": "Harvest this round",
+    "harvestInOneRound": "Harvest in 1 round",
+    "harvestInRounds": "Harvest in {remaining} rounds",
     "harvestRequirementsFood": "Feeding requires {count} food",
     "harvestRequirementsFuel": "Heating requires {count} fuel",
     "harvestRequirementsHint": "Based on your current family, house and played cards.",
