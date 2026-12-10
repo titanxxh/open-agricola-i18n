@@ -1479,6 +1479,12 @@
       "unavailable": "群二维码暂不可用，请稍后重试。",
       "retry": "重试"
     },
+    "qqCommunity": {
+      "label": "QQ玩家群",
+      "title": "加入QQ玩家群",
+      "hint": "使用 QQ 扫描二维码，或搜索群号 669368437 加入玩家群。",
+      "imageAlt": "QQ玩家群二维码"
+    },
     "whatsNew": {
       "label": "更新内容",
       "unreadLabel": "更新内容（有新内容）",

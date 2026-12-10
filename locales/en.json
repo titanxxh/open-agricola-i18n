@@ -1479,6 +1479,12 @@
       "unavailable": "The group QR code is unavailable. Please try again later.",
       "retry": "Retry"
     },
+    "qqCommunity": {
+      "label": "QQ player group",
+      "title": "Join the QQ player group",
+      "hint": "Scan this QR code with QQ, or search group number 669368437.",
+      "imageAlt": "QQ player group QR code"
+    },
     "whatsNew": {
       "label": "What's new",
       "unreadLabel": "What's new (unread updates)",
