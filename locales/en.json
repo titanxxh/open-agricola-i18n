@@ -4765,7 +4765,8 @@
       "choice": "{card:B003_Moonshine}: Choose what to do with {card}",
       "choicePlay": "Play it",
       "choicePass": "Give to next player",
-      "choicePlayDisabled": "Not enough food"
+      "choicePlayDisabled": "Not enough food",
+      "choicePlayUnplayable": "This occupation cannot be played now"
     },
     "B157_Salter": {
       "pickAnimals": "Pick animals to salt (reserve must be empty)",

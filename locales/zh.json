@@ -13625,7 +13625,8 @@
       "choice": "{card:B003_Moonshine}：选择如何处理{card}",
       "choicePlay": "打出它",
       "choicePass": "传给下家",
-      "choicePlayDisabled": "食物不足"
+      "choicePlayDisabled": "食物不足",
+      "choicePlayUnplayable": "这张职业现在不能打出"
     },
     "B157_Salter": {
       "pickAnimals": "选择要盐渍的动物（手上动物需先安置）",
