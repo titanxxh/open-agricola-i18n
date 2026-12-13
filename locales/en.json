@@ -68,6 +68,14 @@
     "statusWaiting": "Waiting",
     "waitingForPlayerAction": "Waiting for {player} to act",
     "actionArea": "Action Spaces",
+    "boardStyle": {
+      "title": "Board style",
+      "meadow": "Meadow",
+      "valley": "Valley",
+      "ink": "Village",
+      "play": "Play board animations",
+      "pause": "Pause board animations"
+    },
     "enlargeActionBoard": "Enlarge action controls",
     "fitActionBoard": "Show full board",
     "expandSection": "expand",

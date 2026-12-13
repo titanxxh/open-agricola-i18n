@@ -68,6 +68,14 @@
     "statusWaiting": "等待行动",
     "waitingForPlayerAction": "等待{player}行动",
     "actionArea": "行动区",
+    "boardStyle": {
+      "title": "版图画风",
+      "meadow": "田园",
+      "valley": "河谷",
+      "ink": "村民",
+      "play": "播放版图动画",
+      "pause": "暂停版图动画"
+    },
     "enlargeActionBoard": "放大行动区",
     "fitActionBoard": "显示完整版图",
     "expandSection": "展开",
