@@ -73,8 +73,9 @@
       "meadow": "Meadow",
       "valley": "Valley",
       "ink": "Village",
-      "play": "Play board animations",
-      "pause": "Pause board animations"
+      "animations": "Board animations",
+      "on": "On",
+      "off": "Off"
     },
     "enlargeActionBoard": "Enlarge action controls",
     "fitActionBoard": "Show full board",
