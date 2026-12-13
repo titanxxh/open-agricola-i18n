@@ -73,8 +73,9 @@
       "meadow": "田园",
       "valley": "河谷",
       "ink": "村民",
-      "play": "播放版图动画",
-      "pause": "暂停版图动画"
+      "animations": "版图动画",
+      "on": "开",
+      "off": "关"
     },
     "enlargeActionBoard": "放大行动区",
     "fitActionBoard": "显示完整版图",
