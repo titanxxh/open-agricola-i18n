@@ -46,12 +46,12 @@
     "outcomeRehearsalOffer": "请先演练每种抽牌结果。",
     "outcomeRehearsalOfferWithAction": "这次行动必须完成{action}。请先演练每种抽牌结果。",
     "outcomeRehearsalProgress": "{position}/{total}：假设抽到 {candidate}",
-    "outcomeRehearsalPassed": "已满足必做行动要求。",
+    "outcomeRehearsalPassed": "必做后续已确保能完成。",
     "outcomeRehearsalPassedWithAction": "已满足{action}要求。",
     "outcomeRehearsalNext": "进入下一项演练",
     "outcomeRehearsalFinish": "完成演练并抽牌",
     "outcomeRehearsalAbandon": "放弃演练",
-    "outcomeRehearsalFailed": "假设抽到 {candidate} 时，必选后续无法确定完成。",
+    "outcomeRehearsalFailed": "假设抽到 {candidate} 时，必做后续无法确保完成。",
     "outcomeRehearsalFailedWithAction": "假设抽到 {candidate}，这次演练未能完成{action}。",
     "outcomeRehearsalRestored": "已回到演练前的选择。",
     "guest": {
@@ -72,7 +72,7 @@
       "title": "版图画风",
       "meadow": "田园",
       "valley": "河谷",
-      "ink": "村民",
+      "ink": "村庄",
       "animations": "版图动画",
       "on": "开",
       "off": "关"
@@ -1489,10 +1489,10 @@
       "retry": "重试"
     },
     "qqCommunity": {
-      "label": "QQ玩家群",
-      "title": "加入QQ玩家群",
+      "label": "QQ 玩家群",
+      "title": "加入 QQ 玩家群",
       "hint": "使用 QQ 扫描二维码，或搜索群号 669368437 加入玩家群。",
-      "imageAlt": "QQ玩家群二维码"
+      "imageAlt": "QQ 玩家群二维码"
     },
     "whatsNew": {
       "label": "更新内容",
@@ -5436,7 +5436,7 @@
       "prerequisite": "见下文"
     },
     "CFL022_CornMaze": {
-      "name": "玉米迷宫",
+      "name": "麦田迷宫",
       "description": "每轮开始时，如果你的农场上有 4 块谷物田排成 2×2 的方阵，你获得 1 <WOOD> 和 1 <REED>。（若进行收获，不可跳过其中的田地阶段。）",
       "rules": "若你进行收获，就必须进行田地阶段。你仍可用其他牌的效果跳过整场收获。",
       "prerequisite": "2 块谷物田"
@@ -12825,7 +12825,7 @@
     "takeAction": "{player} 选择 {action}",
     "workerRecalledHome": "{player} 将一名工人从「{fromSpace}」召回家中",
     "workerMovedToCard": "{player} 将一名工人从「{fromSpace}」移到了「{cardId}」上",
-    "cardPersonPlaced": "{player} 将本轮第 {placementOrdinal} 名工人放到了「{cardId}」上",
+    "cardPersonPlaced": "{player} 将一名工人放到了「{cardId}」上（本轮第 {placementOrdinal} 次放置）",
     "placeFarmer": "{player} 放置工人：{action}",
     "action": "{player} 执行 {action}",
     "actionDetail": "{player} 选择 {action}{detail}",
@@ -13635,7 +13635,7 @@
       "choicePlay": "打出它",
       "choicePass": "传给下家",
       "choicePlayDisabled": "食物不足",
-      "choicePlayUnplayable": "这张职业现在不能打出"
+      "choicePlayUnplayable": "这张职业牌现在不能打出"
     },
     "B157_Salter": {
       "pickAnimals": "选择要盐渍的动物（手上动物需先安置）",
@@ -13677,7 +13677,7 @@
       "exchange": "将礼品羊换成 2 份食物"
     },
     "CFL034_FranciscanMonk": {
-      "exchange": "用一张小改良换一张职业"
+      "exchange": "用一张小改良换一张职业牌"
     },
     "CFL036_VegetableSeller": {
       "borrow": "借 1 份蔬菜换 2 份食物",
