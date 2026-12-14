@@ -116,8 +116,8 @@
       "actionCard": {
         "winter": {
           "family": "家中无空房也可",
-          "harvestPrefix": "每次剩余收获 ",
-          "harvestSuffix": "，另得 "
+          "harvestPrefix": "支付：每个剩余收获 ",
+          "harvestSuffix": "，外加 "
         },
         "spring": {
           "breeding": "立即执行繁殖阶段",
