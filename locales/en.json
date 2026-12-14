@@ -2525,6 +2525,9 @@
       "name": "Calcium Fertilizers",
       "description": "Each time you use a __space:western-quarry,eastern-quarry|Quarry__ accumulation space, add 1 additional good of the respective type to each of your planted fields growing a single type of crop."
     },
+    "A073_AgriculturalFertilizers": {
+      "rules": "Plowing triggers this card only if you plow at least 2 fields in one action. The extra field from __Skimmer Plow__ counts together with the field from the action space. At the end of your turn, you may __Sow__ even on fields you plowed later that turn."
+    },
     "A074_StableTree": {
       "name": "Stable Tree",
       "description": "Each time you build 1 or more stables on your turn, place 1 <WOOD> on each of the next 3 round spaces. At the start of these rounds, you get the <WOOD>."
