@@ -19,14 +19,14 @@
       "id": "zh",
       "name": "简体中文",
       "core": {
-        "file": "zh.fd863331ed42a801.json",
-        "sha256": "fd863331ed42a80156a3ab35f51817c1637f4e58febd34d6f312f734a21c889b"
+        "file": "zh.731f463e0ea0f7f1.json",
+        "sha256": "731f463e0ea0f7f192801c79733755da9269ebea96efdde9d25517901daea816"
       },
       "cards": {
-        "file": "zh-cards.711863deb6afff6b.json",
-        "sha256": "711863deb6afff6b46725521e6a9c241fb4e89aa87619bc5f7ffb460f1d36704"
+        "file": "zh-cards.bdde4ed0da073071.json",
+        "sha256": "bdde4ed0da073071eaf7a32151155db5b28f880b2b91e59fbc631eeeecce1421"
       },
-      "sourceSha256": "e8eb98b48d37cc6240f12290f0b374dc9d107b74267ddd24e8aa4249a0986d8b"
+      "sourceSha256": "ae6733c7df49f3fda5e31829e8883563edd2414392b9fb2102b8762b6490fe23"
     }
   ]
 }
