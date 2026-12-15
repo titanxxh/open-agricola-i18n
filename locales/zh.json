@@ -1523,6 +1523,7 @@
         "group": "牌组或扩展",
         "classicDeck": "旧版牌组",
         "type": "牌型",
+        "category": "类别",
         "cost": "印刷费用资源",
         "costHint": "任一印刷费用方案含所选资源即可",
         "points": "固定分",
