@@ -1523,6 +1523,7 @@
         "group": "Deck or expansion",
         "classicDeck": "Classic decks",
         "type": "Card type",
+        "category": "Category",
         "cost": "Printed cost resources",
         "costHint": "Matches if any printed cost option uses a selected resource",
         "points": "Fixed points",
