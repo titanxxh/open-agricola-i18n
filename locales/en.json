@@ -2386,7 +2386,7 @@
     },
     "Major_Moor_VillageChurch": {
       "name": "Village Church",
-      "description": "[Harvest]\n1<FUEL> <ARROW-1X> 1<SCORE>\nImmediately gain 2<FOOD>."
+      "description": "When you build this improvement, immediately gain 2 <FOOD>.\nOnce per harvest, you may pay 1 <FUEL> for 1 bonus <SCORE>."
     },
     "Major_Moor_FurnitureStall": {
       "name": "Furniture Stall",
@@ -2679,7 +2679,7 @@
     },
     "C027_Blueprint": {
       "name": "Blueprint",
-      "description": "You can build the major improvements __Joinery__, __Pottery__, and __Basketmaker\\\\"
+      "description": "You can build the major improvements __Joinery__, __Pottery__, and __Basketmaker's Workshop__ even when taking a __Minor Improvement__ action. They each cost you 1 <STONE> less."
     },
     "C029_BeerTable": {
       "name": "Beer Table",
@@ -2763,7 +2763,7 @@
     },
     "D027_Retraining": {
       "name": "Retraining",
-      "description": "At the end of each turn in which you renovate, you can exchange your __Joinery__ for the __Pottery__ or your __Pottery__ for the __Basketmaker\\\\"
+      "description": "At the end of each turn in which you renovate, you can exchange your __Joinery__ for the __Pottery__ or your __Pottery__ for the __Basketmaker's Workshop__."
     },
     "D036_BreedRegistry": {
       "name": "Breed Registry",
@@ -3105,6 +3105,9 @@
     "M070_MoorArchaeology": {
       "description": "Each time you take the __moor:cut-peat|Cut Peat__ special action, you can place 1 <FENCE> from your supply on the emptied farmyard space. That space counts as used but it is blocked for the rest of the game. During scoring, it is worth 1 additional bonus <SCORE>."
     },
+    "M072_OvenDamper": {
+      "description": "When you play this card, immediately gain 3 <FUEL>. During scoring, you get 1 bonus <SCORE> for each improvement you own that counts as an oven."
+    },
     "M077_DryingField": {
       "description": "Each time you take the __moor:cut-peat|Cut Peat__ special action, add 3 to the current round and place 2 <FUEL> on the corresponding round space. At the start of that round, you get the <FUEL>."
     },
@@ -3292,7 +3295,7 @@
     },
     "B100_Clutterer": {
       "name": "Clutterer",
-      "description": "During scoring, you get 1 bonus <SCORE> for each card played after this one that has \\  in its text."
+      "description": "During scoring, you get 1 bonus <SCORE> for each card played after this one that has \"accumulation space(s)\" in its text."
     },
     "B103_FieldMerchant": {
       "name": "Field Merchant",
@@ -3513,7 +3516,7 @@
     },
     "E109_BraidMaker": {
       "name": "Braid Maker",
-      "description": "Each harvest, you can use this card to exchange 1 <REED> for 2 <FOOD>. You can build the  __Basketmaker\\\\"
+      "description": "Each harvest, you can use this card to exchange 1 <REED> for 2 <FOOD>. You can build the __Basketmaker's Workshop__ for 1 <REED> and 1 <STONE> even when taking a __Minor Improvement__ action."
     },
     "E112_GrainThief": {
       "name": "Grain Thief",
@@ -3752,7 +3755,7 @@
       "description": "Each time you use the __space:riverbank-forest-56|Riverbank Forest__ accumulation space, you also get 1 <VEGETABLE>."
     },
     "B176_VillageIdiot": {
-      "description": "The Village Idiot is your lone occupation. Each time another player uses the __space:meeting-place|Meeting Place__ action space, you get 1 <WOOD> and 1 <FOOD>."
+      "description": "When you play this card, discard all other occupations in your hand unless an effect prevents it. This must remain your only occupation. Each time another player uses the __space:meeting-place|Meeting Place__ action space, you get 1 <WOOD> and 1 <FOOD>."
     },
     "B178_TagAlong": {
       "description": "Immediately after each time another player uses the __space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|Resource Market__ action space, you can also place a person there to take the action as well."
