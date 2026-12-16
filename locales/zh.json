@@ -2386,7 +2386,7 @@
     },
     "Major_Moor_VillageChurch": {
       "name": "乡村教堂",
-      "description": "[收获]\n1<FUEL> <ARROW-1X> 1<SCORE>\n立即获得2<FOOD>。"
+      "description": "建造此牌时，立即获得2<FOOD>。\n每次丰收时，你可以用1<FUEL>换取1<SCORE>，限1次。"
     },
     "Major_Moor_FurnitureStall": {
       "name": "家具摊",
@@ -4583,7 +4583,7 @@
     },
     "M072_OvenDamper": {
       "name": "烤炉风门",
-      "description": "当你打出此牌时，你立即获得3点<FUEL>。计分时，你拥有的每个“砖造烤炉”、“石造烤炉”、“加热烤炉”和“瓷砖烤炉”主要改良以及“烤炉安装”改良各为你额外提供1点<SCORE>。"
+      "description": "打出此牌时，立即获得3<FUEL>。计分时，你每拥有一张算作烤炉的改良，额外获得1<SCORE>。"
     },
     "M073_StockBreedingPrize": {
       "name": "畜牧奖",
@@ -4731,7 +4731,7 @@
     },
     "M106_HorseButchery": {
       "name": "马肉屠宰场",
-      "description": "在任何时候：<SHEEP> <ARROW> 1 <FOOD>；<PIG> <ARROW> 2 <FOOD>；<CATTLE> <ARROW> 3 <FOOD>；<HORSE> <ARROW> 2 <FOOD>；2 <HORSE> <ARROW> 5 <FOOD>。马肉屠宰场从火炉下方开始。"
+      "description": "打出本牌时，将你的一张马屠宰场移出游戏。游戏开始时，马屠宰场放在火炉下方。\n[随时]\n<SHEEP><ARROW>1<FOOD>    <PIG><ARROW>2<FOOD>    <CATTLE><ARROW>3<FOOD>\n<HORSE><ARROW>2<FOOD>    2<HORSE><ARROW>5<FOOD>"
     },
     "M107_PotRoastRecipe": {
       "name": "炖肉食谱",
@@ -5319,7 +5319,7 @@
     },
     "CFL002_BeguineCourtyard": {
       "name": "比利时庭院",
-      "description": "一旦你的房子呈现出如下图的形状，你立即将供应区的所有家庭成员移入你的房子，并于本回合开始派遣(看作成年人)",
+      "description": "一旦你的房屋包含呈C形的5间房（最左列全部3间，左起第2列最上和最下各1间），立即将个人供应区剩余的所有家庭成员作为成年人移入房屋。他们本轮就能行动。",
       "rules": "",
       "prerequisite": ""
     },
@@ -5493,7 +5493,7 @@
     },
     "CFL061_BlacklegChicken": {
       "name": "布拉克尔鸡",
-      "description": "把花费的2份食物放在此卡上。每个丰收时节开始时，如果此卡上有至少2份食物，则1份食物。你可以在任意时刻使用此卡上的食物，游戏结束时，如果此卡上有至少4份食物，则你获得2分乞援信",
+      "description": "将支付的2<FOOD>放在此牌上。每次丰收开始时，若牌上至少有2<FOOD>，则在牌上增加1<FOOD>。你可以随时取走牌上的<FOOD>。计分时，若牌上至少有4<FOOD>，额外获得2<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7395,7 +7395,7 @@
     },
     "CWM059_Apprenticeship": {
       "name": "实习签约",
-      "description": "如果你的职业数量比其他玩家都少，则你可以立即打出一张职业卡。使用后请将此卡交给下家，此卡将加入他的手牌。",
+      "description": "若你的职业数量比每位对手都少，你可以立即免学费打出1张职业牌。随后将本牌交给下家，加入其手牌。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7425,9 +7425,9 @@
     },
     "CWM064_Bonre": {
       "name": "篝火",
-      "description": "从游戏供应区拿取1个木头放到你农场中的1格空地上。任意时刻，你可以退还此木头，在此回合内你可以将任意数量的动物转化为食物。",
+      "description": "从公共供应区取1<WOOD>放在你农场的1格空地上，该格视为已使用。你可以随时将这块木头退回公共供应区，腾出该格。退回后，本轮余下时间可任意次进行以下兑换。\n<SHEEP><ARROW>2<FOOD>    <BOAR><ARROW>3<FOOD>    <CATTLE><ARROW>4<FOOD>",
       "rules": "",
-      "prerequisite": ""
+      "prerequisite": "1格空地"
     },
     "CWM065_BoundaryStones": {
       "name": "界碑",
@@ -7437,7 +7437,7 @@
     },
     "CWM066_Brazier": {
       "name": "火盆",
-      "description": "每个丰收时节的喂养阶段，你可以使用此卡将以下至多1个物品转化为食物：备用计划备用计划马厩×1",
+      "description": "每次丰收的喂食阶段，你可以任选一种方式兑换，至多1次。\n1<VEGETABLE> <ARROW> 3<FOOD>　　1<SHEEP> <ARROW> 2<FOOD>\n1<BOAR> <ARROW> 3<FOOD>　　1<CATTLE> <ARROW> 4<FOOD>",
       "rules": "",
       "prerequisite": ""
     },
@@ -7455,7 +7455,7 @@
     },
     "CWM069_ChangingPlans": {
       "name": "备用计划",
-      "description": "立即退还至多2个马厩(从农场退还至个人供应区)，每退还1个马厩，你可以立即退还至多2个农场里的马厩，每退还1个马厩，你可以犁1块田。犁一块田使用后请将此卡交给下家，此卡将加入他的手牌。",
+      "description": "立即将农场中的1或2座<STABLE>退回个人供应区。每退还1座<STABLE>，你可以犁1块<FIELD>。之后将此牌传给左手边的玩家，加入其手牌。",
       "rules": "",
       "prerequisite": "马厩×1"
     },
@@ -7556,10 +7556,10 @@
       "prerequisite": "职业×2"
     },
     "CWM086_GlassblowersShop": {
-      "name": "大陶艺工坊",
-      "description": "每个丰收时节，你可以将至多1块砖头转化为3份食物。游戏结束时，如果你有2/4/5+块砖头，额外获得1/2/3分。(多余的砖头不能再用于A8陶艺工坊的计分)（本卡牌可算作1张次发/1张主发，但只算作1张发展卡。）",
+      "name": "玻璃吹制坊",
+      "description": "每次收获时，你可以将1<CLAY>换成3<FOOD>，限一次。游戏结束时，若有至少2/4/5<CLAY>，获得1/2/3点额外<SCORE>。买回陶艺工坊后，每次收获仍可用它再兑换1<CLAY>，但它不再提供奖励分。本牌既是主要改良也是次要改良，合计只算1张。",
       "rules": "",
-      "prerequisite": "退还A8陶艺工坊"
+      "prerequisite": ""
     },
     "CWM087_GoldMedal": {
       "name": "金牌",
@@ -8844,7 +8844,7 @@
     },
     "B176_VillageIdiot": {
       "name": "村里傻瓜",
-      "description": "村里傻瓜是你唯一的职业。每当另一名玩家使用__space:meeting-place|集会所__行动格时，你获得1 <WOOD> 和1 <FOOD>。",
+      "description": "村里傻瓜是你唯一的职业。打出此牌时，弃掉手中其余的职业牌。若其他效果禁止弃牌，则保留这些牌，但仍不能打出其他职业。每当另一名玩家使用__space:meeting-place|集会所__行动格时，你获得1<WOOD>和1<FOOD>。",
       "prerequisite": "无职业"
     },
     "B177_StoneClawer": {
@@ -12515,7 +12515,7 @@
     },
     "CWM022_FoodConnoisseur": {
       "name": "业余吃货",
-      "description": "按右图所示将这些物品排列于此卡上，每当你使用临时工/钓鱼积累行动格/卖艺积累行动格时，你取走最上面的物品。",
+      "description": "在本牌上叠放物品，从上到下依次为1<REED>、1<WOOD>、1<GRAIN>、1<STONE>、1<VEGETABLE>和1<CLAY>。每次你使用__space:day-laborer|打零工__、__space:fishing|捕鱼__或__space:traveling-players,traveling-players-56|流浪艺人__行动格时，取走最上面的物品。",
       "rules": "",
       "prerequisite": ""
     },
