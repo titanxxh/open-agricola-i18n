@@ -2386,7 +2386,7 @@
     },
     "Major_Moor_VillageChurch": {
       "name": "乡村教堂",
-      "description": "建造此牌时，立即获得2<FOOD>。\n每次丰收时，你可以用1<FUEL>换取1<SCORE>，限1次。"
+      "description": "建造此牌时，立即获得2<FOOD>。\n[每次丰收时可兑换1次]\n1<FUEL> <ARROW-1X> 1<SCORE>"
     },
     "Major_Moor_FurnitureStall": {
       "name": "家具摊",
@@ -4448,7 +4448,7 @@
     },
     "M044_Swamp": {
       "name": "沼泽地",
-      "description": "在第12轮的轮次格上放1<MOOR>。第12轮开始时，你可以将它放到农场的1个未使用格上。",
+      "description": "在第12轮的轮次格上放1<MOOR>。第12轮开始时，你可以将该<MOOR>放到农场的1个未使用格上。",
       "prerequisite": "在第4轮或之前打出"
     },
     "M045_TreeNursery": {
@@ -4468,7 +4468,7 @@
     },
     "M048_ForestSwamp": {
       "name": "森林沼泽",
-      "description": "每次执行__moor:cut-peat|挖泥炭__特殊行动时，在当前轮数加4所对应的轮次格上放1<FOREST>。该轮开始时，你可以将其放到农场的1个未使用格上。",
+      "description": "每次执行__moor:cut-peat|挖泥炭__特殊行动时，在当前轮数加4所对应的轮次格上放1<FOREST>。该轮开始时，你可以将该<FOREST>放到农场的1个未使用格上。",
       "prerequisite": "2 主要改良"
     },
     "M049_SurveyorsMap": {
@@ -4587,7 +4587,7 @@
     },
     "M073_StockBreedingPrize": {
       "name": "畜牧奖",
-      "description": "计分时，若四种动物你各有至少1只，每名对手为你带来1奖励<SCORE>。若你每种各有至少2只或3只，则每名对手分别为你带来2或3奖励<SCORE>。只取满足的最高一档。",
+      "description": "计分时，若你拥有的四种动物各有至少1/2/3只，每名对手分别为你带来1/2/3奖励<SCORE>。只取满足的最高一档。",
       "prerequisite": "没有未使用的农场空间"
     },
     "M074_Administration": {
@@ -4832,7 +4832,7 @@
     },
     "M128_Workbench": {
       "name": "工作台",
-      "description": "在第13轮和第14轮结束时的丰收田地阶段，你每次都获得3<WOOD>、2<CLAY>和1<REED>。这些建材可用于__木工坊__、__陶艺工坊__或__芦苇工坊__的额外计分。",
+      "description": "在第13轮和第14轮结束时的丰收田地阶段，你每次都获得3<WOOD>、2<CLAY>和1<REED>。这些建材可用于获得__木工坊__、__陶艺工坊__或__芦苇工坊__的奖励<SCORE>。",
       "prerequisite": "至多4个改良"
     },
     "M129_PlowhorseMarket": {
