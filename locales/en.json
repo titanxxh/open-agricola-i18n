@@ -2434,6 +2434,12 @@
     }
   },
   "minorImprovements": {
+    "CFL005_Brabant": {
+      "description": "During scoring, you get 5 bonus <SCORE> if you have no animals of exactly 2 or 3 types. Count <SHEEP>, <BOAR>, and <CATTLE>, plus <HORSE> in Farmers of the Moor. Apply the usual penalties for missing animal types."
+    },
+    "CWM107_SlapdashRenovation": {
+      "description": "When you renovate on a regular renovation action space, you may return that person home at the end of this turn and place them again later this round. Renovations or action spaces provided by cards do not count."
+    },
     "CWM093_Kindling": {
       "description": "You may build Major Improvement Fireplaces and Cooking Hearths with a “__Minor Improvement__” action. Pay 1 <CLAY> less for each."
     },
