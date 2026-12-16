@@ -60,6 +60,7 @@ describe('classic translation sources', () => {
       'CFL056_FlemishPatriot',
       'CFL058_GoldWeigher',
       'CI097_Slaughterhouse',
+      'CWM093_Kindling',
     ])
     const en = compileLanguagePack('en', english, english, {}).messages
     const zh = compileLanguagePack('zh', chinese, english, {}).messages

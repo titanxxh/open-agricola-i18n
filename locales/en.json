@@ -2434,6 +2434,9 @@
     }
   },
   "minorImprovements": {
+    "CWM093_Kindling": {
+      "description": "You may build Major Improvement Fireplaces and Cooking Hearths with a “__Minor Improvement__” action. Pay 1 <CLAY> less for each."
+    },
     "A010_WoodenShed": {
       "name": "Wooden Shed",
       "description": "This card can only be played via a __Major Improvement__ action. It provides room for one person. You may no longer renovate."
