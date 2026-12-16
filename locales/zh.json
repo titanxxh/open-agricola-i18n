@@ -4327,7 +4327,7 @@
     },
     "M018_RegisterOfCraftsmen": {
       "name": "工匠名册",
-      "description": "立即选择获得木工坊、陶器工坊或编篮工坊，无需放置家庭成员。你为此少支付1 <STONE>。",
+      "description": "无需派人，立即选择建造__木工坊__、__陶艺工坊__或__芦苇工坊__，少付1<STONE>。",
       "prerequisite": "2个主要改良"
     },
     "M019_LawnTurf": {
@@ -4350,7 +4350,7 @@
     },
     "M023_EdgeOfTheForest": {
       "name": "森林边缘",
-      "description": "你立即为你农场院子中每个位于 <FOREST> 和 <FIELD> 之间的 <FENCE> 空地获得1 <FOOD>，并为你农场院子中每个位于 <FOREST> 和 <MOOR> 之间的 <FENCE> 空地获得1 <FUEL>。",
+      "description": "你的农场中，<FOREST>和<FIELD>每有一条共用边，立即获得1<FOOD>。<FOREST>和<MOOR>每有一条共用边，立即获得1<FUEL>。",
       "prerequisite": "3个改良"
     },
     "M024_BasicSupplies": {
@@ -4378,7 +4378,7 @@
     },
     "M029_Tinker": {
       "name": "补锅匠",
-      "description": "如果你拥有至少一个“木工坊”、“陶器工坊”或“编篮工坊”主要改良，你立即获得1 <WOOD>，1 <CLAY>，1 <REED>，和1 <STONE>。",
+      "description": "若你拥有__木工坊__、__陶艺工坊__或__芦苇工坊__中的至少一座，立即获得1<WOOD>、1<CLAY>、1<REED>和1<STONE>。",
       "prerequisite": "3个主要改良"
     },
     "M030_FarmAnimalMarket": {
@@ -4448,12 +4448,12 @@
     },
     "M044_Swamp": {
       "name": "沼泽地",
-      "description": "将1 <MOOR>放置在第12轮行动格上。在该轮开始时，你可以将该<MOOR>放置在一个未使用的农场空地上。",
+      "description": "在第12轮的轮次格上放1<MOOR>。第12轮开始时，你可以将它放到农场的1个未使用格上。",
       "prerequisite": "在第4轮或之前打出"
     },
     "M045_TreeNursery": {
       "name": "苗圃",
-      "description": "将1 <FOREST>分别放置在第12和第13轮行动格上。在这些轮开始时，你可以将该<FOREST>放置在一个未使用的农场空地上。",
+      "description": "在第12、13轮的轮次格上各放1<FOREST>。相应轮次开始时，你可以将该格上的<FOREST>放到农场的1个未使用格上。",
       "prerequisite": "无改良"
     },
     "M046_Thicket": {
@@ -4468,7 +4468,7 @@
     },
     "M048_ForestSwamp": {
       "name": "森林沼泽",
-      "description": "每次你执行__moor:cut-peat|挖泥炭__特殊行动后，将4添加到当前回合，并将1个<FOREST>放置在相应的回合格上。在该回合开始时，你可以将该<FOREST>放置在一个未使用的农场空间上。",
+      "description": "每次执行__moor:cut-peat|挖泥炭__特殊行动时，在当前轮数加4所对应的轮次格上放1<FOREST>。该轮开始时，你可以将其放到农场的1个未使用格上。",
       "prerequisite": "2 主要改良"
     },
     "M049_SurveyorsMap": {
@@ -4500,7 +4500,7 @@
     },
     "M055_ToolShed": {
       "name": "工具棚",
-      "description": "每回合一次，在你执行__moor:slash-and-burn|刀耕火种__或__moor:cut-peat|挖泥炭__特殊行动之前或之后，你也可以执行相应的另一个特殊行动。",
+      "description": "每轮1次，你可以在执行__moor:slash-and-burn|刀耕火种__或__moor:cut-peat|挖泥炭__特殊行动之前或之后，立即执行另一项。",
       "prerequisite": "2 改良"
     },
     "M056_PeatCuttingRights": {
@@ -4539,7 +4539,7 @@
     },
     "M063_PastoralLetter": {
       "name": "牧函",
-      "description": "你可以立即将乡村教堂向上移动。从下一轮开始，你可以在一个家庭成员行动后立即支付其费用建造它。计分时，教堂和乡村教堂各为你额外提供1点<SCORE>。",
+      "description": "你可以立即将__乡村教堂__移到__井__上方。从下一轮起，你可以在派出的家庭成员行动后立即支付费用建造乡村教堂。计分时，教堂和乡村教堂各为你额外提供1<SCORE>。",
       "prerequisite": "2 主要改良"
     },
     "M064_FamilyBurialPlot": {
@@ -4559,7 +4559,7 @@
     },
     "M067_ChamberOfCommerce": {
       "name": "商会",
-      "description": "当你打出此牌时，你立即获得1点<WOOD>和1点<REED>。计分时，你拥有的每个“木工坊”、“陶器工坊”和“编篮工坊”主要改良各为你额外提供1点<SCORE>。"
+      "description": "打出此牌时，立即获得1<WOOD>和1<REED>。计分时，你拥有的__木工坊__、__陶艺工坊__和__芦苇工坊__各为你额外提供1<SCORE>。"
     },
     "M068_Church": {
       "name": "教堂",
@@ -4568,7 +4568,7 @@
     },
     "M069_LeatherSaddle": {
       "name": "皮鞍",
-      "description": "每次你至少有3匹<HORSE>时，你将每将1头<CATTLE>转化为<FOOD>获得1点额外<SCORE>。",
+      "description": "当你拥有至少3<HORSE>时，每将1<CATTLE>换成<FOOD>，你额外获得1<SCORE>。",
       "prerequisite": "2匹马"
     },
     "M070_MoorArchaeology": {
@@ -4587,7 +4587,7 @@
     },
     "M073_StockBreedingPrize": {
       "name": "畜牧奖",
-      "description": "计分时，如果你每种动物（共4种）至少有1只，你为游戏中每个其他玩家获得1点额外<SCORE>。如果你每种动物分别有2只或3只，这些分数将翻倍或三倍。",
+      "description": "计分时，若四种动物你各有至少1只，每名对手为你带来1奖励<SCORE>。若你每种各有至少2只或3只，则每名对手分别为你带来2或3奖励<SCORE>。只取满足的最高一档。",
       "prerequisite": "没有未使用的农场空间"
     },
     "M074_Administration": {
@@ -4657,15 +4657,15 @@
     },
     "M089_BirthingHouse": {
       "name": "育婴房",
-      "description": "每次你执行有或无房间的“家庭增长”行动后，你获得1 <FUEL>，1 <FOOD>，和1点额外<SCORE>。"
+      "description": "每次执行__家庭增长__行动后，无论是否需要空房，你都立即获得1<FUEL>、1<FOOD>和1奖励<SCORE>。"
     },
     "M090_WinterStorehouse": {
       "name": "冬季储藏室",
-      "description": "在此牌上放置3个使用指示物。在任何时候，你可以将此牌上的1个使用指示物放回，以获得<FUEL>和<FOOD>，直到你至少拥有2 <FUEL>和2 <FOOD>。"
+      "description": "在此牌上放3个使用标记。你可以随时退回1个标记，将不足2份的<FUEL>和<FOOD>分别补到2份。同一笔费用支付途中不能使用此效果。"
     },
     "M091_RoutineWork": {
       "name": "日常工作",
-      "description": "每个收获阶段，你选择获得1 <FUEL>或1 <FOOD>，为你选择不用于将建筑资源转化为<FOOD>的每个手工艺建筑（木工坊、陶器工坊和编篮工坊）。",
+      "description": "每次丰收，你每有一座未用建材兑换<FOOD>的工坊，就可以选择获得1<FUEL>或1<FOOD>。只计你拥有的__木工坊__、__陶艺工坊__和__芦苇工坊__。",
       "prerequisite": "无改良"
     },
     "M092_AridField": {
@@ -4700,7 +4700,7 @@
     },
     "M099_HealingClay": {
       "name": "药用黏土",
-      "description": "当你打出此牌时，你立即获得1<FOOD>。每当你使用有家庭成员躺在床上的“医务室”行动格时，你额外获得1<FOOD>。"
+      "description": "打出此牌时，立即获得1<FOOD>。每当你派一名卧病在床的家庭成员使用__space:moor-infirmary|医务室__行动格时，额外获得1<FOOD>。"
     },
     "M100_Pheromones": {
       "name": "信息素",
@@ -4709,7 +4709,7 @@
     },
     "M101_ButchersBlock": {
       "name": "屠夫砧板",
-      "description": "你不能在第4、7、9、11、13和14轮打出此牌。所有其他玩家必须，而你可以将任意1只动物转化为<FOOD>：<SHEEP> <ARROW> 1 <FOOD>，<PIG> <ARROW> 2 <FOOD>，<CATTLE> <ARROW> 3 <FOOD>，<HORSE> <ARROW> 2 <FOOD>。",
+      "description": "第4、7、9、11、13、14轮不能打出此牌。其他每名玩家必须将自己选择的1只动物换成<FOOD>。你也可以这样做。<SHEEP> <ARROW> 1<FOOD>，<PIG> <ARROW> 2<FOOD>，<CATTLE> <ARROW> 3<FOOD>，<HORSE> <ARROW> 2<FOOD>。",
       "prerequisite": "见下文"
     },
     "M102_SavingsDeposit": {
@@ -4718,7 +4718,7 @@
     },
     "M103_ForestKindergarten": {
       "name": "森林幼儿园",
-      "description": "每次你执行“家庭增长”行动（无论是否有房间）后，你为每个包含至少1个<FOREST>的农场空地获得1<FOOD>。",
+      "description": "每次执行__家庭增长__行动后，无论是否需要空房，你的农场中每有1格含至少1<FOREST>，你就立即获得1<FOOD>。",
       "prerequisite": "至多3 森林"
     },
     "M104_WildHarvest": {
@@ -4762,7 +4762,7 @@
     },
     "M113_LivingHistoryMuseum": {
       "name": "活历史博物馆",
-      "description": "这些主要改良的建造费用减少1个建筑资源：加热炉 1 <CLAY>，瓷砖烤炉 1 <STONE>，骑马畜栏 1 <WOOD>，乡村教堂 1 <STONE>，家具摊位 1 <WOOD>，篮子摊位 1 <REED>，陶瓷摊位 1 <CLAY>。它从泥炭炭窑下方开始。",
+      "description": "建造__供暖炉__或__陶瓷摊__少付1<CLAY>，建造__瓷砖炉__或__乡村教堂__少付1<STONE>，建造__骑术马厩__或__家具摊__少付1<WOOD>，建造__篮子摊__少付1<REED>。开局时，__沼泽博物馆__在__泥炭炭窑__下方。",
       "prerequisite": "黏土房屋"
     },
     "M114_RiversideWoods": {
@@ -4832,7 +4832,7 @@
     },
     "M128_Workbench": {
       "name": "工作台",
-      "description": "在第13和14轮结束时，每个收获阶段的田地阶段，你获得3 <WOOD>，2 <CLAY>和1 <REED>。你可以使用这些，例如，从木工坊、陶器工坊或编篮工坊获得额外<SCORE>。",
+      "description": "在第13轮和第14轮结束时的丰收田地阶段，你每次都获得3<WOOD>、2<CLAY>和1<REED>。这些建材可用于__木工坊__、__陶艺工坊__或__芦苇工坊__的额外计分。",
       "prerequisite": "至多4个改良"
     },
     "M129_PlowhorseMarket": {
@@ -5325,7 +5325,7 @@
     },
     "CFL003_BelgianShepherd": {
       "name": "比利时牧羊犬",
-      "description": "你可以在至多1格空地上饲养2只羊，仍视作未使用。你的房屋里不能再饲养动物",
+      "description": "你可以选择1个未使用的农场格，在上面养至多2<SHEEP>。该格仍算未使用。你不能再在房屋里养动物。",
       "rules": "",
       "prerequisite": "羊×1"
     },
@@ -5336,8 +5336,8 @@
       "prerequisite": ""
     },
     "CFL005_Brabant": {
-      "name": "人间乐园",
-      "description": "游戏结束时，如果你有恰好2或3种动物的得分是-1分，则你获得5分",
+      "name": "布拉班特",
+      "description": "计分时，若<SHEEP>、<PIG>、<CATTLE>中恰有2种或3种你一只也没有，额外获得5<SCORE>。缺少动物种类的扣分照常计算。",
       "rules": "",
       "prerequisite": ""
     },
@@ -5349,7 +5349,7 @@
     },
     "CFL007_DiamondTradingPost": {
       "name": "钻石交易所",
-      "description": "从游戏供应区拿取3个石头放在此卡上，任意时刻你可以将这3个石头移入个人供应区。每个丰收时节开始时，如果你个人供应区里的石头比此卡上的多，你可以支付1石头到此卡上并获得动物。第1/2/3次发动时分别获得2只羊/2只猪/2头牛。",
+      "description": "从公共供应区拿3<STONE>放到此牌上。你可以随时一次取走牌上的全部<STONE>。每次丰收开始时，若你库存中的<STONE>比牌上多，可以移1<STONE>到此牌上换取动物。第1、2、3次分别获得2<SHEEP>、2<PIG>、2<CATTLE>。",
       "rules": "",
       "prerequisite": "职业×3"
     },
@@ -5361,25 +5361,25 @@
     },
     "CFL009_EbonyShoe": {
       "name": "乌木鞋",
-      "description": "打出时若距离游戏结束还有1/3/6/9个完整回合，则你立即获得1/2/3/4块砖头。下一位填满自己农场的玩家获得3分",
+      "description": "打出此牌时，按剩余的完整轮数立即获得<CLAY>。至少还剩1/3/6/9轮时，分别获得1/2/3/4<CLAY>，只取满足的最高一档。下一位用完自己农场所有格子的玩家获得3奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
     "CFL010_StuckCart": {
-      "name": "停靠的马车",
-      "description": "立即派遣你剩下的所有家庭成员使用后请将此卡交给下家，此卡将加入他的手牌。",
+      "name": "陷住的马车",
+      "description": "立即依次派出你所有剩余的家庭成员。然后，将此牌交给左手边的玩家加入手牌。",
       "rules": "",
       "prerequisite": "已放置家庭成员×2"
     },
     "CFL011_Towhead": {
       "name": "黄发男孩",
-      "description": "第5回合行动格翻开时，将生儿育女行动格调整到第6回合(通过交换两张牌的位置)，在第5回合，你可以先使用第6回合的生儿育女行动格",
+      "description": "打出此牌时，立即将需要空房的家庭增长行动牌调到第6轮。第5轮只有你可以提前使用该行动格。第6轮照常翻开该牌。",
       "rules": "",
-      "prerequisite": "4回合或之前"
+      "prerequisite": "最晚在第4轮打出"
     },
     "CFL012_Cart": {
       "name": "马车",
-      "description": "如果某个行动格上有至少6木/5砖/4芦苇/3石头，则只有你可以派遣第一名家庭成员使用该格W",
+      "description": "若行动格上有至少6<WOOD>、5<CLAY>、4<REED>或3<STONE>，只有你能派本轮的第一名家庭成员去该格。其他玩家从本轮第二名家庭成员起也可以去。",
       "rules": "",
       "prerequisite": ""
     },
@@ -5396,7 +5396,7 @@
       "prerequisite": ""
     },
     "CFL015_CourtyardGarden": {
-      "name": "避暑宅院",
+      "name": "庭院花园",
       "description": "在计分时，若你居住在石屋内，则你的每块与房间正交相邻的空地都使你获得2分。（你仍然会因这些空地而扣分）",
       "rules": "",
       "prerequisite": "木屋阶段"
@@ -5427,9 +5427,9 @@
     },
     "CFL020_LoveGarden": {
       "name": "爱情花园",
-      "description": "每个工作阶段结束时，如果所有提供“生娃”和“扩建房屋”行动的行动格都被占用，你立即执行1次“生娃(需要空房间)”行动",
+      "description": "每个工作阶段结束时，若所有已翻开的家庭增长和扩建房屋行动格都已被占用，且你有空房，你可以立即执行1次__家庭增长（需要空房）__行动。",
       "rules": "",
-      "prerequisite": "存在生娃行动格"
+      "prerequisite": "至少已翻开1个家庭增长行动格"
     },
     "CFL021_LionsMound": {
       "name": "山顶的狮子",
@@ -5469,15 +5469,15 @@
     },
     "CFL027_TrappistBeer": {
       "name": "修道院啤酒",
-      "description": "每个丰收时节开始时，你可以支付1份小麦跳过本次丰收时节的结算",
+      "description": "每次丰收开始时，你可以支付1<GRAIN>跳过本次丰收的全部阶段，包括喂养家人。",
       "rules": "",
-      "prerequisite": "通过打主发行动打出"
+      "prerequisite": "只能通过主要改良行动打出"
     },
     "CFL028_HashwithFries": {
-      "name": "肉丁土豆泥",
-      "description": "立即将1份小麦+1份蔬菜+1头牛转化为5份食物+3分使用后请将此卡交给下家，此卡将加入他的手牌。",
+      "name": "碎肉配薯条",
+      "description": "打出此牌时，你可以立即将1<GRAIN>、1<VEGETABLE>和1<CATTLE>换成5<FOOD>和3奖励<SCORE>。无论是否兑换，都将此牌交给左手边的玩家加入手牌。",
       "rules": "",
-      "prerequisite": "麦×1+菜×1+牛×1"
+      "prerequisite": "1<GRAIN>、1<VEGETABLE>、1<CATTLE>"
     },
     "CFL029_BirdTrap": {
       "name": "捕鸟器",
@@ -5487,7 +5487,7 @@
     },
     "CFL030_WildBoarHunt": {
       "name": "野猪狩猎",
-      "description": "在每个偶数回合的资源补充阶段，在猪市场积累行动格上额外补充1只猪。每回合中，其他玩家只能通过第1位家庭成员使用猪市场积累行动格",
+      "description": "每逢偶数轮，在补充阶段向__space:pig-market|猪市场__额外补充1<PIG>。每轮其他玩家只能派自己的第一名家庭成员使用该格。",
       "rules": "",
       "prerequisite": "职业×2"
     },
@@ -5865,7 +5865,7 @@
     },
     "CG062_AnimalFarm": {
       "name": "动物农场",
-      "description": "每回合限1次：那你可以支付1只任意动物获得1个食客，你可以在本回合中派遣该食客，回合结束退还至游戏供应区。",
+      "description": "每轮1次，你可以将1只动物交回公共供应区，获得1个食客。本轮你可以像派遣家庭成员一样派遣该食客。轮末将食客归还公共供应区。",
       "rules": "",
       "prerequisite": "2种动物"
     },
@@ -7461,7 +7461,7 @@
     },
     "CWM070_ClockworkMan": {
       "name": "发条人",
-      "description": "此卡对次要发展卡和职业卡(例：E217地方官、E174家庭教师)的需求、功能、数量和计分来说，算作1个职业+1张次发卡。1. 打出此卡后，不影响后续打职业卡的花费。2. 此卡不触发以下卡牌（写有“职业卡”）：K112书架、WM094灯油、NL022书柜、K271教育家、FR080剑术大师等。3. 此卡可触发以下卡牌（写有“职业”）：FR087移民者的儿子等。",
+      "description": "判断前提、结算效果、统计数量和计分时，本牌同时算1个职业和1张小改良，合计仍是1张牌。本牌不增加之后打出职业的学费，也不触发打出职业牌的效果。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7478,7 +7478,7 @@
       "prerequisite": ""
     },
     "CWM073_DiamondMine": {
-      "name": "钻石矿车",
+      "name": "钻石矿",
       "description": "打出此卡时，在之后的2个回合行动格上各放1个石头。这些回合开始时，你获得对应的石头。",
       "rules": "",
       "prerequisite": "职业×3"
@@ -7491,12 +7491,12 @@
     },
     "CWM075_Downsizing": {
       "name": "房屋拆迁",
-      "description": "限1次：当你围建至少1根栅栏条时，你可以退还1间木屋来免费多围建7根栅栏条。注:（1）该木屋板块附带/交接处的物品也被移除。例：K339毛皮、BI12天空桥、WM071曲奇饼。（2）计算房屋板块数量时，应计算移除后。例：WM029丘陵农夫。",
-      "rules": "",
+      "description": "本局限1次。建造至少1段<FENCE>时，你可以退回本局自己建造的1间木屋，使首段之后的至多7段<FENCE>免费。将屋内成员移到其余房间。本次不能围住刚腾出的格子。",
+      "rules": "移除附在该房间上的标记。统计房间数时，以退回房间后的数量为准。",
       "prerequisite": "职业×1"
     },
     "CWM076_DrainedPond": {
-      "name": "引水渠",
+      "name": "排干的池塘",
       "description": "打出此卡时，将当前回合数加4，在该回合的行动格上放置1个田地板块。在此回合开始时，你可以支付1份食物来犁对应的田地板块。",
       "rules": "",
       "prerequisite": "职业×2"
@@ -7521,7 +7521,7 @@
     },
     "CWM080_FishHook": {
       "name": "鱼钩",
-      "description": "每当你使用与钓鱼积累行动格正交相邻的行动格时，你可以立即从钓鱼积累行动格上取走1份食物。注：一般情况下是指芦苇积累行动格、临时工、第4回合行动格。",
+      "description": "每当你使用与__space:fishing|捕鱼__累积格共边的已翻开行动格时，可以立即从捕鱼格上取走1<FOOD>。",
       "rules": "",
       "prerequisite": "职业×2"
     },
@@ -7575,7 +7575,7 @@
     },
     "CWM089_HomeGarden": {
       "name": "家庭花园",
-      "description": "每当你翻修时(或打出此卡时当回合执行了“翻修”行动)，在接下来的3个回合行动格上各放置1份食物。这些回合开始时，你获得对应的食物。",
+      "description": "每次翻修时，在接下来3个轮次格上各放1<FOOD>。打出此牌时，若你在本次派人中已经翻修，也照此放置。相应轮次开始时，领取该格上的<FOOD>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7599,7 +7599,7 @@
     },
     "CWM093_Kindling": {
       "name": "引火柴",
-      "description": "A1/A2火炉和A3/A4壁炉对你来说是次要发展卡，且花费减少1个砖头。",
+      "description": "你可以通过__小改良__行动建造__火炉__或__壁炉__。它们仍是主要改良，建造时少付1<CLAY>。六人局的额外副本也适用。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7640,13 +7640,13 @@
       "prerequisite": "空田×1"
     },
     "CWM100_PlumPatch": {
-      "name": "葡萄干",
+      "name": "李子园",
       "description": "计算你已播种的田地数量，在接下来的（等同于此数量）回合行动格上各放置1份食物。这些回合开始时，你获得对应的食物。注:（1）此卡牌打出条件包括卡牌田。（2）在本次计算时，每张已播种的卡牌田算作1块已播种的田。",
       "rules": "",
       "prerequisite": "麦田×1+菜田×1"
     },
     "CWM101_PrizewinningSheep": {
-      "name": "羊毛奖励",
+      "name": "获奖羊",
       "description": "立即获得1个任意建筑资源 。使用后请将此卡交给下家，此卡将加入他的手牌。",
       "rules": "",
       "prerequisite": "羊×1"
@@ -7665,7 +7665,7 @@
     },
     "CWM104_ReedNursery": {
       "name": "芦苇地",
-      "description": "你可以在田地板块上如同小麦一样种植芦苇。游戏结束时，你可以将你个人供应区和田里的芦苇转化为分数，1/4/6/8+捆芦苇可转化为1/2/3/4分。",
+      "description": "在农场的普通田地板块上，你可以播种和收割<REED>，方式与<GRAIN>相同。游戏结束时，可以将库存和田里的1、4、6、8<REED>分别换成1、2、3、4奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7677,13 +7677,13 @@
     },
     "CWM106_Ruins": {
       "name": "废墟",
-      "description": "打出时在此卡放置4个<STONE>，每个丰收时节的收割阶段，你从上获得1个<STONE>。",
+      "description": "打出此牌时，立即在牌上放4<STONE>。每次丰收的田地阶段，从此牌上取走1<STONE>。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM107_SlapdashRenovation": {
       "name": "仓促翻修",
-      "description": "每当你使用了提供“翻修”行动的行动格后，在该轮次结束时，你将该家庭成员遣返回家，并在之后的轮次中再派遣他卡牌提供的翻修行动/行动格不算。",
+      "description": "在常规行动格上完成翻修后，本次派人结束时将该成员收回家，本轮稍后可再次派出。卡牌提供的翻修行动或行动格不算。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7694,14 +7694,14 @@
       "prerequisite": ""
     },
     "CWM109_SteelPlow": {
-      "name": "金钢犁",
+      "name": "钢犁",
       "description": "本局游戏限一次：当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，可以改为开垦至多 4 块<FIELD>而非 1 块。",
       "rules": "",
       "prerequisite": "职业×3"
     },
     "CWM110_StorageShed": {
       "name": "工具间",
-      "description": "将你已建造的 1 个<STABLE>移到此卡上（之后不能再建造它）。每当你打出次要发展卡时，在支付费用前从公共供应区拿取 1 个任意建筑资源。",
+      "description": "将1座已建的<STABLE>移到此牌上，此后不能再建这座<STABLE>。每次执行__小改良__行动时，支付费用前先从公共供应区拿1份自选建材。即使借此行动建造主要改良也适用。",
       "rules": "",
       "prerequisite": "马厩×1"
     },
@@ -7713,7 +7713,7 @@
     },
     "CWM112_VillageSchool": {
       "name": "乡村学校",
-      "description": "每次行动限一次：支付费用时，你可以弃掉 1 张手牌，自选一种建筑资源少付 1 份。",
+      "description": "支付费用时，你可以弃掉1张手牌，自选1种建材少付1份。每次派人限用1次，即使有多笔费用，也只能在支付其中一笔时使用。",
       "rules": "",
       "prerequisite": "职业×1"
     },
@@ -7725,13 +7725,13 @@
     },
     "CWM114_WineCloset": {
       "name": "酒窖",
-      "description": "打出时获得1份蔬菜。每回合限1次：你可以将1份蔬菜放到未来的行动格上，如果至少是5个回合后，则额外放一个蔬菜到此格上，在这回合开始时，你必须将上面的蔬菜各转换为2份食物/1分。",
+      "description": "打出此牌时，立即获得1<VEGETABLE>。每轮1次，你可以将1<VEGETABLE>放到未来的1个轮次格上。若该轮距今至少5轮，再从公共供应区放1<VEGETABLE>到该格上。该轮开始时，你必须将这些<VEGETABLE>逐个换成2<FOOD>或1奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM115_WormBait": {
       "name": "鱼饵",
-      "description": "每当你使用犁田行动格时，从游戏供应区拿取2份食物放到此卡上，每当你使用钓鱼积累行动格时，你获得此卡上的所有食物。每个丰收时节开始时，你需要退还此卡上的1份食物。",
+      "description": "每当你使用__space:farmland|农田__行动格时，从公共供应区拿2<FOOD>放到此牌上。每当你使用__space:fishing|捕鱼__行动格时，取走此牌上的全部<FOOD>。每次丰收开始时，从此牌上退回1<FOOD>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7928,7 +7928,7 @@
     },
     "B100_Clutterer": {
       "name": "邋遢之人",
-      "description": "你的每张在此卡之后打出的带有“累积格”字眼的卡牌都使你获得1<SCORE>。"
+      "description": "计分时，检查你在此牌之后打出的每张牌。英文牌文中含有“accumulation space”或“accumulation spaces”（累积格）的牌，每张为你额外提供1<SCORE>。"
     },
     "B103_FieldMerchant": {
       "name": "农场商人",
@@ -8187,7 +8187,7 @@
       "description": "本局游戏限1次：若你拥有所有种类的动物，你可以使用任何__space:wish-children,urgent-wish-children,modest-wish-children-56|家庭增长__行动格，无需空房间。"
     },
     "E153_StoneSculptor": {
-      "name": "雕刻家",
+      "name": "石雕家",
       "description": "在每次收成，你都可以将1<STONE>换成1<SCORE>+1<FOOD>。"
     },
     "E155_Visionary": {
@@ -8251,7 +8251,7 @@
       "description": "一旦你住在石屋里，在每个回合开始时，你可以支付1 <FOOD>来开垦1 <FIELD>。"
     },
     "A091_ShiftingCultivator": {
-      "name": "轮耕农",
+      "name": "迁耕农",
       "description": "每当你使用一个<WOOD>累积格时，你也可以支付3 <FOOD>来开垦1 <FIELD>。"
     },
     "A093_BedMaker": {
@@ -8487,7 +8487,7 @@
       "description": "一旦你所有主要改良的印刷建造费用总计至少为9个建造资源，此卡在游戏剩余时间里提供1个家庭成员的居住空间。"
     },
     "A170_Hayward": {
-      "name": "干草管理员",
+      "name": "篱笆看守",
       "description": "你可以在任何时候建造 <FENCE>，无需放置工人。（这不被视为__围栏__行动。）"
     },
     "A171_Sidekick": {
@@ -8520,7 +8520,7 @@
     },
     "A178_CarpentersBoy": {
       "name": "木匠小工",
-      "description": "每次其他玩家扩建房屋时，你立即获得1 <WOOD>。"
+      "description": "其他玩家每建造1间房，你立即获得1<WOOD>。"
     },
     "A179_MountainShepherd": {
       "name": "高山牧羊人",
@@ -8591,7 +8591,7 @@
       "description": "当你在1/2/3/4人游戏中当你打出这张卡时，你立即获得2<GRAIN>/3<CLAY>/2<REED>/2<SHEEP>。"
     },
     "B104_SheepWalker": {
-      "name": "牧羊人",
+      "name": "遛羊人",
       "description": "任何时候，你能用农场中的1<SHEEP> 换取1<PIG>或者1<VEGETABLE>或者1<STONE>。"
     },
     "B105_CaseBuilder": {
@@ -8748,7 +8748,7 @@
     },
     "B148_PetBroker": {
       "name": "宠物经纪人",
-      "description": "当你打出这张卡时，你立即获得1<SHEEP>。你可以在你已打出的每张职业卡上各饲养1<SHEEP>。"
+      "description": "打出此牌时，立即获得1<SHEEP>。你面前每有1个职业，就可以在此牌上养1<SHEEP>。"
     },
     "B150_LargeScaleFarmer": {
       "name": "大户农民",
@@ -9125,18 +9125,18 @@
     },
     "C170_AmateurFencer": {
       "name": "业余围栏工",
-      "description": "当你打出这张牌时，如果你还没有畜栏，你可以立即在你的农场中<FENCE>正好1格空间，无需支付<WOOD>来建造<FENCE>。"
+      "description": "打出此牌时，若你还没有牧场，可以立即用<FENCE>围出恰好1个农场格，无需为这些<FENCE>支付<WOOD>。"
     },
     "C171_YoungArtist": {
       "name": "年轻艺术家",
       "description": "在每回合的归家阶段，你可以支付1 <FOOD>，以执行一次__小改良__行动，或抽取2张新的小改良牌。"
     },
     "C172_FieldCounter": {
-      "name": "田地计数器",
+      "name": "田地清点员",
       "description": "每当其他玩家开垦一块<FIELD>时，在此卡上放置1<FOOD>。本局游戏一次，你可以将此卡翻面朝下，以获得其上的<FOOD>。"
     },
     "C173_TopOuter": {
-      "name": "顶层外部",
+      "name": "封顶工",
       "description": "每当游戏板扩展上的__space:house-building-56|建造房屋__行动格被使用时，你获得__space:traveling-players,traveling-players-56|流浪艺人__累积格上的所有<FOOD>。"
     },
     "C174_StoneCustodian": {
@@ -9157,7 +9157,7 @@
     },
     "C178_OnSiteReverend": {
       "name": "现场牧师",
-      "description": "在每个收获阶段开始时，你获得1个你选择的建筑资源。"
+      "description": "每次丰收开始时，你获得1份自选建材。"
     },
     "C179_BovinePioneer": {
       "name": "牛群拓荒者",
@@ -9445,7 +9445,8 @@
     },
     "D180_PartTimeWorker": {
       "name": "兼职工人",
-      "description": "每当你使用一个上面正好有2/4/6个货物的累积格时，你可以将1/2/3个货物留在该格上。如果你这样做，你获得1 <SHEEP>/<PIG>/<CATTLE>。"
+      "description": "每当你使用一个上面正好有2/4/6个货物的累积格时，你可以将1/2/3个货物留在该格上。如果你这样做，你获得1 <SHEEP>/<PIG>/<CATTLE>。",
+      "rules": "先取走格上的全部货物并安置动物，再决定是否退回一半货物换取动物。其他牌判断你这次取了多少货物时，按退回前的数量计算。"
     },
     "E087_MasterRenovator": {
       "name": "翻修大师",
@@ -9469,7 +9470,7 @@
     },
     "E097_Beneficiary": {
       "name": "继承人",
-      "description": "如果这是你的第3张职业卡，你可以立即支付1<FOOD> 作为学费来再打出一1张职业卡和/或支付对应费用打出1张小改良。"
+      "description": "若这是你打出的第3张职业牌，可以立即支付1<FOOD>学费再打出1张职业牌，或照常支付费用打出1张小改良。也可以两项都做。"
     },
     "E098_Prodigy": {
       "name": "神童",
@@ -10325,7 +10326,7 @@
     },
     "CFL040_Anatomist": {
       "name": "解剖学家",
-      "description": "在未翻开的第7、10和13回合行动格上各放置1个食客标记。这些回合开始时，你获得这个食客，你必须在当回合的最后一个轮次派遣该食客，且只能派遣到积累行动格上。",
+      "description": "在第7、10、13轮中，每个尚未翻开的轮次格上各放1个食客。相应轮次开始时，你获得该食客。本轮最后一次派人时，你可以派这个食客，但只能去累积格。",
       "rules": "",
       "prerequisite": ""
     },
@@ -10342,7 +10343,7 @@
       "prerequisite": ""
     },
     "CFL043_RubenesqueWoman": {
-      "name": "玛丽·德·美第奇",
+      "name": "鲁本斯笔下的女子",
       "description": "每回合，当你派遣你的第2名家庭成员去使用一个积累行动格时，你额外获得1份对应资源。每个丰收时节的喂养阶段，你必须额外支付1份食物。",
       "rules": "",
       "prerequisite": ""
@@ -10355,7 +10356,7 @@
     },
     "CFL045_SchoolDropout": {
       "name": "辍学者",
-      "description": "每回合的工作阶段中，如果你执行了“生娃”行动，而且之后其他家庭成员没有使用1至14回合行动格，在当回合，你可以派遣你新增的家庭成员执行行动（此时可以执行1-14回合行动格）且不算作“新生儿”。",
+      "description": "若你在工作阶段执行了__家庭增长__行动，且之后派出的其他家庭成员都没使用第1至14轮的轮次行动格，等其他成员全部行动完后，你可以立即把新生儿当作成人派出。新生儿可以使用轮次行动格。",
       "rules": "",
       "prerequisite": ""
     },
@@ -10366,14 +10367,14 @@
       "prerequisite": ""
     },
     "CFL047_FarmLawyer": {
-      "name": "彼得·勃鲁盖尔",
+      "name": "农场律师",
       "description": "打出此卡时，选择一名食物数量比你多的玩家，你获得你们食物数量差值的食物，然后将此卡加入该玩家的手牌。从牌库中抽取一张职业牌正面朝下放在你面前表示1张已打出的职业卡。",
       "rules": "",
       "prerequisite": ""
     },
     "CFL048_Botanist": {
       "name": "植物学家",
-      "description": "每当其他玩家从木头积累行动格获得恰好3根木头时，你获得1份食物。（不包括卡牌获得的木头，或者留下的木头。",
+      "description": "每当其他玩家从<WOOD>累积格恰好取走3<WOOD>时，你获得1<FOOD>。（只计从该格实际取走的<WOOD>，之后退回的也算，留在格上的和卡牌额外给的不算。）",
       "rules": "",
       "prerequisite": ""
     },
@@ -10391,7 +10392,7 @@
     },
     "CFL051_NorthSeaFisherman": {
       "name": "北海渔民",
-      "description": "每当你使用本回合新翻开的回合行动格时，你可以获得钓鱼积累行动格上的所有食物。其他玩家使用钓鱼积累行动格时额外获得1份食物。",
+      "description": "每当你使用本轮刚翻开的行动格时，可以取走__space:fishing|捕鱼__行动格上的所有<FOOD>。其他玩家每次使用捕鱼格时，额外获得1<FOOD>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -10403,13 +10404,13 @@
     },
     "CFL053_CafeSinger": {
       "name": "咖啡厅歌手",
-      "description": "每当你使用卖艺积累行动格时，你可以将1只羊转化为1份蔬菜/将1头牛转化为2份蔬菜。",
+      "description": "每当你使用__space:traveling-players,traveling-players-56|流浪艺人__行动格时，可以将1<SHEEP>换成1<VEGETABLE>，或将1<CATTLE>换成2<VEGETABLE>。",
       "rules": "",
       "prerequisite": ""
     },
     "CFL054_ChansonSinger": {
       "name": "法国民谣歌手",
-      "description": "每当你使用卖艺积累行动格时，你可以留下1/2/3/4份食物获得1木/1木+1砖/1木+1砖+1芦苇/1木+1砖+1芦苇+1石头",
+      "description": "每当你使用__space:traveling-players,traveling-players-56|流浪艺人__行动格时，可以在该格留下1至4<FOOD>。每留1<FOOD>，按1<WOOD>、1<CLAY>、1<REED>、1<STONE>的顺序获得下一份建材。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12389,24 +12390,24 @@
     },
     "CWM001_Amazon": {
       "name": "女战士",
-      "description": "每当你在第7/9/11/13回合使用钓鱼积累行动格时，你额外获得任意1只动物。",
+      "description": "第7、9、11、13轮，每当你使用__space:fishing|捕鱼__累积格时，额外获得1<SHEEP>、1<PIG>或1<CATTLE>，由你选择。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM002_AnimalBuyer": {
       "name": "动物商人",
-      "description": "每个丰收时节的收割阶段结束时，你可以1次购买至多2只任意动物。每只羊/猪/牛需要2/3/4份食物。",
+      "description": "每次丰收的田地阶段结束时，你可以一次购买至多2只动物。每只<SHEEP>需2<FOOD>，每只<PIG>需3<FOOD>，每只<CATTLE>需4<FOOD>。一次付清全部费用。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM003_ApplePicker": {
-      "name": "苹果小贩",
+      "name": "采苹果工",
       "description": "每当你使用小麦种子/蔬菜种子行动格时，你额外获得1根木头+1份食物。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM004_BargainingBakerr": {
-      "name": "业余面包师",
+      "name": "善议价的面包师",
       "description": "建造烤炉时，你可以自选一种建筑资源少付 1 份。建造带有烤面包标志的发展牌前，获得 1 <GRAIN>。烤炉指英文牌名含有「Oven」且带有烤面包标志的发展牌。",
       "rules": "",
       "prerequisite": ""
@@ -12431,7 +12432,7 @@
     },
     "CWM008_BreadCarrier": {
       "name": "面包运输工",
-      "description": "限1次：一旦任意玩家打出了烤炉，在之后的回合行动格上各放置1份食物。这些回合开始时，你获得对应的食物。",
+      "description": "若打出此牌时已有玩家拥有烤炉，立即在之后的每个轮次格上各放1<FOOD>。否则，在任意玩家首次建造烤炉时这样做。无论建造多少座烤炉，只放置一次。相应轮次开始时，领取该格上的<FOOD>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12466,7 +12467,7 @@
       "prerequisite": ""
     },
     "CWM014_CropRotator": {
-      "name": "轮耕农",
+      "name": "轮作农",
       "description": "每当你从一块<FIELD>移走最后一份<GRAIN>／<VEGETABLE>时，你可以立即在该<FIELD>上__播种__一份<VEGETABLE>／<GRAIN>。打出此牌时，立即从你的每块<FIELD>各拿取 1 份<GRAIN>或<VEGETABLE>放入个人供应区。",
       "rules": "",
       "prerequisite": ""
@@ -12497,13 +12498,13 @@
     },
     "CWM019_FamilyPlanner": {
       "name": "家庭计划者",
-      "description": "将当前回合数加4,7,10，在这些回合的行动格上各放置1个你供应区的家庭成员。这些回合开始时，你收回对应的家庭成员而且可以执行一次“生娃(需要空房间)”行动。",
+      "description": "在当前轮数分别加4、7、10所对应的轮次格上，各放1名供应区中的家庭成员。相应轮次开始时，将该成员收回供应区，并可执行1次__家庭增长（需要空房）__行动。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM020_FarmSchoolGraduate": {
       "name": "农校毕业生",
-      "description": "此卡只能作为第一张职业卡打出。打出此卡后，你不能再使用技能培训行动格来打出职业卡。每个丰收时节开始时，你可以支付2份食物作为技能培训费来打出一张职业卡。",
+      "description": "此牌必须是你打出的第一张职业牌。打出此牌后，你不能再使用__space:lessons,lessons-3,lessons-4,lessons-56-2f,lessons-56-variable|课程__行动格。每次丰收开始时，你可以支付2<FOOD>打出1张职业牌。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12539,7 +12540,7 @@
     },
     "CWM026_HedgeMaster": {
       "name": "篱笆大师",
-      "description": "每当你建造至少1根栅栏时，你获得1分。打出此卡时，你获得1次“围建栅栏”行动。",
+      "description": "每次建造至少1段<FENCE>，你获得1奖励<SCORE>。打出此牌时，你可以立即执行1次建造围栏行动。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12551,7 +12552,7 @@
     },
     "CWM028_Herdsman": {
       "name": "放牧人",
-      "description": "每当你使用临时工行动格时，你额外获得1只羊。第6回合起，改为额外获得1只羊/1只猪。",
+      "description": "每当你使用__space:day-laborer|打零工__行动格，额外获得1<SHEEP>。从第6轮起，你可以改拿1<BOAR>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12568,8 +12569,8 @@
       "prerequisite": ""
     },
     "CWM031_HumbleFarmboy": {
-      "name": "害羞的农孩",
-      "description": "打出此卡时，若距离游戏结束还有1/3/6/9个完整回合，则你立即获得1/2/3/4根木头。游戏结束时，打出卡牌最少的玩家都额外获得3分。",
+      "name": "谦逊的农家少年",
+      "description": "打出此牌时，按剩余的完整轮数立即获得<WOOD>。至少还剩1/3/6/9轮时，分别获得1/2/3/4<WOOD>，只取满足的最高一档。游戏结束时，打出牌数最少的每名玩家各得3奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12593,7 +12594,7 @@
     },
     "CWM035_Mailman": {
       "name": "邮差",
-      "description": "分别将2木、2砖、1芦苇、1石头放在任意4个已翻开的不同行动格上(无论是否被占据)。下一次使用此行动格的玩家可以支付给你1份食物，拿走对应的资源。(你不用支付食物)",
+      "description": "将2<WOOD>、2<CLAY>、1<REED>、1<STONE>分别放到4个不同的已翻开行动格上，无论是否已被占用。每次有玩家使用其中一格时，可以付你1<FOOD>取走该格的邮包。你自己可以免费取走。若放弃，邮包留在原格，直到有人取走。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12623,7 +12624,7 @@
     },
     "CWM040_Permaculturist": {
       "name": "垦荒者",
-      "description": "你可以在未使用的农场空格上播种小麦，且不需要与现有农田相邻。已播种小麦的空格视作已使用。你可以随时移除空格上的小麦，计分前你必须移除空格上的小麦。注：I90播种筒和Z324稻草人不能额外播种这些空格的小麦。",
+      "description": "你可以在农场未使用的格子上播种<GRAIN>，无需与已有的田相邻。播种后该格算已使用，不算田，额外播种麦田的效果不适用。你可以随时清除这些格子上的<GRAIN>，计分前必须全部清除。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12641,7 +12642,7 @@
     },
     "CWM043_ResourceLender": {
       "name": "资源放贷者",
-      "description": "每当你获得行动格上的建筑资源时，你可将其中1种建筑资源数量+1，然后将获得的所有建筑资源每回合1个以任意顺序依次放在之后未翻开的行动格上。这些回合开始时，你获得这份建筑资源。注：I251购苇商、I234购木商和I255购石商获得的资源可以发动此效果。",
+      "description": "每当你从行动格获得建材时，你可以额外拿1份同种建材，再将这次获得的全部建材按任意顺序依次放到之后的轮次格上，每格1份。相应轮次开始时，领取该格上的建材。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12659,7 +12660,7 @@
     },
     "CWM046_StoneCurator": {
       "name": "石头馆长",
-      "description": "每当你使用石头积累行动格时，你额外获得1份食物。游戏结束时，你每有2间石屋/2张费用包含石头的发展卡，你都额外获得1分。",
+      "description": "每当你使用<STONE>累积格，额外获得1<FOOD>。游戏结束时，每2间石屋和每2张印刷费用中含<STONE>的改良各为你额外提供1<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
@@ -12695,13 +12696,13 @@
     },
     "CWM052_TileMaker": {
       "name": "砖瓦制造工",
-      "description": "打出此卡时，若距离游戏结束还有1/3/6/9个完整回合，则你立即获得1/2/3/4块砖头。游戏结束时，砖屋数量最多的每位玩家都额外获得2分。",
+      "description": "打出此牌时，按剩余的完整轮数立即获得<CLAY>。至少还剩1/3/6/9轮时，分别获得1/2/3/4<CLAY>，只取满足的最高一档。游戏结束时，黏土房间最多的每名玩家各得2奖励<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
     "CWM053_VillageFool": {
       "name": "乡巴佬",
-      "description": "每回合开始时，你可以将1张手牌倒扣在此牌下，之后你不能再使用这张卡牌牌。游戏结束时，此牌下的每张牌除了第3、5、7、9张，都额外获得1分。",
+      "description": "每轮开始时，你可以将1张手牌背面朝上放在此牌下，之后不能再使用它。游戏结束时，除第3、5、7、9张外，此牌下的每张牌各为你额外提供1<SCORE>。",
       "rules": "",
       "prerequisite": ""
     },
