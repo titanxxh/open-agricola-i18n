@@ -5337,7 +5337,7 @@
     },
     "CFL005_Brabant": {
       "name": "布拉班特",
-      "description": "计分时，若<SHEEP>、<PIG>、<CATTLE>中恰有2种或3种你一只也没有，额外获得5<SCORE>。缺少动物种类的扣分照常计算。",
+      "description": "计分时，若你恰好缺少2种或3种动物，额外获得5<SCORE>。统计<SHEEP>、<PIG>和<CATTLE>，沼泽模式还统计<HORSE>。缺少动物种类的扣分照常计算。",
       "rules": "",
       "prerequisite": ""
     },
@@ -7683,7 +7683,7 @@
     },
     "CWM107_SlapdashRenovation": {
       "name": "仓促翻修",
-      "description": "在常规行动格上完成翻修后，本次派人结束时将该成员收回家，本轮稍后可再次派出。卡牌提供的翻修行动或行动格不算。",
+      "description": "在常规翻修行动格上完成翻修后，本次派人结束时可以将该成员收回家，本轮稍后可再次派出。卡牌提供的翻修行动或行动格不算。",
       "rules": "",
       "prerequisite": ""
     },

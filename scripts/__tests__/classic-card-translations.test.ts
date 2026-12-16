@@ -48,6 +48,7 @@ describe('classic translation sources', () => {
     expect(new Set([...cards(chinese), ...cards(deferred)]).size).toBe(1024)
     expect(cards(english).sort()).toEqual([
       'CE203_Shepherd',
+      'CFL005_Brabant',
       'CFL008_WoodenDraisine',
       'CFL016_JannekenPis',
       'CFL017_BobbinTable',
@@ -61,6 +62,7 @@ describe('classic translation sources', () => {
       'CFL058_GoldWeigher',
       'CI097_Slaughterhouse',
       'CWM093_Kindling',
+      'CWM107_SlapdashRenovation',
     ])
     const en = compileLanguagePack('en', english, english, {}).messages
     const zh = compileLanguagePack('zh', chinese, english, {}).messages
