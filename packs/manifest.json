@@ -10,10 +10,10 @@
         "sha256": "4e74d33c44e81f141098352a9687e28896dbf1645c48491ac40ddde026455719"
       },
       "cards": {
-        "file": "en-cards.7e2bc9af6e27e6a5.json",
-        "sha256": "7e2bc9af6e27e6a53ddfa4eff121220a8ae85eeaeb9aa968f7eeb85e78405d78"
+        "file": "en-cards.9771bb26bcbde361.json",
+        "sha256": "9771bb26bcbde36170d2ed9ff8eb725c1ce897a2dd5a76b520593ea58e28380a"
       },
-      "sourceSha256": "b7bb86f4c98c312c6aa499707708b3cbc9ab7c8f3964022dc35908b01b82bc11"
+      "sourceSha256": "7ad967fa3ab3aea6746ab92a0dda6fe6065301c6cd1f22453fe0659e16c92532"
     },
     {
       "id": "zh",
