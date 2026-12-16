@@ -3209,6 +3209,18 @@
       "description": "Once during the game, when you have at least 1 <FOOD>, 1 <GRAIN>, and 1 <VEGETABLE> in your personal supply and 1 <SHEEP> and 1 <PIG> on your farmyard, you may choose not to place any people in a round and instead receive 7 bonus <SCORE>.",
       "rules": "",
       "prerequisite": "At most 1 Occupation"
+    },
+    "M090_WinterStorehouse": {
+      "description": "Place 3 usage counters on this card. At any time except during a payment, you may return 1 counter to replenish your <FUEL> and <FOOD> to 2 of each. Keep any excess."
+    },
+    "M023_EdgeOfTheForest": {
+      "description": "You immediately get 1 <FOOD> for each edge shared by a <FOREST> and a <FIELD> on your farm, and 1 <FUEL> for each edge shared by a <FOREST> and a <MOOR>."
+    },
+    "M113_LivingHistoryMuseum": {
+      "description": "Pay 1 <CLAY> less for the Heating Oven and the Ceramics Stall, 1 <STONE> less for the Tiled Oven and the Village Church, 1 <WOOD> less for the Riding Stables and the Furniture Stall, and 1 <REED> less for the Basket Stall. The Museum of the Moors starts under the Peat-charcoal Kiln."
+    },
+    "M063_PastoralLetter": {
+      "description": "You may immediately move the Village Church above the __Well__. From the next round on, you may build the Village Church at its usual cost immediately after a person’s action. During scoring, the Church and Village Church are each worth 1 additional bonus <SCORE> for you."
     }
   },
   "occupations": {
@@ -3933,6 +3945,9 @@
       "description": "Whenever another player plays an improvement with 2 or more printed <SCORE> (excluding bonus <SCORE>), they must first pay you 1 <FOOD>.",
       "rules": "The buyer must have 1 <FOOD> in their supply before choosing the improvement. They may use an anytime conversion beforehand.",
       "prerequisite": ""
+    },
+    "D180_PartTimeWorker": {
+      "rules": "First collect all the goods and house any animals. You may then return half the goods to the space for the indicated animal. Other cards count the amount you took before returning any goods."
     }
   },
   "log": {
