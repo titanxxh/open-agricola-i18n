@@ -3081,6 +3081,174 @@
     "E067_GrainBag": {
       "description": "Each time you use the __space:grain-seeds|Grain Seeds__ action space, you get 1 additional <GRAIN> for each <BAKE>-improvement you have."
     },
+    "F018_RotherhamPlow": {
+      "name": "Rotherham Plow",
+      "description": "Each time you use the __space:farmland|Farmland__ action space, you can plow 1 additional Field if you place it such that it is neither orthogonally nor diagonally adjacent to the first."
+    },
+    "F019_GroundPickaxePlow": {
+      "name": "Ground Pickaxe Plow",
+      "description": "Once this game, when you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can place 1 <WOOD> from your supply on 1 or 2 adjacent action spaces to plow 1 or 2 additional Fields, respectively."
+    },
+    "F020_IronPlow": {
+      "name": "Iron Plow",
+      "description": "Once this game, when you use the __space:farmland|Farmland__ action space, you can plow 2 Fields instead of 1 and take a __Sow__ action afterward."
+    },
+    "F021_BackDoor": {
+      "name": "Back Door",
+      "description": "When you play this card, if the __space:wish-children|Basic Wish for Children__ action space is occupied by another player, you can immediately place a Person on that space and use it."
+    },
+    "F023_PrivateSchool": {
+      "name": "Private School",
+      "description": "This card is a __space:lessons,lessons-3,lessons-4,lessons-56-2f,lessons-56-variable|Lessons__ action space for all. A player who uses it must pay you 1 <FOOD> as the Occupation cost. You pay nothing to use it."
+    },
+    "F025_SlapdashRenovation": {
+      "name": "Slapdash Renovation",
+      "description": "Immediately after each time you use the __space:house-redevelopment|House Redevelopment__ or __space:farm-redevelopment|Farm Redevelopment__ action space, you can return the Person from that action space to your House."
+    },
+    "F040_TripToTheLake": {
+      "name": "Trip to the Lake",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you get an additional 1 <FOOD> and 1 <WOOD>."
+    },
+    "F042_FishingPier": {
+      "name": "Fishing Pier",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you can also take 1 Building Resource from any other accumulation space."
+    },
+    "F049_SwimmingStudio": {
+      "name": "Swimming Studio",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you can also use this card to exchange 1 <WOOD> for 3 <FOOD>."
+    },
+    "F052_FishHook": {
+      "name": "Fish Hook",
+      "description": "Immediately before each time you use an action space orthogonally adjacent to the __space:fishing|Fishing__ accumulation space, you can take 1 <FOOD> from __space:fishing|Fishing__, if there is any."
+    },
+    "F057_WormBait": {
+      "name": "Worm Bait",
+      "description": "Each time you use the __space:farmland|Farmland__ action space, add 2 <FOOD> from the general supply to this card. You get the <FOOD> on this card when you use the __space:fishing|Fishing__ accumulation space. Each Harvest, return 1 <FOOD> from this card to the general supply."
+    },
+    "F066_GrainElevator": {
+      "name": "Grain Elevator",
+      "description": "Each Preparation Phase, add 1 <GRAIN> from the general supply to this card, up to 1 per opponent. When you/an opponent uses __space:grain-seeds|Grain Seeds__, take/discard all <GRAIN> from this card."
+    },
+    "F067_GardenersBothy": {
+      "name": "Gardener's Bothy",
+      "description": "Immediately after each time you use the __space:farmland|Farmland__/__space:cultivation|Cultivation__ action space, you can move that Person to this card to get 1 <GRAIN>/<VEGETABLE>."
+    },
+    "F068_VegetableScoop": {
+      "name": "Vegetable Scoop",
+      "description": "Each time you use the __space:vegetable-seeds|Vegetable Seeds__ action space, you get 1 additional <VEGETABLE>."
+    },
+    "F072_TuileriesGarden": {
+      "name": "Tuileries Garden",
+      "description": "Immediately after each time you use the __space:farmland|Farmland__ action space, you get your choice of 1 additional <GRAIN> or <VEGETABLE>, which you can immediately sow."
+    },
+    "F079_ParkCemetery": {
+      "name": "Park Cemetery",
+      "description": "Place 3 <STONE> from the general supply on the __space:farmland|Farmland__ action space. A player who uses the __space:farmland|Farmland__ action space can also take 1 such <STONE>. Once all are taken, you can discard this card to plow 1 Field."
+    },
+    "G009_DairySupply": {
+      "name": "Dairy Supply",
+      "description": "If the __space:fishing|Fishing__ accumulation space is occupied, you immediately get 1 <SHEEP>. If the __space:sheep-market|Sheep Market__ accumulation space is occupied, you immediately get 1 <CATTLE>."
+    },
+    "G012_EelFarm": {
+      "name": "Eel Farm",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, mark an unused Farmyard space with an Arrow token. This becomes used, can hold max. 1 Animal, and forms a natural border for Pastures."
+    },
+    "G017_PlowFeast": {
+      "name": "Plow Feast",
+      "description": "When you play this card, each player can immediately pay 2 <FOOD> to plow 1 Field, placing one of the <FOOD> paid on the __space:grain-seeds|Grain Seeds__ action space."
+    },
+    "G019_ScrapyardPlow": {
+      "name": "Scrapyard Plow",
+      "description": "Each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can remove 1 Minor Improvement in your hand from play to plow 1 additional Field."
+    },
+    "G020_GuestPlow": {
+      "name": "Guest Plow",
+      "description": "As long as you have more Rooms than People, each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can plow 1 additional Field."
+    },
+    "G026_FruitTart": {
+      "name": "Fruit Tart",
+      "description": "Each time you use the __space:grain-seeds|Grain Seeds__ or __space:vegetable-seeds|Vegetable Seeds__ action space, you can also take a __Bake Bread__ action."
+    },
+    "G028_Dictionary": {
+      "name": "Dictionary",
+      "description": "You can use the __space:lessons,lessons-3,lessons-4,lessons-56-2f,lessons-56-variable|Lessons__ action space even if it is occupied. During scoring, if you have 7 Occupations in play, you get 1 <SCORE>."
+    },
+    "G064_BoarTrap": {
+      "name": "Boar Trap",
+      "description": "Each time you use the __space:grain-seeds|Grain Seeds__ action space, you also get 1 <PIG>."
+    },
+    "G065_Lorelei": {
+      "name": "Lorelei",
+      "description": "Each time any player (including you) uses the __space:fishing|Fishing__ accumulation space, you can pay them 1 <FOOD> to get 1 <GRAIN>."
+    },
+    "G070_FallenLeaves": {
+      "name": "Fallen Leaves",
+      "description": "Place 2 <REED> from the general supply on the __space:grain-seeds|Grain Seeds__ action space. Any player who uses it can also take 1 such <REED>. Once there is no <REED> left, you get 1 <VEGETABLE>."
+    },
+    "G076_MangroveTree": {
+      "name": "Mangrove Tree",
+      "description": "Each time you place a Person on the __space:reed-bank|Reed Bank__ or __space:fishing|Fishing__ accumulation space, you also get 1 <WOOD>."
+    },
+    "G084_OysterRecipe": {
+      "name": "Oyster Recipe",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you can also breed one type of Animal on your Farm."
+    },
+    "H015_WebSaw": {
+      "name": "Web Saw",
+      "description": "Each time you use the __space:farm-expansion|Farm Expansion__ action space, additionally or alternatively, you can build both 1 Wood Room and 1 Stable for a total of 5 <WOOD> and 1 <REED>."
+    },
+    "H018_RidingPlow": {
+      "name": "Riding Plow",
+      "description": "Place 4 Field tiles on this card. Twice this game, when you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can also plow up to 2 Fields from this card."
+    },
+    "H019_DiskPlow": {
+      "name": "Disk Plow",
+      "description": "Each time you use the __space:fencing|Fencing__ action space, you can also plow 1 Field. This must be orthogonally adjacent to both a newly fenced Pasture space and an existing Field."
+    },
+    "H022_SpeculoosBakery": {
+      "name": "Speculoos Bakery",
+      "description": "Each time you use the __space:grain-utilization|Grain Utilization__ action space, you can also pay 1 <GRAIN>. If you do, you can place a Person from your supply later that Round."
+    },
+    "H023_HouseBoat": {
+      "name": "House Boat",
+      "description": "Place 2 <WOOD> on this card. On your Turn, you can return 1 <WOOD> from this card to place a Person from your supply on the unoccupied __space:fishing|Fishing__ accumulation space."
+    },
+    "H026_FishingEquipment": {
+      "name": "Fishing Equipment",
+      "description": "Each time after you take exactly 1 or 2 <FOOD> from the __space:fishing|Fishing__ accumulation space, you can also take a __Major__ or __Minor Improvement__ action, respectively."
+    },
+    "H028_DaycareCenter": {
+      "name": "Daycare Center",
+      "description": "Each time after you use the __space:wish-children,urgent-wish-children,modest-wish-children-56|Wish for Children__ action space when a __space:lessons,lessons-3,lessons-4,lessons-56-2f,lessons-56-variable|Lessons__ action space is unoccupied, you can use the latter without paying an Occupation cost if you place 1 <WOOD> on it."
+    },
+    "H042_BeachHuts": {
+      "name": "Beach Huts",
+      "description": "Each time you use the __space:fishing|Fishing__ or __space:reed-bank|Reed Bank__ accumulation space, you can also either place 1 Stable between them at no cost or get 1 <FOOD> and 1 <REED> per Stable there."
+    },
+    "H049_FishingRod": {
+      "name": "Fishing Rod",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you get 1 additional <FOOD>. From Round 8 on, you get 2 additional <FOOD> instead of 1."
+    },
+    "H053_LandingNet": {
+      "name": "Landing Net",
+      "description": "Each time you use the __space:reed-bank|Reed Bank__ or (with 3 or more players) __space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|Resource Market__ action space, you get an additional 2 <FOOD> or 1 <FOOD>, respectively."
+    },
+    "H066_GrainCart": {
+      "name": "Grain Cart",
+      "description": "Each time you use the __space:grain-seeds|Grain Seeds__ action space, you get 2 additional <GRAIN>."
+    },
+    "H067_Clapper": {
+      "name": "Clapper",
+      "description": "You immediately get 1 <GRAIN>. Each time you use a __space:wish-children,urgent-wish-children,modest-wish-children-56|Wish for Children__ action space, add 1 additional <GRAIN> from the general supply to each of your Grain Fields."
+    },
+    "H074_Spinney": {
+      "name": "Spinney",
+      "description": "Each time before another player uses the __space:forest|Forest__ accumulation space, you get 1 <WOOD> from that space."
+    },
+    "H079_SurfaceMine": {
+      "name": "Surface Mine",
+      "description": "Each time you use the __space:day-laborer|Day Laborer__ action space, you also get 3 <STONE>."
+    },
     "M041_CattleCollar": {
       "description": "Each time after you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space or take the __moor:slash-and-burn|Slash and Burn__ special action, if you have at least 1 <CATTLE>, you can plow 1 additional <FIELD>."
     },
@@ -3957,6 +4125,142 @@
     },
     "D180_PartTimeWorker": {
       "rules": "Take all goods and house any animals. You may then return half for the animal shown. Other cards count the full amount taken."
+    },
+    "F093_ForestFarmer": {
+      "name": "Forest Farmer",
+      "description": "At the end of each of at most 3 Work Phases, you can pay 1 <WOOD> to use an unoccupied action space with your Person on the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space."
+    },
+    "F097_FarmSchoolGraduate": {
+      "name": "Farm School Graduate",
+      "description": "You can only play this card as your first Occupation. You may no longer use any __space:lessons,lessons-3,lessons-4,lessons-56-2f,lessons-56-variable|Lessons__ action spaces. At the start of each Harvest, you can pay 2 <FOOD> to play an Occupation."
+    },
+    "F105_FoodConnoisseur": {
+      "name": "Food Connoisseur",
+      "description": "Pile (from bottom to top) 1 <CLAY>, 1 <VEGETABLE>, 1 <STONE>, 1 <GRAIN>, 1 <WOOD>, and 1 <REED> on this card. Each time you use the __space:day-laborer|Day Laborer__, __space:fishing|Fishing__, or __space:traveling-players,traveling-players-56|Traveling Players__ action space, you also get the top Good from the pile."
+    },
+    "F113_CarrotFarmer": {
+      "name": "Carrot Farmer",
+      "description": "Place 3 <VEGETABLE> on this card. Each time you use the __space:farmland|Farmland__ action space, you can buy one of these <VEGETABLE> for 1 <FOOD>."
+    },
+    "F130_FishermansApprentice": {
+      "name": "Fisherman's Apprentice",
+      "description": "Each time another player uses the __space:fishing|Fishing__ accumulation space, you can pay them 1 <FOOD> to immediately play an Occupation without paying an Occupation cost."
+    },
+    "F144_HarborMaster": {
+      "name": "Harbor Master",
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you also get 1 <REED>. Each time another player uses it, you get 1 <REED> and 1 <FOOD>."
+    },
+    "F155_ArtDirector": {
+      "name": "Art Director",
+      "description": "Each time you use the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, you get 1 additional <FOOD> and 1 Building Resource of your choice."
+    },
+    "F161_Godfather": {
+      "name": "Godfather",
+      "description": "Immediately before each time you use an action space that is orthogonally adjacent to an occupied __space:wish-children,urgent-wish-children,modest-wish-children-56|Wish for Children__ action space, you get 1 <GRAIN>."
+    },
+    "G094_CompostFarmer": {
+      "name": "Compost Farmer",
+      "description": "Each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can also build exactly 1 Stable for 1 <WOOD>."
+    },
+    "G104_MasterOfNone": {
+      "name": "Master of None",
+      "description": "Place 2 <FOOD> on __space:farm-expansion|Farm Expansion__, 1 <GRAIN> on __space:farmland|Farmland__, 1 <STONE> on __Major Improvement__, and 1 <PIG> on __Fencing__, if revealed. You get the Goods after you use these action spaces."
+    },
+    "G114_Synergizer": {
+      "name": "Synergizer",
+      "description": "Each time you use the __space:farmland|Farmland__ action space, add 1 or 3 to the current Round and place 1 <GRAIN> or <VEGETABLE> on the corresponding Round space, respectively. At the start of that Round, you get the Crop."
+    },
+    "G128_PlowDealMaker": {
+      "name": "Plow Deal Maker",
+      "description": "Each time another player uses the __space:farmland|Farmland__ action space, you can pay that player 2 <FOOD> to also plow 1 Field."
+    },
+    "G129_Drunkard": {
+      "name": "Drunkard",
+      "description": "At the start of each Round, you can pay 1 <FOOD>. If you do, at the end of that Round's Work Phase, you can use an unoccupied action space with your Person from __space:grain-seeds|Grain Seeds__."
+    },
+    "G133_RiverPig": {
+      "name": "River Pig",
+      "description": "At the start of each odd-numbered Round, place 1 <WOOD> from the general supply on the __space:fishing|Fishing__ accumulation space. During scoring, you can pay 3 or 5 <WOOD> to get 2 or 3 <SCORE>, respectively."
+    },
+    "G144_Riverman": {
+      "name": "Riverman",
+      "description": "Each time you place a Person on the __space:reed-bank|Reed Bank__ accumulation space, you can also either get 2 <FOOD> or pay 1 <FOOD> to get 1 additional <REED>."
+    },
+    "G150_Rogue": {
+      "name": "Rogue",
+      "description": "Once per Round, if you have no Minor Improvements in play, you can use an occupied action space (except __space:meeting-place|Meeting Place__)."
+    },
+    "G154_SealTrainer": {
+      "name": "Seal Trainer",
+      "description": "Each time you use __space:fishing|Fishing__, you can place the <FOOD> here. You can remove it at any time. Each time you use __space:traveling-players,traveling-players-56|Traveling Players__, you can buy 2 <SCORE> for 1 of that <FOOD>."
+    },
+    "G165_ChessPlayer": {
+      "name": "Chess Player",
+      "description": "Each time you use the __space:reed-bank|Reed Bank__ accumulation space, you also get 1 <STONE>. Each time you use the __space:sheep-market|Sheep Market__ accumulation space, you also get 1 <PIG>."
+    },
+    "G166_CattleRancher": {
+      "name": "Cattle Rancher",
+      "description": "Each time you use the __space:day-laborer|Day Laborer__ action space, you can also buy 1 <CATTLE> for 1 <FOOD>. From Round 6 on, the <CATTLE> costs nothing."
+    },
+    "H097_PrimarySchoolTeacher": {
+      "name": "Primary School Teacher",
+      "description": "At the end of the Returning Home Phase of each Round in which you have at least 1 Newborn, you get 2 <FOOD> and you can use the effect of a __space:lessons,lessons-3,lessons-4,lessons-56-2f,lessons-56-variable|Lessons__ action space."
+    },
+    "H109_ElderlyPerson": {
+      "name": "Elderly Person",
+      "description": "Immediately place 2 <FOOD> here. You can take it at any time. After each Returning Home Phase, you can spend 1 <FOOD> from here to take a __space:fishing|Fishing__ or __Bake Bread__ action."
+    },
+    "H111_MasterBaker": {
+      "name": "Master Baker",
+      "description": "Each time before you use the __space:grain-utilization|Grain Utilization__ action space, you get 1 <GRAIN>. Each time another player bakes Bread, you can also take a __Bake Bread__ action."
+    },
+    "H124_StoneCarrier": {
+      "name": "Stone Carrier",
+      "description": "Immediately, and each time you use a Stone accumulation space, you get 1 additional <STONE>. On the __space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|Resource Market__ action space (with 3+ players), you can buy 1 additional <STONE> for 1 <FOOD>."
+    },
+    "H126_RenovationAssistant": {
+      "name": "Renovation Assistant",
+      "description": "Each time you use the __space:day-laborer|Day Laborer__ action space, you can also buy 2 <CLAY>, 2 <REED>, and 2 <STONE> for a total cost of 2 <FOOD> plus 1 <FOOD> for each remaining Harvest."
+    },
+    "H142_LandAgent": {
+      "name": "Land Agent",
+      "description": "When you play this card, you immediately get 1 <VEGETABLE>. Each time you use the __space:vegetable-seeds|Vegetable Seeds__ action space, you also get 1 <GRAIN>."
+    },
+    "H149_FoundingFather": {
+      "name": "Founding Father",
+      "description": "Each time another player uses the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, mark 1 Stable in your supply. Each time you build or play an Improvement, you can build 1 marked Stable at no cost."
+    },
+    "H150_FieldWarden": {
+      "name": "Field Warden",
+      "description": "You can use the __space:vegetable-seeds|Vegetable Seeds__, __space:farmland|Farmland__, and __space:cultivation|Cultivation__ action spaces even if they are occupied by another player's Person."
+    },
+    "H151_HeadOfTheFamily": {
+      "name": "Head of the Family",
+      "description": "You can use any of the __space:wish-children,urgent-wish-children,modest-wish-children-56|Wish for Children__ action spaces and any action spaces that allow you to build Rooms even if they are occupied by another player's Person."
+    },
+    "H154_WoodcarvingArtist": {
+      "name": "Woodcarving Artist",
+      "description": "Each time you use the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, you can also buy up to 1 <GRAIN>, 1 <REED>, and 1 <SCORE> for 1 <WOOD> each."
+    },
+    "H155_Storyteller": {
+      "name": "Storyteller",
+      "description": "Immediately after each time you use the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, you can buy exactly 1 <VEGETABLE>/<PIG>/<CATTLE> for 1/1/2 <FOOD>. If you do, place the <FOOD> on the accumulation space."
+    },
+    "H157_Dancer": {
+      "name": "Dancer",
+      "description": "Each time you use the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, if you get less than 4 <FOOD> from the space, you get the difference (to 4 <FOOD>) from the general supply."
+    },
+    "H161_Sowman": {
+      "name": "Sowman",
+      "description": "Each time another player uses the __space:meeting-place|Meeting Place__ action space, you can sow Crops in exactly one Field."
+    },
+    "H163_StrongMan": {
+      "name": "Strong Man",
+      "description": "Each time you use the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, you can spend 0/1/2 <FOOD> from that space to buy 1/2/4 different Building Resources."
+    },
+    "H165_Swineherd": {
+      "name": "Swineherd",
+      "description": "Each time you use the __space:pig-market|Pig Market__ accumulation space, you get an additional 1 <PIG> and 1 <FOOD>."
     }
   },
   "log": {
