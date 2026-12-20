@@ -2453,7 +2453,7 @@
     },
     "A128_RiparianBuilder": {
       "name": "Riparian Builder",
-      "description": "Each time another player uses the __Reed Bank__ accumulation space, you can build a room: if you build a clay/stone room, you get a discount of 1 <CLAY>/2 <STONE>."
+      "description": "Each time another player uses the __Reed Bank__ accumulation space, you can build a room: if you build a <CLAY>/<STONE> room, you get a discount of 1 <CLAY>/2 <STONE>."
     },
     "A136_DrudgeryReeve": {
       "name": "Drudgery Reeve",
@@ -2461,7 +2461,7 @@
     },
     "A014_CarpentersHammer": {
       "name": "Carpenter's Hammer",
-      "description": "Each time you build at least 2 wood/clay/stone rooms at once, you get a total discount of 2 <REED> as well as 2 <WOOD>/3 <CLAY>/4 <STONE>."
+      "description": "Each time you build at least 2 <WOOD>/<CLAY>/<STONE> rooms at once, you get a total discount of 2 <REED> as well as 2 <WOOD>/3 <CLAY>/4 <STONE>."
     },
     "A017_ReclamationPlow": {
       "name": "Reclamation Plow",
@@ -3812,7 +3812,7 @@
       "description": "Each time you use the __space:grain-utilization|Grain Utilization__ action space, you also get 2 <CLAY> and 1 <WOOD>."
     },
     "A128_RiparianBuilder": {
-      "description": "Each time another player uses the __space:reed-bank|Reed Bank__ accumulation space, you can build a room: if you build a <CLAY>/stone room, you get a discount of 1 <CLAY>/2 <STONE>."
+      "description": "Each time another player uses the __space:reed-bank|Reed Bank__ accumulation space, you can build a room: if you build a <CLAY>/<STONE> room, you get a discount of 1 <CLAY>/2 <STONE>."
     },
     "A129_Swagman": {
       "description": "Immediately after each time you use the __space:farm-expansion|Farm Expansion__ or __space:grain-seeds|Grain Seeds__ action space, you can use the respective other space with the same person (even if it is occupied)."

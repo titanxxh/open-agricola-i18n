@@ -2441,7 +2441,7 @@
     },
     "A014_CarpentersHammer": {
       "name": "工匠的铁锤",
-      "description": "每当你一次建造至少 2 间木/黏土/石房，合计减 2 <REED>，并再减 2 <WOOD>/3 <CLAY>/4 <STONE>。"
+      "description": "每当你一次建造至少 2 间<WOOD>/<CLAY>/<STONE>房间，合计减 2 <REED>，并再减 2 <WOOD>/3 <CLAY>/4 <STONE>。"
     },
     "A017_ReclamationPlow": {
       "name": "开荒犁",
@@ -4371,7 +4371,7 @@
     },
     "F014_Gimlet": {
       "name": "手钻",
-      "description": "你建造每个木/黏土/石房间时少支付1<WOOD>/<CLAY>/<STONE>。每回合一次，当你建造<STABLE>时，至多2个<STABLE>每个少支付1<WOOD>。"
+      "description": "你建造每个<WOOD>/<CLAY>/<STONE>房间时少支付1<WOOD>/<CLAY>/<STONE>。每回合一次，当你建造<STABLE>时，至多2个<STABLE>每个少支付1<WOOD>。"
     },
     "F015_EncirclingWall": {
       "name": "环形围墙",
@@ -8976,7 +8976,7 @@
     },
     "A128_RiparianBuilder": {
       "name": "河岸建造工",
-      "description": "每当其他玩家使用 __space:reed-bank|芦苇河岸__ 累积格时，你可以建造 1 间房：若建造黏土/石屋，费用减 1 <CLAY>/2 <STONE>。"
+      "description": "每当其他玩家使用 __space:reed-bank|芦苇河岸__ 累积格时，你可以建造 1 间房：若建造<CLAY>/<STONE>房间，费用减 1 <CLAY>/2 <STONE>。"
     },
     "A106_SlurrySpreader": {
       "name": "粪浆撒播器",
@@ -9613,7 +9613,7 @@
     },
     "A167_BreederBuyer": {
       "name": "种畜采购商",
-      "description": "每当你在同一回合建造至少1个<WOOD>/<CLAY>/石料房间和至少1个<STABLE>时，你额外获得1 <SHEEP>/<PIG>/<CATTLE>。"
+      "description": "每当你在同一回合建造至少1个<WOOD>/<CLAY>/<STONE>房间和至少1个<STABLE>时，你额外获得1 <SHEEP>/<PIG>/<CATTLE>。"
     },
     "A168_AnimalTeacher": {
       "name": "畜牧教师",
@@ -10406,7 +10406,7 @@
     },
     "D123_RenovationPreparer": {
       "name": "翻修筹划人",
-      "description": "每当你建造一个新的<WOOD>/黏土房间时，你获得2 <CLAY>/2 <STONE>。"
+      "description": "每当你建造一个新的<WOOD>/<CLAY>房间时，你获得2 <CLAY>/2 <STONE>。"
     },
     "D125_ForestTrader": {
       "name": "森林交易员",
@@ -10823,7 +10823,7 @@
     },
     "E168_AnimalTamersApprentice": {
       "name": "驯兽师学徒",
-      "description": "在每轮开始时，你获得1 <SHEEP>/<PIG>/<CATTLE>，每间你房屋中未被占用的<WOOD>/<CLAY>/石料房间。"
+      "description": "在每轮开始时，你获得1 <SHEEP>/<PIG>/<CATTLE>，每间你房屋中未被占用的<WOOD>/<CLAY>/<STONE>房间。"
     },
     "F085_CountryDoctor": {
       "name": "乡村医生",
@@ -10835,7 +10835,7 @@
     },
     "F087_Heiress": {
       "name": "女继承人",
-      "description": "在第6/10/13回合即将开始前，若可能，你可以建造1个木/黏土/石房间，并少支付0<WOOD>/1<CLAY>/2<STONE>。"
+      "description": "在第6/10/13回合即将开始前，若可能，你可以建造1个<WOOD>/<CLAY>/<STONE>房间，并少支付0<WOOD>/1<CLAY>/2<STONE>。"
     },
     "F088_FenceDealer": {
       "name": "围栏商",
@@ -11067,7 +11067,7 @@
     },
     "F145_Miser": {
       "name": "吝啬鬼",
-      "description": "每当你使用行动格建造恰好1个木/黏土/石房间时，你可以少支付1<WOOD>/<CLAY>/<STONE>和1<REED>。"
+      "description": "每当你使用行动格建造恰好1个<WOOD>/<CLAY>/<STONE>房间时，你可以少支付1<WOOD>/<CLAY>/<STONE>和1<REED>。"
     },
     "F146_SculptorsSon": {
       "name": "雕刻家之子",
