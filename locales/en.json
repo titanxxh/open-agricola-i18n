@@ -3083,19 +3083,19 @@
     },
     "F018_RotherhamPlow": {
       "name": "Rotherham Plow",
-      "description": "Each time you use the __space:farmland|Farmland__ action space, you can plow 1 additional Field if you place it such that it is neither orthogonally nor diagonally adjacent to the first."
+      "description": "Each time you use the __space:farmland|Farmland__ action space, you can plow 1 additional <FIELD> if you place it such that it is neither orthogonally nor diagonally adjacent to the first."
     },
     "F019_GroundPickaxePlow": {
       "name": "Ground Pickaxe Plow",
-      "description": "Once this game, when you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can place 1 <WOOD> from your supply on 1 or 2 adjacent action spaces to plow 1 or 2 additional Fields, respectively."
+      "description": "Once this game, when you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can place 1 <WOOD> from your supply on 1 or 2 adjacent action spaces to plow 1 or 2 additional <FIELD>, respectively."
     },
     "F020_IronPlow": {
       "name": "Iron Plow",
-      "description": "Once this game, when you use the __space:farmland|Farmland__ action space, you can plow 2 Fields instead of 1 and take a __Sow__ action afterward."
+      "description": "Once this game, when you use the __space:farmland|Farmland__ action space, you can plow 2 <FIELD> instead of 1 and take a __Sow__ action afterward."
     },
     "F021_BackDoor": {
       "name": "Back Door",
-      "description": "When you play this card, if the __space:wish-children|Basic Wish for Children__ action space is occupied by another player, you can immediately place a Person on that space and use it."
+      "description": "When you play this card, if the __space:wish-children|Wish for Children__ action space is occupied by another player, you can immediately place a Person on that space and use it."
     },
     "F023_PrivateSchool": {
       "name": "Private School",
@@ -3143,7 +3143,7 @@
     },
     "F079_ParkCemetery": {
       "name": "Park Cemetery",
-      "description": "Place 3 <STONE> from the general supply on the __space:farmland|Farmland__ action space. A player who uses the __space:farmland|Farmland__ action space can also take 1 such <STONE>. Once all are taken, you can discard this card to plow 1 Field."
+      "description": "Place 3 <STONE> from the general supply on the __space:farmland|Farmland__ action space. A player who uses the __space:farmland|Farmland__ action space can also take 1 such <STONE>. Once all are taken, you can discard this card to plow 1 <FIELD>."
     },
     "G009_DairySupply": {
       "name": "Dairy Supply",
@@ -3155,15 +3155,15 @@
     },
     "G017_PlowFeast": {
       "name": "Plow Feast",
-      "description": "When you play this card, each player can immediately pay 2 <FOOD> to plow 1 Field, placing one of the <FOOD> paid on the __space:grain-seeds|Grain Seeds__ action space."
+      "description": "When you play this card, each player can immediately pay 2 <FOOD> to plow 1 <FIELD>, placing one of the <FOOD> paid on the __space:grain-seeds|Grain Seeds__ action space."
     },
     "G019_ScrapyardPlow": {
       "name": "Scrapyard Plow",
-      "description": "Each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can remove 1 Minor Improvement in your hand from play to plow 1 additional Field."
+      "description": "Each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can remove 1 Minor Improvement in your hand from play to plow 1 additional <FIELD>."
     },
     "G020_GuestPlow": {
       "name": "Guest Plow",
-      "description": "As long as you have more Rooms than People, each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can plow 1 additional Field."
+      "description": "As long as you have more Rooms than People, each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can plow 1 additional <FIELD>."
     },
     "G026_FruitTart": {
       "name": "Fruit Tart",
@@ -3195,15 +3195,15 @@
     },
     "H015_WebSaw": {
       "name": "Web Saw",
-      "description": "Each time you use the __space:farm-expansion|Farm Expansion__ action space, additionally or alternatively, you can build both 1 Wood Room and 1 Stable for a total of 5 <WOOD> and 1 <REED>."
+      "description": "Each time you use the __space:farm-expansion|Farm Expansion__ action space, additionally or alternatively, you can build both 1 Wood Room and 1 <STABLE> for a total of 5 <WOOD> and 1 <REED>."
     },
     "H018_RidingPlow": {
       "name": "Riding Plow",
-      "description": "Place 4 Field tiles on this card. Twice this game, when you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can also plow up to 2 Fields from this card."
+      "description": "Place 4 <FIELD> tiles on this card. Twice this game, when you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can also plow up to 2 <FIELD> from this card."
     },
     "H019_DiskPlow": {
       "name": "Disk Plow",
-      "description": "Each time you use the __space:fencing|Fencing__ action space, you can also plow 1 Field. This must be orthogonally adjacent to both a newly fenced Pasture space and an existing Field."
+      "description": "Each time you use the __space:fencing|Fencing__ action space, you can also plow 1 <FIELD>. This must be orthogonally adjacent to both a newly fenced Pasture space and an existing <FIELD>."
     },
     "H022_SpeculoosBakery": {
       "name": "Speculoos Bakery",
@@ -3215,7 +3215,7 @@
     },
     "H026_FishingEquipment": {
       "name": "Fishing Equipment",
-      "description": "Each time after you take exactly 1 or 2 <FOOD> from the __space:fishing|Fishing__ accumulation space, you can also take a __Major__ or __Minor Improvement__ action, respectively."
+      "description": "Each time after you take exactly 1 or 2 <FOOD> from the __space:fishing|Fishing__ accumulation space, you can also take a __Major Improvement__ or __Minor Improvement__ action, respectively."
     },
     "H028_DaycareCenter": {
       "name": "Daycare Center",
@@ -3223,7 +3223,7 @@
     },
     "H042_BeachHuts": {
       "name": "Beach Huts",
-      "description": "Each time you use the __space:fishing|Fishing__ or __space:reed-bank|Reed Bank__ accumulation space, you can also either place 1 Stable between them at no cost or get 1 <FOOD> and 1 <REED> per Stable there."
+      "description": "Each time you use the __space:fishing|Fishing__ or __space:reed-bank|Reed Bank__ accumulation space, you can also either place 1 <STABLE> between them at no cost or get 1 <FOOD> and 1 <REED> per <STABLE> there."
     },
     "H049_FishingRod": {
       "name": "Fishing Rod",
@@ -3239,7 +3239,7 @@
     },
     "H067_Clapper": {
       "name": "Clapper",
-      "description": "You immediately get 1 <GRAIN>. Each time you use a __space:wish-children,urgent-wish-children,modest-wish-children-56|Wish for Children__ action space, add 1 additional <GRAIN> from the general supply to each of your Grain Fields."
+      "description": "You immediately get 1 <GRAIN>. Each time you use a __space:wish-children,urgent-wish-children,modest-wish-children-56|Wish for Children__ action space, add 1 additional <GRAIN> from the general supply to each of your <GRAIN> <FIELD>."
     },
     "H074_Spinney": {
       "name": "Spinney",
@@ -4160,7 +4160,7 @@
     },
     "G094_CompostFarmer": {
       "name": "Compost Farmer",
-      "description": "Each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can also build exactly 1 Stable for 1 <WOOD>."
+      "description": "Each time you use the __space:farmland|Farmland__ or __space:cultivation|Cultivation__ action space, you can also build exactly 1 <STABLE> for 1 <WOOD>."
     },
     "G104_MasterOfNone": {
       "name": "Master of None",
@@ -4172,7 +4172,7 @@
     },
     "G128_PlowDealMaker": {
       "name": "Plow Deal Maker",
-      "description": "Each time another player uses the __space:farmland|Farmland__ action space, you can pay that player 2 <FOOD> to also plow 1 Field."
+      "description": "Each time another player uses the __space:farmland|Farmland__ action space, you can pay that player 2 <FOOD> to also plow 1 <FIELD>."
     },
     "G129_Drunkard": {
       "name": "Drunkard",
@@ -4216,7 +4216,7 @@
     },
     "H124_StoneCarrier": {
       "name": "Stone Carrier",
-      "description": "Immediately, and each time you use a Stone accumulation space, you get 1 additional <STONE>. On the __space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|Resource Market__ action space (with 3+ players), you can buy 1 additional <STONE> for 1 <FOOD>."
+      "description": "Immediately, and each time you use a <STONE> accumulation space, you get 1 additional <STONE>. On the __space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|Resource Market__ action space (with 3+ players), you can buy 1 additional <STONE> for 1 <FOOD>."
     },
     "H126_RenovationAssistant": {
       "name": "Renovation Assistant",
@@ -4228,7 +4228,7 @@
     },
     "H149_FoundingFather": {
       "name": "Founding Father",
-      "description": "Each time another player uses the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, mark 1 Stable in your supply. Each time you build or play an Improvement, you can build 1 marked Stable at no cost."
+      "description": "Each time another player uses the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, mark 1 <STABLE> in your supply. Each time you build or play an Improvement, you can build 1 marked <STABLE> at no cost."
     },
     "H150_FieldWarden": {
       "name": "Field Warden",
@@ -4252,7 +4252,7 @@
     },
     "H161_Sowman": {
       "name": "Sowman",
-      "description": "Each time another player uses the __space:meeting-place|Meeting Place__ action space, you can sow Crops in exactly one Field."
+      "description": "Each time another player uses the __space:meeting-place|Meeting Place__ action space, you can sow Crops in exactly one <FIELD>."
     },
     "H163_StrongMan": {
       "name": "Strong Man",

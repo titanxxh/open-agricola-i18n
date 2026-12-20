@@ -4313,17 +4313,17 @@
     },
     "F001_ChangingPlans": {
       "name": "改变计划",
-      "description": "立即将你农场版图上的1或2个畜栏归还到你的供应区，然后分别开垦1或2块田地。",
+      "description": "立即将你农场版图上的1或2个<STABLE>归还到你的供应区，然后分别开垦1或2块<FIELD>。",
       "prerequisite": "1个畜栏"
     },
     "F002_PigWallow": {
       "name": "猪泥坑",
-      "description": "立即将1块空田地归还到公共供应区，然后围起1个农场格，且无需为围栏支付<WOOD>。",
+      "description": "立即将1块空<FIELD>归还到公共供应区，然后围起1个农场格，且无需为<FENCE>支付<WOOD>。",
       "prerequisite": "1块空田地"
     },
     "F003_Hammer": {
       "name": "锤子",
-      "description": "立即向每位已建造至少1段围栏的其他玩家支付1<WOOD>。之后，你可以执行一次__围栏__行动。"
+      "description": "立即向每位已建造至少1段<FENCE>的其他玩家支付1<WOOD>。之后，你可以执行一次__围栏__行动。"
     },
     "F004_ExtraEffort": {
       "name": "额外努力",
@@ -4331,7 +4331,7 @@
     },
     "F005_AbandonedWillow": {
       "name": "废弃柳树",
-      "description": "立即将1块空田地归还到公共供应区，并获得4<WOOD>。",
+      "description": "立即将1块空<FIELD>归还到公共供应区，并获得4<WOOD>。",
       "prerequisite": "1块空田地"
     },
     "F006_PrizeWinningSheep": {
@@ -4345,7 +4345,7 @@
     },
     "F008_WateringCan": {
       "name": "洒水壶",
-      "description": "立即从公共供应区向你每块有<GRAIN>/<VEGETABLE>的田地添加1<GRAIN>/<VEGETABLE>。"
+      "description": "立即从公共供应区向你每块有<GRAIN>/<VEGETABLE>的<FIELD>添加1<GRAIN>/<VEGETABLE>。"
     },
     "F009_WildBreeding": {
       "name": "野外繁殖",
@@ -4371,33 +4371,33 @@
     },
     "F014_Gimlet": {
       "name": "手钻",
-      "description": "你建造每个木/黏土/石房间时少支付1<WOOD>/<CLAY>/<STONE>。每回合一次，当你建造畜栏时，至多2个畜栏每个少支付1<WOOD>。"
+      "description": "你建造每个木/黏土/石房间时少支付1<WOOD>/<CLAY>/<STONE>。每回合一次，当你建造<STABLE>时，至多2个<STABLE>每个少支付1<WOOD>。"
     },
     "F015_EncirclingWall": {
       "name": "环形围墙",
-      "description": "当你打出此卡时，你可以立即在你的农场版图上围起1格，且无需为围栏支付<WOOD>。"
+      "description": "当你打出此卡时，你可以立即在你的农场版图上围起1格，且无需为<FENCE>支付<WOOD>。"
     },
     "F016_Downsizing": {
       "name": "缩减规模",
-      "description": "本局游戏一次，当你建造至少1段围栏时，你可以将你农场版图上的1个木房间归还到你的供应区，并免费建造至多7段围栏。",
+      "description": "本局游戏一次，当你建造至少1段<FENCE>时，你可以将你农场版图上的1个木房间归还到你的供应区，并免费建造至多7段<FENCE>。",
       "prerequisite": "1个职业"
     },
     "F017_RockPyramid": {
       "name": "石金字塔",
-      "description": "每当你建造石房间时，你还可以开垦1块田地。如果你为该房间支付了至少1<STONE>，则改为可以开垦至多2块田地。"
+      "description": "每当你建造石房间时，你还可以开垦1块<FIELD>。如果你为该房间支付了至少1<STONE>，则改为可以开垦至多2块<FIELD>。"
     },
     "F018_RotherhamPlow": {
       "name": "罗瑟勒姆犁",
-      "description": "每当你使用__space:farmland|农田__行动格时，你可以额外开垦1块田地，前提是它与第一块田地既不正交相邻也不斜向相邻。",
+      "description": "每当你使用__space:farmland|农田__行动格时，你可以额外开垦1块<FIELD>，前提是它与第一块<FIELD>既不正交相邻也不斜向相邻。",
       "prerequisite": "1个职业"
     },
     "F019_GroundPickaxePlow": {
       "name": "镐犁",
-      "description": "本局游戏一次，当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你可以从你的供应区在1或2个相邻的行动格上各放置1<WOOD>，以分别额外开垦1或2块田地。"
+      "description": "本局游戏一次，当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你可以从你的供应区在1或2个相邻的行动格上各放置1<WOOD>，以分别额外开垦1或2块<FIELD>。"
     },
     "F020_IronPlow": {
       "name": "铁犁",
-      "description": "本局游戏一次，当你使用__space:farmland|农田__行动格时，你可以开垦2块田地而非1块，并在之后执行一次__播种__行动。"
+      "description": "本局游戏一次，当你使用__space:farmland|农田__行动格时，你可以开垦2块<FIELD>而非1块，并在之后执行一次__播种__行动。"
     },
     "F021_BackDoor": {
       "name": "后门",
@@ -4432,7 +4432,7 @@
     },
     "F028_EveningPrayer": {
       "name": "晚祷",
-      "description": "如果你恰好有1块或至少2块田地，你可以立即分别打出1或2张职业，每张职业的学费为1<FOOD>。",
+      "description": "如果你恰好有1块或至少2块<FIELD>，你可以立即分别打出1或2张职业，每张职业的学费为1<FOOD>。",
       "prerequisite": "没有职业"
     },
     "F029_Birthstone": {
@@ -4445,16 +4445,16 @@
     },
     "F031_Corral": {
       "name": "围场",
-      "description": "你可以在每块与你房屋正交相邻的空田地中饲养至多2只同种动物。计分时，每块这样饲养着动物的田地使你获得1<SCORE>。",
+      "description": "你可以在每块与你房屋正交相邻的空<FIELD>中饲养至多2只同种动物。计分时，每块这样饲养着动物的<FIELD>使你获得1<SCORE>。",
       "prerequisite": "1个职业"
     },
     "F032_Hayloft": {
       "name": "草料阁楼",
-      "description": "计分时，若你届时有3或4个畜栏，你分别获得1或2<SCORE>。"
+      "description": "计分时，若你届时有3或4个<STABLE>，你分别获得1或2<SCORE>。"
     },
     "F033_Sickle": {
       "name": "镰刀",
-      "description": "计分时，若你在田地、<GRAIN>和<VEGETABLE>各项上都获得最高<SCORE>，你获得3<SCORE>。"
+      "description": "计分时，若你在<FIELD>、<GRAIN>和<VEGETABLE>各项上都获得最高<SCORE>，你获得3<SCORE>。"
     },
     "F034_GoldMedal": {
       "name": "金牌",
@@ -4514,7 +4514,7 @@
     },
     "F046_Orchard": {
       "name": "果园",
-      "description": "在接下来的回合格上各放置1<FOOD>，格数至多等于你农场中已播种的田地数。在这些回合开始时，你获得这些<FOOD>。",
+      "description": "在接下来的回合格上各放置1<FOOD>，格数至多等于你农场中已播种的<FIELD>数。在这些回合开始时，你获得这些<FOOD>。",
       "prerequisite": "1块已播种的田地"
     },
     "F047_SausageGrinder": {
@@ -4551,7 +4551,7 @@
     },
     "F054_EdibleRoots": {
       "name": "可食用根茎",
-      "description": "每当你从一块田地收获最后一个货物并将其放入你的供应区时，你获得1<FOOD>。",
+      "description": "每当你从一块<FIELD>收获最后一个货物并将其放入你的供应区时，你获得1<FOOD>。",
       "prerequisite": "3块田地"
     },
     "F055_LampOil": {
@@ -4582,7 +4582,7 @@
     },
     "F061_BakingField": {
       "name": "烘焙田",
-      "description": "此卡视为一块只能种植<GRAIN>的田地。每当你从中收获<GRAIN>时，你必须立即烘烤它，或将该<GRAIN>归还到公共供应区。",
+      "description": "此卡视为一块只能种植<GRAIN>的<FIELD>。每当你从中收获<GRAIN>时，你必须立即烘烤它，或将该<GRAIN>归还到公共供应区。",
       "prerequisite": "2个职业和1个<BAKE>-发展卡"
     },
     "F062_BeehiveOven": {
@@ -4626,7 +4626,7 @@
     },
     "F071_ArtistsGarden": {
       "name": "艺术家花园",
-      "description": "在每回合的回家阶段，你可以收获恰好1块田地。",
+      "description": "在每回合的回家阶段，你可以收获恰好1块<FIELD>。",
       "prerequisite": "3个职业"
     },
     "F072_TuileriesGarden": {
@@ -4636,12 +4636,12 @@
     },
     "F073_Bathroom": {
       "name": "浴室",
-      "description": "将你转化为<FOOD>的作物放置在此卡上。每当你播种时，你可以从此卡上添加1个同种作物到该田地。计分时，不计算此卡上的任何作物。",
+      "description": "将你转化为<FOOD>的作物放置在此卡上。每当你播种时，你可以从此卡上添加1个同种作物到该<FIELD>。计分时，不计算此卡上的任何作物。",
       "prerequisite": "1块田地板块"
     },
     "F074_ClearCutting": {
       "name": "全面伐林",
-      "description": "每当你开垦时，每块新开垦的田地使你获得1<WOOD>。",
+      "description": "每当你开垦时，每块新开垦的<FIELD>使你获得1<WOOD>。",
       "prerequisite": "1个职业"
     },
     "F075_PineForest": {
@@ -4665,7 +4665,7 @@
     },
     "F079_ParkCemetery": {
       "name": "公园墓地",
-      "description": "从公共供应区放置3<STONE>到__space:farmland|农田__行动格上。使用__space:farmland|农田__行动格的玩家还可以拿取1个这样的<STONE>。一旦全部被拿走，你可以弃掉此卡来开垦1块田地。"
+      "description": "从公共供应区放置3<STONE>到__space:farmland|农田__行动格上。使用__space:farmland|农田__行动格的玩家还可以拿取1个这样的<STONE>。一旦全部被拿走，你可以弃掉此卡来开垦1块<FIELD>。"
     },
     "F080_MountainCave": {
       "name": "山洞",
@@ -4673,7 +4673,7 @@
     },
     "F081_StorageShed": {
       "name": "储藏棚",
-      "description": "将你农场上的1个畜栏放置到此卡上，且不可取回。每当你打出小改良之前，你获得1个你选择的建筑资源。",
+      "description": "将你农场上的1个<STABLE>放置到此卡上，且不可取回。每当你打出小改良之前，你获得1个你选择的建筑资源。",
       "prerequisite": "1个畜栏"
     },
     "F082_VillageSchool": {
@@ -4691,21 +4691,21 @@
     },
     "G001_CropCrib": {
       "name": "作物仓",
-      "description": "立即归还1块播有3<GRAIN>的已播种田地。若你如此做，你可以建造一个房间，且无需支付额外费用。",
+      "description": "立即归还1块播有3<GRAIN>的已播种<FIELD>。若你如此做，你可以建造一个房间，且无需支付额外费用。",
       "prerequisite": "2块已播种的田地"
     },
     "G002_BorrowedPlow": {
       "name": "借来的犁",
-      "description": "立即支付1<WOOD>给你右手边的玩家，以开垦2块田地。",
+      "description": "立即支付1<WOOD>给你右手边的玩家，以开垦2块<FIELD>。",
       "prerequisite": "3个职业"
     },
     "G003_Paddocks": {
       "name": "小围场",
-      "description": "立即在一个已有的牧场内免费建造至多4段围栏。"
+      "description": "立即在一个已有的牧场内免费建造至多4段<FENCE>。"
     },
     "G004_ExecutiveBoar": {
       "name": "野猪首领",
-      "description": "立即按任意顺序选择两个不同的选项：\n• 1<VEGETABLE>\n• 3<FOOD>\n• 4<WOOD> <ARROW-1X> 1-6段围栏\n• __家庭增长（需要空房）__行动"
+      "description": "立即按任意顺序选择两个不同的选项：\n• 1<VEGETABLE>\n• 3<FOOD>\n• 4<WOOD> <ARROW-1X> 1-6段<FENCE>\n• __家庭增长（需要空房）__行动"
     },
     "G005_ClayExchange": {
       "name": "黏土交换",
@@ -4722,7 +4722,7 @@
     },
     "G008_EducatedSheep": {
       "name": "受教的绵羊",
-      "description": "立即按任意顺序选择两个不同的选项：\n• 1<GRAIN>\n• 2<FOOD>\n• 1<WOOD> <ARROW-1X> 1个畜栏\n• 1<WOOD>/<CLAY>/<REED>/<STONE>"
+      "description": "立即按任意顺序选择两个不同的选项：\n• 1<GRAIN>\n• 2<FOOD>\n• 1<WOOD> <ARROW-1X> 1个<STABLE>\n• 1<WOOD>/<CLAY>/<REED>/<STONE>"
     },
     "G009_DairySupply": {
       "name": "乳品供应",
@@ -4754,7 +4754,7 @@
     },
     "G015_UndergroundShed": {
       "name": "地下棚屋",
-      "description": "立即归还主要改良井（以及其上剩余的所有<FOOD>）。若你如此做，你可以免费建造至多4个畜栏。"
+      "description": "立即归还主要改良井（以及其上剩余的所有<FOOD>）。若你如此做，你可以免费建造至多4个<STABLE>。"
     },
     "G016_ImportedTimber": {
       "name": "进口木材",
@@ -4763,21 +4763,21 @@
     },
     "G017_PlowFeast": {
       "name": "开垦盛宴",
-      "description": "当你打出此卡时，每位玩家都可以立即支付2<FOOD>开垦1块田地，并将所支付的<FOOD>中的一个放到__space:grain-seeds|谷物种子__行动格上。",
+      "description": "当你打出此卡时，每位玩家都可以立即支付2<FOOD>开垦1块<FIELD>，并将所支付的<FOOD>中的一个放到__space:grain-seeds|谷物种子__行动格上。",
       "prerequisite": "3个职业"
     },
     "G018_PlowmansLunch": {
       "name": "犁夫午餐",
-      "description": "每当你执行__烤面包__行动时，你可以支付1<FOOD>开垦一块田地。"
+      "description": "每当你执行__烤面包__行动时，你可以支付1<FOOD>开垦一块<FIELD>。"
     },
     "G019_ScrapyardPlow": {
       "name": "废料犁",
-      "description": "每当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你可以将你手中的1张小改良移出游戏，以额外开垦1块田地。",
+      "description": "每当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你可以将你手中的1张小改良移出游戏，以额外开垦1块<FIELD>。",
       "prerequisite": "1个职业"
     },
     "G020_GuestPlow": {
       "name": "客用犁",
-      "description": "只要你的房间数多于家庭成员数，每当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你可以额外开垦1块田地。"
+      "description": "只要你的房间数多于家庭成员数，每当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你可以额外开垦1块<FIELD>。"
     },
     "G021_StoryBooks": {
       "name": "故事书",
@@ -4794,7 +4794,7 @@
     },
     "G024_MoorPond": {
       "name": "沼泽池塘",
-      "description": "当你打出此卡时，你可以立即开垦1块田地，并立即执行一次仅限该田地的__播种__行动。",
+      "description": "当你打出此卡时，你可以立即开垦1块<FIELD>，并立即执行一次仅限该<FIELD>的__播种__行动。",
       "prerequisite": "3个职业"
     },
     "G025_Runestone": {
@@ -4826,7 +4826,7 @@
     },
     "G031_ScorchedEarth": {
       "name": "焦土",
-      "description": "每当你建造围栏时，你每新建一个牧场都必须支付2<FOOD>。",
+      "description": "每当你建造<FENCE>时，你每新建一个牧场都必须支付2<FOOD>。",
       "prerequisite": "在第3回合或之前打出"
     },
     "G032_LargeFlock": {
@@ -4875,7 +4875,7 @@
     },
     "G041_GrainShrine": {
       "name": "谷物神龛",
-      "description": "在第8和10回合结束时，你每有一块谷物田便获得1<SHEEP>，并且你可以将你供应区中至多3<GRAIN>各换成2<WOOD>。"
+      "description": "在第8和10回合结束时，你每有一块<GRAIN> <FIELD>便获得1<SHEEP>，并且你可以将你供应区中至多3<GRAIN>各换成2<WOOD>。"
     },
     "G042_HarvestTotem": {
       "name": "丰收图腾",
@@ -4959,7 +4959,7 @@
     },
     "G059_FoodBank": {
       "name": "食物银行",
-      "description": "将你供应区中的1个畜栏放置在你选择的一个行动格上，且不可取回。每当其他玩家使用该行动格时，你从公共供应区获得1<FOOD>。",
+      "description": "将你供应区中的1个<STABLE>放置在你选择的一个行动格上，且不可取回。每当其他玩家使用该行动格时，你从公共供应区获得1<FOOD>。",
       "prerequisite": "1个职业"
     },
     "G060_ShepherdsKitchen": {
@@ -4990,12 +4990,12 @@
     },
     "G066_Bonanza": {
       "name": "富矿",
-      "description": "每当你使用石料积累行动格时，你还获得1<GRAIN>。",
+      "description": "每当你使用<STONE>积累行动格时，你还获得1<GRAIN>。",
       "prerequisite": "3个职业"
     },
     "G067_GiantScarecrow": {
       "name": "巨型稻草人",
-      "description": "每当你将要从你的田地收获<GRAIN>时，将其留在田地上，改为从公共供应区拿取相应数量的<GRAIN>。",
+      "description": "每当你将要从你的<FIELD>收获<GRAIN>时，将其留在<FIELD>上，改为从公共供应区拿取相应数量的<GRAIN>。",
       "prerequisite": "2个职业"
     },
     "G068_Bounty": {
@@ -5004,7 +5004,7 @@
     },
     "G069_GreenPepperPatch": {
       "name": "青椒地",
-      "description": "此卡是一块只能种植<VEGETABLE>的田地。每当你在其中播种<VEGETABLE>时，额外添加1<VEGETABLE>并获得1<FOOD>。"
+      "description": "此卡是一块只能种植<VEGETABLE>的<FIELD>。每当你在其中播种<VEGETABLE>时，额外添加1<VEGETABLE>并获得1<FOOD>。"
     },
     "G070_FallenLeaves": {
       "name": "落叶",
@@ -5012,7 +5012,7 @@
     },
     "G071_DualField": {
       "name": "双作田",
-      "description": "你可以在此卡上种植2种不同的作物，如同它是2块田地，但它仍视为1块田地。",
+      "description": "你可以在此卡上种植2种不同的作物，如同它是2块<FIELD>，但它仍视为1块<FIELD>。",
       "prerequisite": "2个职业"
     },
     "G072_MyCabbage": {
@@ -5048,12 +5048,12 @@
     },
     "G079_Meteorite": {
       "name": "陨石",
-      "description": "从公共供应区放置1<STONE>到一块空田地中，该田地不再视为空田地。你可以在任何时候花费该<STONE>。计分时，若它仍在，你获得1<SCORE>。",
+      "description": "从公共供应区放置1<STONE>到一块空<FIELD>中，该<FIELD>不再视为空<FIELD>。你可以在任何时候花费该<STONE>。计分时，若它仍在，你获得1<SCORE>。",
       "prerequisite": "1块空田地"
     },
     "G080_Magnet": {
       "name": "磁铁",
-      "description": "在每回合结束时，若你的供应区没有<STONE>，你可以从一个石料积累行动格拿取1<STONE>。"
+      "description": "在每回合结束时，若你的供应区没有<STONE>，你可以从一个<STONE>积累行动格拿取1<STONE>。"
     },
     "G081_PumpkinPatch": {
       "name": "南瓜地",
@@ -5081,7 +5081,7 @@
     },
     "H002_HouseExtension": {
       "name": "房屋扩建",
-      "description": "立即将一块与你房屋相邻的田地换成一个免费的石房间，若该田地上有货物，则一并失去。",
+      "description": "立即将一块与你房屋相邻的<FIELD>换成一个免费的石房间，若该<FIELD>上有货物，则一并失去。",
       "prerequisite": "石屋"
     },
     "H003_Keg": {
@@ -5121,7 +5121,7 @@
     },
     "H011_ShepherdsPipe": {
       "name": "牧羊笛",
-      "description": "在每个饲养有<SHEEP>的牧场中（无论有无畜栏），你可以额外饲养至多2<SHEEP>。在每个未围栏的畜栏中，你可以饲养至多2<SHEEP>。",
+      "description": "在每个饲养有<SHEEP>的牧场中（无论有无<STABLE>），你可以额外饲养至多2<SHEEP>。在每个未围栏的<STABLE>中，你可以饲养至多2<SHEEP>。",
       "prerequisite": "1只羊"
     },
     "H012_AnimalYard": {
@@ -5139,31 +5139,31 @@
     },
     "H015_WebSaw": {
       "name": "框锯",
-      "description": "每当你使用__space:farm-expansion|扩建农舍__行动格时，你可以额外或改为合计支付5<WOOD>和1<REED>，同时建造1个木房间和1个畜栏。",
+      "description": "每当你使用__space:farm-expansion|扩建农舍__行动格时，你可以额外或改为合计支付5<WOOD>和1<REED>，同时建造1个木房间和1个<STABLE>。",
       "prerequisite": "仍住在木屋中"
     },
     "H016_CarpentersBrace": {
       "name": "木匠支架",
-      "description": "每当你使用石料积累行动格后，你可以立即执行一次__围栏__行动，在该行动中你可以支付任意数量的<STONE>，每个可建造至多2段围栏。"
+      "description": "每当你使用<STONE>积累行动格后，你可以立即执行一次__围栏__行动，在该行动中你可以支付任意数量的<STONE>，每个可建造至多2段<FENCE>。"
     },
     "H017_OxTeam": {
       "name": "耕牛队",
-      "description": "当你打出此卡时，你可以立即开垦若干块田地，数量等于剩余待进行的完整回合数，至多3块田地。",
+      "description": "当你打出此卡时，你可以立即开垦若干块<FIELD>，数量等于剩余待进行的完整回合数，至多3块<FIELD>。",
       "prerequisite": "2头牛"
     },
     "H018_RidingPlow": {
       "name": "乘骑犁",
-      "description": "在此卡上放置4个田地板块。本局游戏两次，当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你还可以从此卡上开垦至多2块田地。",
+      "description": "在此卡上放置4个<FIELD>板块。本局游戏两次，当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你还可以从此卡上开垦至多2块<FIELD>。",
       "prerequisite": "3个职业"
     },
     "H019_DiskPlow": {
       "name": "圆盘犁",
-      "description": "每当你使用__space:fencing|围栏__行动格时，你还可以开垦1块田地。该田地必须同时与一个新围出的牧场格和一块已有的田地正交相邻。",
+      "description": "每当你使用__space:fencing|围栏__行动格时，你还可以开垦1块<FIELD>。该<FIELD>必须同时与一个新围出的牧场格和一块已有的<FIELD>正交相邻。",
       "prerequisite": "1块田地板块"
     },
     "H020_Plots": {
       "name": "房前地块",
-      "description": "当你打出此卡时，你可以立即依次开垦至多2块田地。这些田地必须同时与你的房屋和一块已有的田地板块正交相邻。",
+      "description": "当你打出此卡时，你可以立即依次开垦至多2块<FIELD>。这些<FIELD>必须同时与你的房屋和一块已有的<FIELD>板块正交相邻。",
       "prerequisite": "1块田地板块"
     },
     "H021_LoveGarden": {
@@ -5181,7 +5181,7 @@
     },
     "H024_ImpossibleCrate": {
       "name": "不可能的箱子",
-      "description": "将你供应区的12段围栏放置到3回合后的回合格上。仅在该回合开始时，你取回这些围栏，并立即执行一次__围栏__行动。",
+      "description": "将你供应区的12段<FENCE>放置到3回合后的回合格上。仅在该回合开始时，你取回这些<FENCE>，并立即执行一次__围栏__行动。",
       "prerequisite": "供应区剩余12段围栏"
     },
     "H025_Dismissal": {
@@ -5243,7 +5243,7 @@
     },
     "H038_Rake": {
       "name": "耙子",
-      "description": "计分时，若你至少有5块田地板块，你获得2<SCORE>。若你有一张提供田地板块的卡在场，则你需要至少6块田地板块才能获得。"
+      "description": "计分时，若你至少有5块<FIELD>板块，你获得2<SCORE>。若你有一张提供<FIELD>板块的卡在场，则你需要至少6块<FIELD>板块才能获得。"
     },
     "H039_Tavern": {
       "name": "小酒馆",
@@ -5256,12 +5256,12 @@
     },
     "H041_BirdTrap": {
       "name": "捕鸟器",
-      "description": "在每次收获的田地阶段，你获得1<FOOD>，并且你可以从恰好1块你选择的田地额外收获1个货物。",
+      "description": "在每次收获的田地阶段，你获得1<FOOD>，并且你可以从恰好1块你选择的<FIELD>额外收获1个货物。",
       "prerequisite": "1块谷物田"
     },
     "H042_BeachHuts": {
       "name": "海滩小屋",
-      "description": "每当你使用__space:fishing|捕鱼__或__space:reed-bank|芦苇河岸__积累行动格时，你还可以选择：免费在两者之间放置1个畜栏，或者那里每有一个畜栏便获得1<FOOD>和1<REED>。"
+      "description": "每当你使用__space:fishing|捕鱼__或__space:reed-bank|芦苇河岸__积累行动格时，你还可以选择：免费在两者之间放置1个<STABLE>，或者那里每有一个<STABLE>便获得1<FOOD>和1<REED>。"
     },
     "H043_CarpPond": {
       "name": "鲤鱼池",
@@ -5360,7 +5360,7 @@
     },
     "H065_Scarecrow": {
       "name": "稻草人",
-      "description": "每当你执行无限制条件的__播种__行动时，你可以支付1<WOOD>，在恰好一块空田地中播种两次<GRAIN>。",
+      "description": "每当你执行无限制条件的__播种__行动时，你可以支付1<WOOD>，在恰好一块空<FIELD>中播种两次<GRAIN>。",
       "prerequisite": "1块空田地"
     },
     "H066_GrainCart": {
@@ -5370,11 +5370,11 @@
     },
     "H067_Clapper": {
       "name": "驱鸟拍板",
-      "description": "你立即获得1<GRAIN>。每当你使用__space:wish-children,urgent-wish-children,modest-wish-children-56|渴望孩子__行动格时，从公共供应区在你的每块谷物田上额外添加1<GRAIN>。"
+      "description": "你立即获得1<GRAIN>。每当你使用__space:wish-children,urgent-wish-children,modest-wish-children-56|渴望孩子__行动格时，从公共供应区在你的每块<GRAIN> <FIELD>上额外添加1<GRAIN>。"
     },
     "H068_TurnipField": {
       "name": "芜菁田",
-      "description": "此卡视为一块只能种植<VEGETABLE>的田地。当你打出此卡时，你还可以执行一次__播种__行动。",
+      "description": "此卡视为一块只能种植<VEGETABLE>的<FIELD>。当你打出此卡时，你还可以执行一次__播种__行动。",
       "prerequisite": "3个职业"
     },
     "H069_ForestFruitBooth": {
@@ -5383,16 +5383,16 @@
     },
     "H070_PotatoDibber": {
       "name": "马铃薯点播器",
-      "description": "每当你播种时，在你播种的每块蔬菜田上额外放置1<VEGETABLE>。"
+      "description": "每当你播种时，在你播种的每块<VEGETABLE> <FIELD>上额外放置1<VEGETABLE>。"
     },
     "H071_LiquidManure": {
       "name": "液肥",
-      "description": "每当你播种时，在每块新播种的田地上额外放置1个相应种类的货物。",
+      "description": "每当你播种时，在每块新播种的<FIELD>上额外放置1个相应种类的货物。",
       "prerequisite": "4只动物"
     },
     "H072_PlanterBox": {
       "name": "种植箱",
-      "description": "每当你播种时，在每块与你房屋正交相邻的新播种的蔬菜田/谷物田上额外放置1<VEGETABLE>/2<GRAIN>。"
+      "description": "每当你播种时，在每块与你房屋正交相邻的新播种的<VEGETABLE> <FIELD>/<GRAIN> <FIELD>上额外放置1<VEGETABLE>/2<GRAIN>。"
     },
     "H073_Manure": {
       "name": "粪肥",
@@ -5410,11 +5410,11 @@
     },
     "H076_Sawhorse": {
       "name": "锯木架",
-      "description": "你建造的下一个畜栏，以及你在农场中放置的第3、6、9、12和15段围栏，不花费你<WOOD>。"
+      "description": "你建造的下一个<STABLE>，以及你在农场中放置的第3、6、9、12和15段<FENCE>，不花费你<WOOD>。"
     },
     "H077_FoldingShovel": {
       "name": "折叠铲",
-      "description": "你每拥有一个主要改良及每有一张职业，立即在此卡上放置1<CLAY>。立即，以及每当你使用木材积累行动格时，你从此卡上获得1<CLAY>。"
+      "description": "你每拥有一个主要改良及每有一张职业，立即在此卡上放置1<CLAY>。立即，以及每当你使用<WOOD>积累行动格时，你从此卡上获得1<CLAY>。"
     },
     "H078_ReedKnife": {
       "name": "芦苇刀",
@@ -5427,7 +5427,7 @@
     },
     "H080_WoodenCrane": {
       "name": "木吊车",
-      "description": "每当你使用石料积累行动格时，你额外获得1<STONE>。若你支付1<FOOD>，则改为额外获得2<STONE>，而非1个。"
+      "description": "每当你使用<STONE>积累行动格时，你额外获得1<STONE>。若你支付1<FOOD>，则改为额外获得2<STONE>，而非1个。"
     },
     "H081_SupplyHouse": {
       "name": "补给屋",
@@ -5444,7 +5444,7 @@
     },
     "H084_GrasshopperBundles": {
       "name": "蚱蜢草束",
-      "description": "在每个没有收获的回合结束时，若你的田地中届时有0-3/4-7/8+<GRAIN>，你的<SHEEP>/<PIG>/<CATTLE>繁殖。",
+      "description": "在每个没有收获的回合结束时，若你的<FIELD>中届时有0-3/4-7/8+<GRAIN>，你的<SHEEP>/<PIG>/<CATTLE>繁殖。",
       "prerequisite": "2个牧场"
     },
     "M015_PeatBurnOff": {
@@ -10827,11 +10827,11 @@
     },
     "F085_CountryDoctor": {
       "name": "乡村医生",
-      "description": "本局游戏一次，当你执行__家庭增长__行动时，若你有3块已播种的田地，即使没有空房间，你也可以执行该行动。"
+      "description": "本局游戏一次，当你执行__家庭增长__行动时，若你有3块已播种的<FIELD>，即使没有空房间，你也可以执行该行动。"
     },
     "F086_TurkeyBreeder": {
       "name": "火鸡饲养员",
-      "description": "当你打出此卡时，立即免费建造至多4段围栏和1个畜栏。在计分即将开始前，你必须支付4<WOOD>，否则每缺少一个<WOOD>拿取1个乞讨标记。"
+      "description": "当你打出此卡时，立即免费建造至多4段<FENCE>和1个<STABLE>。在计分即将开始前，你必须支付4<WOOD>，否则每缺少一个<WOOD>拿取1个乞讨标记。"
     },
     "F087_Heiress": {
       "name": "女继承人",
@@ -10839,19 +10839,19 @@
     },
     "F088_FenceDealer": {
       "name": "围栏商",
-      "description": "当你打出此卡时，立即将你供应区中的3段围栏移出游戏。每当你建造围栏时，你可以免费建造其中每第二段围栏（向下取整）。"
+      "description": "当你打出此卡时，立即将你供应区中的3段<FENCE>移出游戏。每当你建造<FENCE>时，你可以免费建造其中每第二段<FENCE>（向下取整）。"
     },
     "F089_MasterStableman": {
       "name": "畜栏总管",
-      "description": "每当你即将使用家庭成员行动从积累行动格获得2只或更多动物之前，你可以建造至多2个畜栏，每个花费1<WOOD>。"
+      "description": "每当你即将使用家庭成员行动从积累行动格获得2只或更多动物之前，你可以建造至多2个<STABLE>，每个花费1<WOOD>。"
     },
     "F090_SunriseAdmirer": {
       "name": "日出观赏者",
-      "description": "在接下来3个回合的每回合开始时，若可能，你可以支付2<FOOD>开垦1块田地，但须将其放在离你房屋最远的一列中。否则，弃掉此卡。"
+      "description": "在接下来3个回合的每回合开始时，若可能，你可以支付2<FOOD>开垦1块<FIELD>，但须将其放在离你房屋最远的一列中。否则，弃掉此卡。"
     },
     "F091_RacingStableManager": {
       "name": "赛马场经理",
-      "description": "每当你建造至少1个畜栏时，你还可以支付1<FOOD>开垦1块田地。"
+      "description": "每当你建造至少1个<STABLE>时，你还可以支付1<FOOD>开垦1块<FIELD>。"
     },
     "F092_FamilyPlanner": {
       "name": "家庭规划师",
@@ -10887,7 +10887,7 @@
     },
     "F100_CloisterDweller": {
       "name": "修道院居民",
-      "description": "计分时，你农场版图的5列中，每有一列全为房间、全为田地或全在同一个牧场中，你获得1<SCORE>。"
+      "description": "计分时，你农场版图的5列中，每有一列全为房间、全为<FIELD>或全在同一个牧场中，你获得1<SCORE>。"
     },
     "F101_AwardWinner": {
       "name": "获奖者",
@@ -10895,7 +10895,7 @@
     },
     "F102_CowboyAndMother": {
       "name": "牛仔与母亲",
-      "description": "从第4/8/12回合起，在每个工作阶段结束时，若你至多有2名家庭成员且在该阶段至多使用了2个行动格，你可以选择获得1<FOOD>/1只动物/1块田地。"
+      "description": "从第4/8/12回合起，在每个工作阶段结束时，若你至多有2名家庭成员且在该阶段至多使用了2个行动格，你可以选择获得1<FOOD>/1只动物/1块<FIELD>。"
     },
     "F103_SailboatConstructor": {
       "name": "帆船建造师",
@@ -10903,7 +10903,7 @@
     },
     "F104_Oceanographer": {
       "name": "海洋学家",
-      "description": "在此卡上（从下到上）堆放1<VEGETABLE>、1<STONE>、1<GRAIN>、1<CLAY>和1<WOOD>。每当你恰好开垦1块田地时，你还可以拿取这堆最上方的货物。"
+      "description": "在此卡上（从下到上）堆放1<VEGETABLE>、1<STONE>、1<GRAIN>、1<CLAY>和1<WOOD>。每当你恰好开垦1块<FIELD>时，你还可以拿取这堆最上方的货物。"
     },
     "F105_FoodConnoisseur": {
       "name": "美食鉴赏家",
@@ -10911,7 +10911,7 @@
     },
     "F106_Architect": {
       "name": "房屋设计师",
-      "description": "从现在起，你每为房屋新增一个房间获得2<FOOD>，每建造一个新畜栏获得1<FOOD>。"
+      "description": "从现在起，你每为房屋新增一个房间获得2<FOOD>，每建造一个新<STABLE>获得1<FOOD>。"
     },
     "F107_Wheedler": {
       "name": "哄骗者",
@@ -10919,7 +10919,7 @@
     },
     "F108_BeeKeeper": {
       "name": "养蜂人",
-      "description": "当你打出此卡时，立即免费建造1个畜栏，并将其侧放。该畜栏不能饲养动物，但在每次收获开始时给你1<FOOD>。"
+      "description": "当你打出此卡时，立即免费建造1个<STABLE>，并将其侧放。该<STABLE>不能饲养动物，但在每次收获开始时给你1<FOOD>。"
     },
     "F109_BreadCarrier": {
       "name": "送面包的人",
@@ -10927,7 +10927,7 @@
     },
     "F110_HillFarmer": {
       "name": "丘陵农夫",
-      "description": "每当你建造1段或更多围栏或开垦1块或更多田地时，若你恰好有2个房间，你获得2<FOOD>；若恰好有3个房间，你获得1<FOOD>。"
+      "description": "每当你建造1段或更多<FENCE>或开垦1块或更多<FIELD>时，若你恰好有2个房间，你获得2<FOOD>；若恰好有3个房间，你获得1<FOOD>。"
     },
     "F111_DrinkerOfAbsinthe": {
       "name": "苦艾酒客",
@@ -10947,15 +10947,15 @@
     },
     "F115_LandscapeGardener": {
       "name": "景观园丁",
-      "description": "你可以将此卡视为2块田地在其上播种，但它只算作1块田地。当你打出此卡时，你可以立即执行一次__播种__行动。"
+      "description": "你可以将此卡视为2块<FIELD>在其上播种，但它只算作1块<FIELD>。当你打出此卡时，你可以立即执行一次__播种__行动。"
     },
     "F116_Stonepiler": {
       "name": "叠石工",
-      "description": "每当你建造围栏或畜栏时，你可以用<STONE>支付部分或全部费用，每个<STONE>抵2<WOOD>。"
+      "description": "每当你建造<FENCE>或<STABLE>时，你可以用<STONE>支付部分或全部费用，每个<STONE>抵2<WOOD>。"
     },
     "F117_WoodGatherers": {
       "name": "拾柴人",
-      "description": "在每个工作阶段结束时，若你在该阶段为发展卡、房间、畜栏和/或围栏花费了4<WOOD>或更多，你获得2<WOOD>。"
+      "description": "在每个工作阶段结束时，若你在该阶段为发展卡、房间、<STABLE>和/或<FENCE>花费了4<WOOD>或更多，你获得2<WOOD>。"
     },
     "F118_ParquetSetter": {
       "name": "镶木地板工",
@@ -10999,7 +10999,7 @@
     },
     "F128_GrainLover": {
       "name": "谷物爱好者",
-      "description": "如果还剩7个完整回合，你可以立即开垦1块田地并在其中播种<GRAIN>。计分时，<GRAIN>最多的每位玩家获得2<SCORE>。"
+      "description": "如果还剩7个完整回合，你可以立即开垦1块<FIELD>并在其中播种<GRAIN>。计分时，<GRAIN>最多的每位玩家获得2<SCORE>。"
     },
     "F129_Diplomat": {
       "name": "外交官",
@@ -11015,7 +11015,7 @@
     },
     "F132_HedgeMaster": {
       "name": "树篱大师",
-      "description": "当你打出此卡时，你可以立即执行一次__围栏__行动。每当你建造1段或更多围栏时，你获得1<SCORE>。"
+      "description": "当你打出此卡时，你可以立即执行一次__围栏__行动。每当你建造1段或更多<FENCE>时，你获得1<SCORE>。"
     },
     "F133_Minimalist": {
       "name": "极简主义者",
@@ -11127,7 +11127,7 @@
     },
     "F160_PearPeeler": {
       "name": "削梨人",
-      "description": "每当你使用木材积累行动格后，你可以支付1/2/3<WOOD>来获得1<GRAIN>/<VEGETABLE>/两者。将支付的<WOOD>放到该积累行动格上。"
+      "description": "每当你使用<WOOD>积累行动格后，你可以支付1/2/3<WOOD>来获得1<GRAIN>/<VEGETABLE>/两者。将支付的<WOOD>放到该积累行动格上。"
     },
     "F161_Godfather": {
       "name": "教父",
@@ -11151,7 +11151,7 @@
     },
     "F166_CattleDealer": {
       "name": "牛贩子",
-      "description": "每当你用围栏围出一个覆盖至少3个农场格的新牧场时，你可以支付1<REED>获得2<CATTLE>。"
+      "description": "每当你用<FENCE>围出一个覆盖至少3个农场格的新牧场时，你可以支付1<REED>获得2<CATTLE>。"
     },
     "F167_AnimalBuyer": {
       "name": "动物收购商",
@@ -11175,19 +11175,19 @@
     },
     "G088_DuskWorker": {
       "name": "黄昏工人",
-      "description": "当你打出此卡时，你可以立即免费开垦1块田地并建造1或2段围栏。（你必须建造至少1段围栏。）"
+      "description": "当你打出此卡时，你可以立即免费开垦1块<FIELD>并建造1或2段<FENCE>。（你必须建造至少1段<FENCE>。）"
     },
     "G089_BarnMaster": {
       "name": "谷仓主人",
-      "description": "当你打出此卡时，你可以立即在每个当前已饲养到其动物容量上限的牧场中各免费建造1个畜栏。"
+      "description": "当你打出此卡时，你可以立即在每个当前已饲养到其动物容量上限的牧场中各免费建造1个<STABLE>。"
     },
     "G090_FieldBarterer": {
       "name": "田地易货商",
-      "description": "从你的供应区在此卡上放置至多4个不同的建筑资源。在每次收获开始时，你可以将其中恰好一个归还到公共供应区，以开垦一块田地。"
+      "description": "从你的供应区在此卡上放置至多4个不同的建筑资源。在每次收获开始时，你可以将其中恰好一个归还到公共供应区，以开垦一块<FIELD>。"
     },
     "G091_RestlessFather": {
       "name": "不安分的父亲",
-      "description": "每当你执行__家庭增长__行动后，你还可以开垦1块田地。"
+      "description": "每当你执行__家庭增长__行动后，你还可以开垦1块<FIELD>。"
     },
     "G092_Khnum": {
       "name": "克努姆",
@@ -11195,15 +11195,15 @@
     },
     "G093_Naturalist": {
       "name": "博物学家",
-      "description": "每当你开垦你的第5、6、7和8块田地时，你可以支付1<FOOD>，以在该回合稍后从你的供应区放置一名家庭成员。"
+      "description": "每当你开垦你的第5、6、7和8块<FIELD>时，你可以支付1<FOOD>，以在该回合稍后从你的供应区放置一名家庭成员。"
     },
     "G094_CompostFarmer": {
       "name": "堆肥农夫",
-      "description": "每当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你还可以花费1<WOOD>建造恰好1个畜栏。"
+      "description": "每当你使用__space:farmland|农田__或__space:cultivation|耕作__行动格时，你还可以花费1<WOOD>建造恰好1个<STABLE>。"
     },
     "G095_CactusLover": {
       "name": "仙人掌爱好者",
-      "description": "当你打出此卡时，你的农场版图上每有一个畜栏，你可以立即支付费用建造1个主要改良或打出1张小改良。"
+      "description": "当你打出此卡时，你的农场版图上每有一个<STABLE>，你可以立即支付费用建造1个主要改良或打出1张小改良。"
     },
     "G096_BusinessTutor": {
       "name": "商业导师",
@@ -11231,7 +11231,7 @@
     },
     "G102_Botanist": {
       "name": "植物学家",
-      "description": "每当你使用石料积累行动格时，你还获得1<FOOD>，并可选择获得1<GRAIN>或1<VEGETABLE>。"
+      "description": "每当你使用<STONE>积累行动格时，你还获得1<FOOD>，并可选择获得1<GRAIN>或1<VEGETABLE>。"
     },
     "G103_SugarDaddy": {
       "name": "金主",
@@ -11251,7 +11251,7 @@
     },
     "G107_FarmOverseer": {
       "name": "农场监工",
-      "description": "每当你开垦至少1块田地时，你农场上每有一个畜栏，你获得1<FOOD>。每当你建造至少1个畜栏时，你农场上每有一块田地板块，你获得1<FOOD>。"
+      "description": "每当你开垦至少1块<FIELD>时，你农场上每有一个<STABLE>，你获得1<FOOD>。每当你建造至少1个<STABLE>时，你农场上每有一块<FIELD>板块，你获得1<FOOD>。"
     },
     "G108_RentKeeper": {
       "name": "收租人",
@@ -11259,11 +11259,11 @@
     },
     "G109_FarmWorker": {
       "name": "农场工人",
-      "description": "你每开垦一块田地，就可以使用此卡将恰好1个建筑资源换成3<FOOD>。"
+      "description": "你每开垦一块<FIELD>，就可以使用此卡将恰好1个建筑资源换成3<FOOD>。"
     },
     "G110_UniversalEducator": {
       "name": "全能教育家",
-      "description": "每当你打出一张职业后（包括此卡），你获得等同于你已播种田地数量的<FOOD>。"
+      "description": "每当你打出一张职业后（包括此卡），你获得等同于你已播种<FIELD>数量的<FOOD>。"
     },
     "G111_FreshFenceWorker": {
       "name": "新围栏工",
@@ -11303,15 +11303,15 @@
     },
     "G120_CoalMiner": {
       "name": "采煤工",
-      "description": "每当你使用石料积累行动格时，你还获得1<WOOD>和1<CLAY>。"
+      "description": "每当你使用<STONE>积累行动格时，你还获得1<WOOD>和1<CLAY>。"
     },
     "G121_SoilNutritionist": {
       "name": "土壤营养师",
-      "description": "每当你开垦至少1块田地时，你获得2<CLAY>。每当你播种时，你可以按你拥有的田地数每块支付1<CLAY>，以在每块新播种的田地中额外添加1个货物。"
+      "description": "每当你开垦至少1块<FIELD>时，你获得2<CLAY>。每当你播种时，你可以按你拥有的<FIELD>数每块支付1<CLAY>，以在每块新播种的<FIELD>中额外添加1个货物。"
     },
     "G122_JunkDealer": {
       "name": "旧货商",
-      "description": "每当你使用食物/动物积累行动格时，你还获得1<CLAY>/<REED>。"
+      "description": "每当你使用<FOOD>/动物积累行动格时，你还获得1<CLAY>/<REED>。"
     },
     "G123_Surveyor": {
       "name": "测量员",
@@ -11335,7 +11335,7 @@
     },
     "G128_PlowDealMaker": {
       "name": "开垦掮客",
-      "description": "每当其他玩家使用__space:farmland|农田__行动格时，你可以支付该玩家2<FOOD>，以同样开垦1块田地。"
+      "description": "每当其他玩家使用__space:farmland|农田__行动格时，你可以支付该玩家2<FOOD>，以同样开垦1块<FIELD>。"
     },
     "G129_Drunkard": {
       "name": "酒鬼",
@@ -11367,7 +11367,7 @@
     },
     "G136_StableArtificer": {
       "name": "畜栏工匠",
-      "description": "如果还剩1/3/6/9个完整回合，你立即获得1/2/3/4<WOOD>。计分时，农场上有4个畜栏的每位玩家获得3<SCORE>。"
+      "description": "如果还剩1/3/6/9个完整回合，你立即获得1/2/3/4<WOOD>。计分时，农场上有4个<STABLE>的每位玩家获得3<SCORE>。"
     },
     "G137_Bowyer": {
       "name": "制弓匠",
@@ -11387,7 +11387,7 @@
     },
     "G141_CropRotator": {
       "name": "轮作者",
-      "description": "你可以立即收获你所有的田地。每当你从一块田地上拿走最后一个作物时（包括现在），你可以立即在其中播种另一种作物。"
+      "description": "你可以立即收获你所有的<FIELD>。每当你从一块<FIELD>上拿走最后一个作物时（包括现在），你可以立即在其中播种另一种作物。"
     },
     "G142_ManureShoveler": {
       "name": "铲粪工",
@@ -11419,7 +11419,7 @@
     },
     "G149_BoarLord": {
       "name": "野猪领主",
-      "description": "在每次收获开始时，若你独自拥有最多的<PIG>，你可以开垦1块田地。"
+      "description": "在每次收获开始时，若你独自拥有最多的<PIG>，你可以开垦1块<FIELD>。"
     },
     "G150_Rogue": {
       "name": "无赖",
@@ -11427,7 +11427,7 @@
     },
     "G151_BuildingPlanner": {
       "name": "建筑规划师",
-      "description": "分别在第6、8和10回合格上放置1个畜栏、4段围栏和1个木房间。在这些回合开始时，你可以建造相应的物件，并少支付1<WOOD>。"
+      "description": "分别在第6、8和10回合格上放置1个<STABLE>、4段<FENCE>和1个木房间。在这些回合开始时，你可以建造相应的物件，并少支付1<WOOD>。"
     },
     "G152_EagerStudent": {
       "name": "好学的学生",
@@ -11447,7 +11447,7 @@
     },
     "G156_ExperiencedFarmer": {
       "name": "老练农夫",
-      "description": "在此卡上（从下到上）依次堆放1<CATTLE>、1<CATTLE>、1<PIG>、1<SHEEP>、1<VEGETABLE>、1<GRAIN>。每次收获时，若你独自拥有最多的田地板块，你获得最上面的货物。"
+      "description": "在此卡上（从下到上）依次堆放1<CATTLE>、1<CATTLE>、1<PIG>、1<SHEEP>、1<VEGETABLE>、1<GRAIN>。每次收获时，若你独自拥有最多的<FIELD>板块，你获得最上面的货物。"
     },
     "G157_Grantor": {
       "name": "授予人",
@@ -11455,7 +11455,7 @@
     },
     "G158_ProjectServant": {
       "name": "项目仆从",
-      "description": "在第7/9/11/13回合的工作阶段结束时，若你届时农场上有至少1个畜栏/1个牧场/2块已播种的田地/一座石屋，你获得3<FOOD>。"
+      "description": "在第7/9/11/13回合的工作阶段结束时，若你届时农场上有至少1个<STABLE>/1个牧场/2块已播种的<FIELD>/一座石屋，你获得3<FOOD>。"
     },
     "G159_NurseMaid": {
       "name": "保姆",
@@ -11463,7 +11463,7 @@
     },
     "G160_FieldAgent": {
       "name": "田地代理人",
-      "description": "每当你开垦至少1块田地后，你可以支付2<FOOD>。若你如此做，你可以选择获得1<GRAIN>、1<VEGETABLE>或一次__播种__行动。"
+      "description": "每当你开垦至少1块<FIELD>后，你可以支付2<FOOD>。若你如此做，你可以选择获得1<GRAIN>、1<VEGETABLE>或一次__播种__行动。"
     },
     "G161_FamilyPhysician": {
       "name": "家庭医生",
@@ -11503,7 +11503,7 @@
     },
     "H086_PigFriend": {
       "name": "猪友",
-      "description": "你立即获得1<WOOD>和1<GRAIN>。你可以在每块有1/2/3<GRAIN>的田地中饲养2/3/4<PIG>。你不能收获有<PIG>的田地。"
+      "description": "你立即获得1<WOOD>和1<GRAIN>。你可以在每块有1/2/3<GRAIN>的<FIELD>中饲养2/3/4<PIG>。你不能收获有<PIG>的<FIELD>。"
     },
     "H087_HouseDecorator": {
       "name": "房屋装潢师",
@@ -11511,19 +11511,19 @@
     },
     "H088_FenceOverseer": {
       "name": "围栏监工",
-      "description": "每轮限一次，你可以支付1<FOOD>，将你在该回合建造的一个畜栏围成1格牧场（遵循围栏建造规则），且无需为围栏支付<WOOD>。"
+      "description": "每轮限一次，你可以支付1<FOOD>，将你在该回合建造的一个<STABLE>围成1格牧场（遵循<FENCE>建造规则），且无需为<FENCE>支付<WOOD>。"
     },
     "H089_StableProvider": {
       "name": "畜栏供应者",
-      "description": "当你打出此卡时，你每有一个1格牧场，便立即选择获得1<GRAIN>或1个畜栏；该畜栏必须立即建造，且无需支付<WOOD>。"
+      "description": "当你打出此卡时，你每有一个1格牧场，便立即选择获得1<GRAIN>或1个<STABLE>；该<STABLE>必须立即建造，且无需支付<WOOD>。"
     },
     "H090_SelfMadeMan": {
       "name": "白手起家者",
-      "description": "若你的房屋恰好有2个房间，立即免费翻修房屋，然后执行一次__开垦田地__行动。"
+      "description": "若你的房屋恰好有2个房间，立即免费翻修房屋，然后开垦1块<FIELD>。"
     },
     "H091_FieldServant": {
       "name": "田间仆役",
-      "description": "一旦你住在石屋中，在每回合开始时，你可以支付2<FOOD>开垦1块田地，该田地预先种有1<VEGETABLE>（而非2个）。"
+      "description": "一旦你住在石屋中，在每回合开始时，你可以支付2<FOOD>开垦1块<FIELD>，该<FIELD>预先种有1<VEGETABLE>（而非2个）。"
     },
     "H092_SchoolDropout": {
       "name": "辍学生",
@@ -11555,7 +11555,7 @@
     },
     "H099_Handyman": {
       "name": "杂工",
-      "description": "须在第10回合或之前打出此卡。计分时，若你供应区中剩余的围栏、畜栏和家庭成员合计为0/1/2/3/4个，你获得5/4/3/2/1<SCORE>。"
+      "description": "须在第10回合或之前打出此卡。计分时，若你供应区中剩余的<FENCE>、<STABLE>和家庭成员合计为0/1/2/3/4个，你获得5/4/3/2/1<SCORE>。"
     },
     "H100_ChoirBoy": {
       "name": "唱诗班男孩",
@@ -11611,7 +11611,7 @@
     },
     "H113_Gardener": {
       "name": "园丁",
-      "description": "每当你从田地收获<VEGETABLE>时，你可以改为从公共供应区拿取<VEGETABLE>。（若你如此做，这些<VEGETABLE>保留在你的田地上。）"
+      "description": "每当你从<FIELD>收获<VEGETABLE>时，你可以改为从公共供应区拿取<VEGETABLE>。（若你如此做，这些<VEGETABLE>保留在你的<FIELD>上。）"
     },
     "H114_Planter": {
       "name": "种植者",
@@ -11619,11 +11619,11 @@
     },
     "H115_Fieldsman": {
       "name": "田间汉",
-      "description": "每当你在恰好1或2块田地中播种时，在每块新播种的田地中分别额外放置2或1个相应种类的货物。"
+      "description": "每当你在恰好1或2块<FIELD>中播种时，在每块新播种的<FIELD>中分别额外放置2或1个相应种类的货物。"
     },
     "H116_Forester": {
       "name": "林务员",
-      "description": "每当你执行无限制条件的__播种__行动时，你可以像种植<GRAIN>一样，在此卡上种植至多4堆<WOOD>。此卡不视为田地。"
+      "description": "每当你执行无限制条件的__播种__行动时，你可以像种植<GRAIN>一样，在此卡上种植至多4堆<WOOD>。此卡不视为<FIELD>。"
     },
     "H117_WoodDeliveryman": {
       "name": "送木工",
@@ -11635,7 +11635,7 @@
     },
     "H119_FieldForestMaster": {
       "name": "田林大师",
-      "description": "你每有一块田地板块，便立即获得1<WOOD>，并在此卡上放置等量的木材。每当你执行无限制条件的__播种__行动时，你还从此卡上获得1<WOOD>。"
+      "description": "你每有一块<FIELD>板块，便立即获得1<WOOD>，并在此卡上放置等量的木材。每当你执行无限制条件的__播种__行动时，你还从此卡上获得1<WOOD>。"
     },
     "H120_Brickmaker": {
       "name": "制砖工",
@@ -11643,7 +11643,7 @@
     },
     "H121_ClayMixer": {
       "name": "黏土搅拌工",
-      "description": "每当你使用黏土积累行动格时，你额外获得2<CLAY>。"
+      "description": "每当你使用<CLAY>积累行动格时，你额外获得2<CLAY>。"
     },
     "H122_BrickBuilder": {
       "name": "砌砖匠",
@@ -11655,7 +11655,7 @@
     },
     "H124_StoneCarrier": {
       "name": "搬石工",
-      "description": "立即以及每当你使用石料积累行动格时，你额外获得1<STONE>。在__space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|资源市场__行动格上（3+人游戏），你可以花1<FOOD>额外购买1<STONE>。"
+      "description": "立即以及每当你使用<STONE>积累行动格时，你额外获得1<STONE>。在__space:resource-market,resource-market-4,resource-market-56,moor-resource-market-12|资源市场__行动格上（3+人游戏），你可以花1<FOOD>额外购买1<STONE>。"
     },
     "H125_Dockworker": {
       "name": "码头工人",
@@ -11711,7 +11711,7 @@
     },
     "H138_FieldWorker": {
       "name": "田间工人",
-      "description": "当你打出此卡时，你立即获得2<WOOD>。每当其他玩家在一块或多块田地中播种时，你获得1<FOOD>。在3人游戏中，你改为获得1<GRAIN>。"
+      "description": "当你打出此卡时，你立即获得2<WOOD>。每当其他玩家在一块或多块<FIELD>中播种时，你获得1<FOOD>。在3人游戏中，你改为获得1<GRAIN>。"
     },
     "H139_BreadSeller": {
       "name": "面包贩",
@@ -11723,7 +11723,7 @@
     },
     "H141_HarvestHelper": {
       "name": "收获帮手",
-      "description": "在每个常规喂养阶段开始时，你可以将另一位玩家田地上的1<GRAIN>移到你的供应区。作为补偿，该玩家从公共供应区获得2<FOOD>。"
+      "description": "在每个常规喂养阶段开始时，你可以将另一位玩家<FIELD>上的1<GRAIN>移到你的供应区。作为补偿，该玩家从公共供应区获得2<FOOD>。"
     },
     "H142_LandAgent": {
       "name": "土地代理人",
@@ -11751,11 +11751,11 @@
     },
     "H148_SheepHerder": {
       "name": "放羊人",
-      "description": "你可以立即建造恰好1个畜栏，无需支付<WOOD>。你可以在恰好1个未使用的农场格中饲养至多2<SHEEP>。（该格仍视为未使用。）"
+      "description": "你可以立即建造恰好1个<STABLE>，无需支付<WOOD>。你可以在恰好1个未使用的农场格中饲养至多2<SHEEP>。（该格仍视为未使用。）"
     },
     "H149_FoundingFather": {
       "name": "开拓先祖",
-      "description": "每当其他玩家使用__space:traveling-players,traveling-players-56|流浪艺人__积累行动格时，标记你供应区中的1个畜栏。每当你建造或打出一张发展卡时，你可以免费建造1个已标记的畜栏。"
+      "description": "每当其他玩家使用__space:traveling-players,traveling-players-56|流浪艺人__积累行动格时，标记你供应区中的1个<STABLE>。每当你建造或打出一张发展卡时，你可以免费建造1个已标记的<STABLE>。"
     },
     "H150_FieldWarden": {
       "name": "田地看守",
@@ -11803,7 +11803,7 @@
     },
     "H161_Sowman": {
       "name": "播种人",
-      "description": "每当其他玩家使用__space:meeting-place|集会所__行动格时，你可以在恰好一块田地中播种作物。"
+      "description": "每当其他玩家使用__space:meeting-place|集会所__行动格时，你可以在恰好一块<FIELD>中播种作物。"
     },
     "H162_StorehouseClerk": {
       "name": "库房文书",
@@ -11823,7 +11823,7 @@
     },
     "H166_Farmer": {
       "name": "农夫",
-      "description": "下一次你在一次__围栏__行动中建造至少3段围栏时，你还获得1<PIG>。此后每次如此，你改为获得1<CATTLE>而非<PIG>。"
+      "description": "下一次你在一次__围栏__行动中建造至少3段<FENCE>时，你还获得1<PIG>。此后每次如此，你改为获得1<CATTLE>而非<PIG>。"
     },
     "H167_CattleTrader": {
       "name": "牲畜商",
