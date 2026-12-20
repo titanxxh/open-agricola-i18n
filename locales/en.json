@@ -2648,7 +2648,7 @@
     },
     "C013_WoodSlideHammer": {
       "name": "Wood Slide Hammer",
-      "description": "On your first renovation, if you have at least 5 wood rooms, you can renovate to stone directly and you get a discount of 2 <STONE> on the renovation cost."
+      "description": "On your first renovation, if you have at least 5 <WOOD> rooms, you can renovate to stone directly and you get a discount of 2 <STONE> on the renovation cost."
     },
     "C130_OutskirtsDirector": {
       "name": "Outskirts Director",
@@ -3195,7 +3195,7 @@
     },
     "H015_WebSaw": {
       "name": "Web Saw",
-      "description": "Each time you use the __space:farm-expansion|Farm Expansion__ action space, additionally or alternatively, you can build both 1 Wood Room and 1 <STABLE> for a total of 5 <WOOD> and 1 <REED>."
+      "description": "Each time you use the __space:farm-expansion|Farm Expansion__ action space, additionally or alternatively, you can build both 1 <WOOD> Room and 1 <STABLE> for a total of 5 <WOOD> and 1 <REED>."
     },
     "H018_RidingPlow": {
       "name": "Riding Plow",
@@ -3415,7 +3415,7 @@
     },
     "A110_Roughcaster": {
       "name": "Roughcaster",
-      "description": "Each time you build at least 1 clay room or renovate your house from clay to stone, you also get 3 <FOOD>."
+      "description": "Each time you build at least 1 <CLAY> room or renovate your house from clay to stone, you also get 3 <FOOD>."
     },
     "A112_ScytheWorker": {
       "name": "Scythe Worker",
@@ -3459,7 +3459,7 @@
     },
     "A085_Homekeeper": {
       "name": "Homekeeper",
-      "description": "Exactly one clay or stone room in your house can hold an additional person if the room is adjacent to both a field and a pasture."
+      "description": "Exactly one <CLAY> or <STONE> room in your house can hold an additional person if the room is adjacent to both a field and a pasture."
     },
     "A087_Conservator": {
       "name": "Conservator",
@@ -3580,11 +3580,11 @@
     },
     "C087_Mason": {
       "name": "Mason",
-      "description": "Place a stone room on this card. Once you have a stone house with at least 4 rooms, at any time, you can add that room without paying any building resources."
+      "description": "Place a <STONE> room on this card. Once you have a stone house with at least 4 rooms, at any time, you can add that room without paying any building resources."
     },
     "C088_CarpentersApprentice": {
       "name": "Carpenter's Apprentice",
-      "description": "Wood rooms cost you 2 <WOOD> less. Your 3rd and 4th stable each cost you 1 <WOOD> less. Your 13th to 15th fence each cost you nothing."
+      "description": "<WOOD> rooms cost you 2 <WOOD> less. Your 3rd and 4th stable each cost you 1 <WOOD> less. Your 13th to 15th fence each cost you nothing."
     },
     "C093_InnerDistrictsDirector": {
       "name": "Inner Districts Director",
