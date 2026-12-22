@@ -15089,7 +15089,7 @@
     "cardEditionClassic": "旧版",
     "classicDecksLabel": "旧版牌组",
     "classicDeckCount": "{deck} · {occupations} 张职业，{minors} 张次要发展",
-    "classicPoolInsufficient": "旧版牌组 {decks} 无法发满 {players} 人的手牌。需要 {neededOccupations} 张职业、{neededMinors} 张次要发展，符合条件的卡分别有 {eligibleOccupations} 张和 {eligibleMinors} 张。",
+    "classicPoolInsufficient": "牌组 {decks} 无法发满 {players} 人的手牌。需要 {neededOccupations} 张职业、{neededMinors} 张次要发展，符合条件的卡分别有 {eligibleOccupations} 张和 {eligibleMinors} 张。",
     "classicIncompatibleOptions": "旧版对局不能使用沼泽、社区牌组、父母卡或四季扩展。",
     "classicPoolLoading": "正在加载旧版牌组…",
     "classicPoolUnavailable": "无法加载旧版牌组。",
