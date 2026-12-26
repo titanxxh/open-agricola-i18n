@@ -5157,6 +5157,9 @@
     "CFL036_VegetableSeller": {
       "borrow": "Borrow a vegetable for 2 food",
       "repay": "Return borrowed vegetables"
+    },
+    "H042_BeachHuts": {
+      "placeStable": "Place 1 stable between Fishing and Reed Bank"
     }
   },
   "fence": {
