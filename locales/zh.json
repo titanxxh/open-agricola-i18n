@@ -15830,6 +15830,9 @@
     "CFL036_VegetableSeller": {
       "borrow": "借 1 份蔬菜换 2 份食物",
       "repay": "归还借用的蔬菜"
+    },
+    "H042_BeachHuts": {
+      "placeStable": "在捕鱼和芦苇河岸之间放 1 个畜栏"
     }
   },
   "fence": {
