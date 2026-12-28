@@ -5759,7 +5759,7 @@
     },
     "M081_PeatBoat": {
       "name": "泥煤船",
-      "description": "在任何时候：3 <FUEL> <ARROW> 2 <WOOD> 或 2 <CLAY>；4 <FUEL> <ARROW> 2 <REED> 或 2 <STONE>；2 <FUEL> <ARROW> 1 <SHEEP>；3 <FUEL> <ARROW> 1 <FOOD>。你不能只获得一种建筑资源中的1个。"
+      "description": "在任何时候：3 <FUEL> <ARROW> 2 <WOOD> 或 2 <CLAY>；4 <FUEL> <ARROW> 2 <REED> 或 2 <STONE>；2 <FUEL> <ARROW> 1 <GRAIN>；3 <FUEL> <ARROW> 1 <VEGETABLE>。你不能只获得一种建筑资源中的1个。"
     },
     "M082_Firewood": {
       "name": "柴火",
