@@ -4073,7 +4073,7 @@
       "description": "If you have a person on the __space:day-laborer|Day Laborer__ action space, you can use non-accumulating round 1-9 action spaces even if they are occupied."
     },
     "E131_MarketMaster": {
-      "description": "Immediately after each time you place your last person in a round on the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, you can play 1 occupation for an occupation cost of 1 <FOOD>."
+      "description": "Immediately after each time you place your last person in a round on the __space:traveling-players,traveling-players-56|Traveling Players__ accumulation space, you can play 1 occupation for an occupation cost of 1 <FOOD>. In a 3-player game, use the __space:resource-market|Resource Market__ action space instead."
     },
     "E137_FlaxFarmer": {
       "description": "Each time you use the __space:reed-bank|Reed Bank__ accumulation space, you also get 1 <GRAIN>. Each time you use the __space:grain-seeds|Grain Seeds__ action space, you also get 1 <REED>."

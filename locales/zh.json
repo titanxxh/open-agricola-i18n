@@ -10719,7 +10719,7 @@
     },
     "E131_MarketMaster": {
       "name": "营销大师",
-      "description": "每次你使用最后一名家庭成员使用__space:traveling-players,traveling-players-56|流浪艺人__积累行动格后，你可以花费1<FOOD>作为学费来打出1张职业卡。"
+      "description": "每轮将最后一名家庭成员放到__space:traveling-players,traveling-players-56|流浪艺人__积累行动格后，你可以立即支付1<FOOD>作为学费，打出1张职业卡。3人局改为__space:resource-market|资源市场__行动格。"
     },
     "E132_VeggieLover": {
       "name": "素食爱好者",
