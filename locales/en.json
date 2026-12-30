@@ -520,7 +520,12 @@
     "fenceSelectionCostUnavailable": "Cost unavailable",
     "farmFenceHorizontal": "Horizontal fence at row {row}, column {col}",
     "farmFenceVertical": "Vertical fence at row {row}, column {col}",
+    "farmCanalHorizontal": "Horizontal canal at row {row}, column {col}",
+    "farmCanalVertical": "Vertical canal at row {row}, column {col}",
     "interactionFenceConfirm": "Confirm fences",
+    "interactionCanalSelect": "Select canals on the farm and confirm",
+    "interactionCanalSelectSubtitle": "Selected {selected} / Max {max}",
+    "interactionCanalConfirm": "Confirm canals",
     "interactionFenceCancel": "Cancel",
     "interactionAnimalReorg": "Reassign animals on your farm",
     "interactionAnimalReorgConfirm": "Confirm",
@@ -679,6 +684,12 @@
     "roomErrorNotConnected": "New rooms must connect to existing rooms",
     "roomErrorNoResources": "Not enough resources to expand",
     "roomErrorUnknown": "Expansion failed, please retry",
+    "canalErrorNoSelection": "Select at least one canal",
+    "canalErrorTooMany": "Too many canals selected",
+    "canalErrorInvalid": "Selected canal position is invalid",
+    "canalErrorThroughHouse": "A canal cannot run between two rooms",
+    "canalErrorNotConnected": "New canals must connect to the river or to one of your canals",
+    "canalErrorUnknown": "Building canals failed, please retry",
     "stableErrorNoSelection": "Select at least one tile",
     "stableErrorInvalid": "Selected tile is invalid",
     "stableErrorOccupied": "Selected tile is occupied",
@@ -874,7 +885,8 @@
     "costPerUnit": {
       "room": "per room",
       "stable": "per stable",
-      "fence": "per fence"
+      "fence": "per fence",
+      "canal": "per canal"
     },
     "ruleQuantityLimit": "maximum {amount}",
     "ruleUseAvailableBakeAbility": "Choose quantity using an available baking ability",
@@ -1811,6 +1823,14 @@
       "name": "Resource Market",
       "description": "Gain 1 food and 1 stone"
     },
+    "irrigation": {
+      "name": "Irrigation",
+      "description": "Build 1 to 3 canals for 1 wood each, then get 1 clay"
+    },
+    "trenching": {
+      "name": "Trenching",
+      "description": "Build 1 canal for free, then get 2 food"
+    },
     "moor-special-action-apply": {
       "name": "Moor special action",
       "description": "Resolve a Farmers of the Moor special action"
@@ -2020,6 +2040,10 @@
     "fencing": {
       "name": "Fencing",
       "description": "Build fences to form a pasture"
+    },
+    "build-canals": {
+      "name": "Build Canals",
+      "description": "Build canals that connect to the river or to one of your canals"
     },
     "stables": {
       "name": "Stables",
@@ -4331,6 +4355,7 @@
     "effectSowVegetable": "Sow vegetable on {count} field(s)",
     "effectRenovate": "Renovate {from} → {to}",
     "effectFencing": "Build {count} fence(s)",
+    "effectBuildCanals": "Build {count} canal(s)",
     "effectPalisading": "Build {count} wood palisade segment(s)",
     "effectImprovement": "Improve: {improvements}",
     "effectMinorImprovement": "Minor improvement: {improvements}",
@@ -4479,6 +4504,7 @@
     "enableParentCards": "Enable Parent Cards expansion",
     "enableThroughTheSeasons": "Enable Through the Seasons expansion",
     "enableFarmersOfTheMoor": "Enable Farmers of the Moor expansion",
+    "enableIrrigation": "Enable Irrigation expansion",
     "moorBalanceRules": "Moor balance rules",
     "moorBalanceRulesHint": "Apply the optional balance rules to the affected cards.",
     "allowIncompleteFarmersOfTheMoorMinorDeal": "Allow an incomplete Farmers of the Moor minor improvement pool",
@@ -4874,6 +4900,7 @@
     "sandboxVariants": "Variants",
     "sandboxVariantThroughTheSeasons": "Through the Seasons",
     "sandboxVariantFarmersOfTheMoor": "Farmers of the Moor",
+    "sandboxVariantIrrigation": "Irrigation",
     "sandboxAllowIncompleteFarmersOfTheMoorMinorDeal": "Allow incomplete Farmers of the Moor minor pool",
     "sandboxVariantSnakeOpening": "Snake opening",
     "startSandbox": "Start Sandbox",
