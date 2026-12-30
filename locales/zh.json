@@ -1712,7 +1712,10 @@
       "foodCount": "{count} 食物",
       "cards": "{count} 张牌",
       "borrowedVegetables": "待归还蔬菜 {count} 份",
-      "stable": "此卡上有 {count} 个马厩"
+      "stable": "此卡上有 {count} 个马厩",
+      "canal": "{count} 段水渠",
+      "fruit": "{count} 水果",
+      "cider": "{count} 苹果酒"
     },
     "preferences": {
       "autoResolveReactions": "自动结算无需选择的同时机效果",
@@ -1724,7 +1727,9 @@
     "scoringCanals": "水渠",
     "tileFruitTree": "果树，现有 {wood} 木材",
     "interactionOccupiedSpaceEntry": "选择如何使用已占行动格",
-    "interactionDrinkOnSpace": "支付 1 苹果酒，加入{action}"
+    "interactionDrinkOnSpace": "支付 1 苹果酒，加入{action}",
+    "coveredByMill": "{mill}（{player}）",
+    "tileMill": "{mill}，{level} 条水边"
   },
   "moor": {
     "specialActions": {
@@ -1787,7 +1792,8 @@
     "bonusVp": "奖励分",
     "begging": "乞讨",
     "fruit": "水果",
-    "cider": "苹果酒"
+    "cider": "苹果酒",
+    "canal": "水渠"
   },
   "actions": {
     "future-meeples": {
@@ -1821,11 +1827,13 @@
     },
     "fishing": {
       "name": "捕鱼",
-      "description": "获得食物"
+      "description": "获得食物",
+      "coveredDescription": "拿走这里的食物，和/或免费建造 1 段水渠。每回合累积 1 食物。"
     },
     "day-laborer": {
       "name": "打零工",
-      "description": "立即获得 2 食物"
+      "description": "立即获得 2 食物",
+      "coveredDescription": "拿走这里的食物。每回合累积 2 食物。"
     },
     "moor-infirmary": {
       "name": "医务室",
@@ -1837,7 +1845,8 @@
     },
     "irrigation": {
       "name": "灌溉",
-      "description": "建造 1 至 3 段水渠，每段 1 木材；然后获得 1 黏土"
+      "description": "建造 1 至 3 段水渠，每段 1 木材；然后获得 1 黏土",
+      "coveredDescription": "建造最多 4 段水渠，每段 1 木材；然后获得 1 黏土、石材或芦苇。"
     },
     "trenching": {
       "name": "挖渠",
@@ -1850,11 +1859,14 @@
     "meeting-place": {
       "name": "集会所",
       "description": "成为起始玩家并可打出 1 张改良",
-      "rules": "使用此格会立即转移起始玩家标记，但本轮工作顺序不变；新的起始玩家从下一轮开始首先行动。"
+      "rules": "起始玩家标记会立即转移，但本轮工作顺序不变；新的起始玩家从下一轮开始首先行动。",
+      "coveredDescription": "成为起始玩家，和/或打出 1 张次要改良，费用减少 1 建材。"
     },
     "lessons": {
       "name": "课程",
-      "description": "打出 1 张职业（首次免费）"
+      "description": "打出 1 张职业（首次免费）",
+      "coveredDescription": "打出 1 张职业，然后按已打出的职业数获得食物：至少 1/3/5/7 张时为 1/2/3/4 食物。",
+      "occupationFood": "按职业数获得食物"
     },
     "occupation": {
       "name": "打出职业"
@@ -1890,7 +1902,8 @@
     "forest": {
       "name": "森林",
       "description": "每回合累积 3 木材",
-      "soloDescription": "每回合累积 2 木材"
+      "soloDescription": "每回合累积 2 木材",
+      "coveredDescription": "拿走这里的木材，并获得 1 野猪。"
     },
     "copse": {
       "name": "小树林",
@@ -1902,7 +1915,8 @@
     },
     "clay-pit": {
       "name": "黏土坑",
-      "description": "每回合累积 1 黏土"
+      "description": "每回合累积 1 黏土",
+      "coveredDescription": "拿走这里的黏土。每回合累积 2 黏土。"
     },
     "hollow": {
       "name": "低洼地",
@@ -1914,7 +1928,8 @@
     },
     "reed-bank": {
       "name": "芦苇河岸",
-      "description": "每回合累积 1 芦苇"
+      "description": "每回合累积 1 芦苇",
+      "coveredDescription": "拿走这里的货物。每回合累积 1 木材和 1 芦苇。"
     },
     "traveling-players": {
       "name": "流浪艺人",
@@ -1930,7 +1945,8 @@
     },
     "grain-seeds": {
       "name": "谷物种子",
-      "description": "立即获得 1 谷物"
+      "description": "立即获得 1 谷物",
+      "coveredDescription": "获得 1 谷物，然后可以播种谷物。"
     },
     "vegetable-seeds": {
       "name": "蔬菜种子",
@@ -2023,7 +2039,9 @@
     },
     "farmland": {
       "name": "农田",
-      "description": "开垦 1 块田地"
+      "description": "开垦 1 块田地",
+      "coveredDescription": "开垦 1 块田地；或支付 2 食物，开垦恰好 2 块田地。",
+      "plowTwo": "支付 2 食物，开垦 2 块田地"
     },
     "cultivation": {
       "name": "耕作",
@@ -2340,12 +2358,14 @@
     },
     "fruit-seeds": {
       "name": "水果种子",
-      "description": "获得 1 水果或 1 苹果酒"
+      "description": "获得 1 水果或 1 苹果酒",
+      "coveredDescription": "获得 1 水果和 1 苹果酒。"
     },
     "fruit-utilization": {
       "name": "水果利用",
       "description": "种植果树，和/或用带烹饪符号的改良将水果酿成苹果酒",
-      "rules": "将水果酿成苹果酒需要带烹饪符号的改良，例如火炉。"
+      "rules": "将水果酿成苹果酒需要带烹饪符号的改良，例如火炉。",
+      "coveredDescription": "任意组合：打出 1 张次要改良；种植果树，每棵 1 水果；用带烹饪符号的改良将水果酿成苹果酒。"
     },
     "plant-fruit-trees": {
       "name": "种植果树",
@@ -2358,6 +2378,10 @@
     "press-fruit": {
       "name": "酿造苹果酒",
       "description": "将任意数量的水果换成等量苹果酒。需要带烹饪符号的改良"
+    },
+    "irrigation-mill-place": {
+      "name": "放置磨坊",
+      "description": "将磨坊放在与水相邻的农场空地"
     }
   },
   "improvements": {
@@ -2488,6 +2512,74 @@
     "Major_Well2": {
       "name": "井",
       "description": "[在接下来的5个回合格上各放置1 <FOOD>。在这些回合开始时，领取该<FOOD>。]"
+    },
+    "Major_Irrigation_BrineMill": {
+      "name": "盐水磨坊",
+      "description": "__捕鱼__（所有玩家）：拿走这里的<FOOD>，和/或免费建造 1 段水渠。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 段水渠。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_GrainMill": {
+      "name": "谷物磨坊",
+      "description": "__谷物种子__（所有玩家）：获得 1 <GRAIN>，然后可以播种<GRAIN>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <GRAIN>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_CommonMill": {
+      "name": "公共磨坊",
+      "description": "__打零工__（所有玩家）：拿走这里的<FOOD>。此格每回合累积 2 <FOOD>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <GRAIN>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_PugMill": {
+      "name": "练泥磨坊",
+      "description": "__黏土坑__（所有玩家）：拿走这里的<CLAY>。此格每回合累积 2 <CLAY>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <CLAY>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_WoodMill": {
+      "name": "木材磨坊",
+      "description": "__森林__（所有玩家）：拿走这里的<WOOD>，并获得 1 <PIG>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <PIG>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_FiberMill": {
+      "name": "纤维磨坊",
+      "description": "__芦苇河岸__（所有玩家）：拿走这里的货物。此格每回合累积 1 <WOOD> 和 1 <REED>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <REED>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_CouncilMill": {
+      "name": "议会磨坊",
+      "description": "__集会所__（所有玩家）：成为起始玩家，和/或打出 1 张次要改良，费用减少 1 建材。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <REED>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_FurrowMill": {
+      "name": "犁沟磨坊",
+      "description": "__农田__（所有玩家）：开垦 1 块<FIELD>；或支付 2 <FOOD>，开垦恰好 2 块<FIELD>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <VEGETABLE>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_GuildMill": {
+      "name": "行会磨坊",
+      "description": "__课程__（所有玩家）：打出 1 张职业，然后按已打出的职业数（至少 1/3/5/7 张）获得 1/2/3/4 <FOOD>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <CLAY>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_OrchardMill": {
+      "name": "果园磨坊",
+      "description": "__水果利用__（所有玩家）：任意组合：打出 1 张次要改良；种植果树，每棵 1 <FRUIT>；用带烹饪符号的改良将<FRUIT>酿成<CIDER>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <FRUIT>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_CiderMill": {
+      "name": "苹果酒磨坊",
+      "description": "__水果种子__（所有玩家）：获得 1 <FRUIT> 和 1 <CIDER>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 <CIDER>。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_DrainageMill": {
+      "name": "排水磨坊",
+      "description": "__灌溉__（所有玩家）：建造最多 4 段水渠，每段 1 <WOOD>；然后获得 1 <CLAY>、<STONE> 或 <REED>。\n建造时，以及其他玩家每次使用该格后，若此处为空：1/2/3/4 条水边放 1/2/2/3 <FOOD>，3 或 4 条另加 1 段水渠。收获时取走。\n2/4 条水边 <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "水边的空地"
+    },
+    "Major_Irrigation_FoodPress": {
+      "name": "食物压榨机",
+      "description": "[随时]\n<GRAIN> <ARROW> 2<FOOD>      <VEGETABLE> <ARROW> 2<FOOD>      <FRUIT> <ARROW> 2<FOOD>\n[收获]\n<FRUIT> <ARROW-1X> <CIDER>"
+    },
+    "Major_Irrigation_FermentationVat": {
+      "name": "发酵桶",
+      "description": "[随时]\n<GRAIN> <ARROW> 2<FOOD>      <VEGETABLE> <ARROW> 3<FOOD>      <FRUIT> <ARROW> 3<FOOD>\n[收获]\n<FRUIT> <ARROW-1X> <CIDER>"
     }
   },
   "minorImprovements": {
