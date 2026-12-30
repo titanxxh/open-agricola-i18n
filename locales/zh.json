@@ -980,6 +980,7 @@
     "harvestHeatingTitle": "供暖",
     "harvestHeatingSubtitle": "{player} 需要 {count} 燃料",
     "harvestHeatingFuelUsed": "支付燃料",
+    "harvestHeatingSourcePayment": "从{source}支付{resource}",
     "harvestHeatingConfirm": "确认供暖",
     "heldWorkerOnCard": "工人寄存在卡上",
     "interactionExchangeChoice": "选择兑换",
@@ -1715,7 +1716,8 @@
       "stable": "此卡上有 {count} 个马厩",
       "canal": "{count} 段水渠",
       "fruit": "{count} 水果",
-      "cider": "{count} 苹果酒"
+      "cider": "{count} 苹果酒",
+      "fuel": "{count} 燃料"
     },
     "preferences": {
       "autoResolveReactions": "自动结算无需选择的同时机效果",
@@ -2424,6 +2426,10 @@
     "Major_Basket": {
       "name": "芦苇工坊",
       "description": "[收获]\n<REED> <ARROW-1X> 3<FOOD>\n[计分]\n2/4/5<REED> <ARROW-1X> 1/2/3<SCORE>"
+    },
+    "Major_Moor_BiogasPlant": {
+      "name": "沼气站",
+      "description": "你可以随时用1<GRAIN> 兑换2<FUEL>。将<GRAIN> 归还公共供应，并将<FUEL> 放在此牌上。\n丰收时，你可以移除此牌上任意数量的<FUEL>，用来给你的房屋供暖。\n游戏结束时，此牌上有3/5/7<FUEL> 时，你获得1/2/3<SCORE>。"
     },
     "Major_Moor_HorseSlaughterhouse1": {
       "name": "马屠宰场",
@@ -15624,6 +15630,7 @@
     "harvestFeedConvert": "{player} 使用 {source}：{cost} → {food}",
     "harvestFeedDetail": "{player} 喂养 {resources}",
     "harvestHeatingDetail": "{player} 供暖：支付 {fuelUsed}/{required} 燃料，转换 {woodToFuel} 木材，生病工人 {sickWorkers}",
+    "harvestHeatingWithCardFuel": "{player} 供暖：支付 {fuelUsed}/{required} 燃料（其中 {cardFuelUsed} 由卡牌提供），转换 {woodToFuel} 木材，生病工人 {sickWorkers}",
     "harvestHeatingWaived": "{player} 供暖：{season}豁免 {waived} 燃料需求（原需 {normalRequired}）",
     "harvestBreedDetail": "{player} 繁殖 {resources}",
     "animalBred": "{player} 新生 {resources}",
