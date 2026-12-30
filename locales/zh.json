@@ -520,7 +520,12 @@
     "fenceSelectionCostUnavailable": "暂时无法取得费用",
     "farmFenceHorizontal": "第 {row} 行第 {col} 列的横向围栏",
     "farmFenceVertical": "第 {row} 行第 {col} 列的纵向围栏",
+    "farmCanalHorizontal": "第 {row} 行第 {col} 列的横向水渠",
+    "farmCanalVertical": "第 {row} 行第 {col} 列的纵向水渠",
     "interactionFenceConfirm": "确认围栏",
+    "interactionCanalSelect": "在农场选择水渠位置后确认",
+    "interactionCanalSelectSubtitle": "已选 {selected} / 最多 {max}",
+    "interactionCanalConfirm": "确认水渠",
     "interactionFenceCancel": "取消",
     "interactionAnimalReorg": "在农场重新分配动物",
     "interactionAnimalReorgConfirm": "确认",
@@ -679,6 +684,12 @@
     "roomErrorNotConnected": "新房间必须与已有房间相连",
     "roomErrorNoResources": "资源不足，无法扩建",
     "roomErrorUnknown": "扩建失败，请重试",
+    "canalErrorNoSelection": "请至少选择一段水渠",
+    "canalErrorTooMany": "选择的水渠过多",
+    "canalErrorInvalid": "选择的水渠位置无效",
+    "canalErrorThroughHouse": "水渠不能穿过两个房间之间",
+    "canalErrorNotConnected": "新水渠必须与河流或已有水渠相连",
+    "canalErrorUnknown": "建造水渠失败，请重试",
     "stableErrorNoSelection": "请至少选择一个格子",
     "stableErrorInvalid": "选择位置无效",
     "stableErrorOccupied": "选择位置已被占用",
@@ -874,7 +885,8 @@
     "costPerUnit": {
       "room": "每个房间",
       "stable": "每座畜栏",
-      "fence": "每根围栏"
+      "fence": "每根围栏",
+      "canal": "每段水渠"
     },
     "ruleQuantityLimit": "上限{amount}",
     "ruleUseAvailableBakeAbility": "使用可用的烤面包能力，选择数量",
@@ -1811,6 +1823,14 @@
       "name": "资源市场",
       "description": "获得 1 食物和 1 石料"
     },
+    "irrigation": {
+      "name": "灌溉",
+      "description": "建造 1 至 3 段水渠，每段 1 木材；然后获得 1 黏土"
+    },
+    "trenching": {
+      "name": "挖渠",
+      "description": "免费建造 1 段水渠，然后获得 2 食物"
+    },
     "moor-special-action-apply": {
       "name": "沼泽特殊行动",
       "description": "结算沼泽农夫特殊行动"
@@ -2020,6 +2040,10 @@
     "fencing": {
       "name": "围栏",
       "description": "建造围栏圈地"
+    },
+    "build-canals": {
+      "name": "建造水渠",
+      "description": "建造与河流或已有水渠相连的水渠"
     },
     "stables": {
       "name": "畜栏",
@@ -15004,6 +15028,7 @@
     "effectSowVegetable": "播种 {count} 块蔬菜",
     "effectRenovate": "改建：{from} → {to}",
     "effectFencing": "建造 {count} 段围栏",
+    "effectBuildCanals": "建造 {count} 段水渠",
     "effectPalisading": "建造 {count} 段木桩",
     "effectImprovement": "改良：{improvements}",
     "effectMinorImprovement": "小改良：{improvements}",
@@ -15152,6 +15177,7 @@
     "enableParentCards": "启用父母卡扩展",
     "enableThroughTheSeasons": "启用四季扩展",
     "enableFarmersOfTheMoor": "启用沼泽农夫扩展",
+    "enableIrrigation": "启用灌溉扩展",
     "moorBalanceRules": "Moor 平衡规则",
     "moorBalanceRulesHint": "按可选平衡规则调整相关卡牌。",
     "allowIncompleteFarmersOfTheMoorMinorDeal": "允许沼泽农夫小改良池不完整",
@@ -15547,6 +15573,7 @@
     "sandboxVariants": "扩展",
     "sandboxVariantThroughTheSeasons": "四季",
     "sandboxVariantFarmersOfTheMoor": "沼泽农夫",
+    "sandboxVariantIrrigation": "灌溉",
     "sandboxAllowIncompleteFarmersOfTheMoorMinorDeal": "允许沼泽农夫小改良池不完整",
     "sandboxVariantSnakeOpening": "蛇形开局",
     "startSandbox": "开始沙盒测试",
