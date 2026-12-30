@@ -1722,7 +1722,9 @@
     "scoringFruits": "水果",
     "scoringFruitTrees": "果树",
     "scoringCanals": "水渠",
-    "tileFruitTree": "果树，现有 {wood} 木材"
+    "tileFruitTree": "果树，现有 {wood} 木材",
+    "interactionOccupiedSpaceEntry": "选择如何使用已占行动格",
+    "interactionDrinkOnSpace": "支付 1 苹果酒，加入{action}"
   },
   "moor": {
     "specialActions": {
@@ -15139,7 +15141,12 @@
     "partnerFencesBuilt": "{player} 替 {owner} 建了 {count} 段围栏",
     "cardEffectAction": "{card}的效果",
     "effectPlantFruitTrees": "种植 {count} 棵果树",
-    "effectGrowFruitTrees": "果树共生长 {count} 级"
+    "effectGrowFruitTrees": "果树共生长 {count} 级",
+    "drinkWithFriend": "{player} 在「{space}」与 {friend} 共饮 1 苹果酒，各抽 1 张次要发展卡",
+    "drinkAlone": "{player} 在「{space}」饮用 1 苹果酒，抽 1 张次要发展卡",
+    "drinkWithFriendOneCard": "{player} 在「{space}」与 {friend} 共饮 1 苹果酒，抽走最后 1 张次要发展卡",
+    "drinkWithFriendNoCard": "{player} 在「{space}」与 {friend} 共饮 1 苹果酒，次要发展卡已抽完",
+    "drinkAloneNoCard": "{player} 在「{space}」饮用 1 苹果酒，次要发展卡已抽完"
   },
   "platform": {
     "cardEditionLabel": "卡牌版本",
