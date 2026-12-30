@@ -1722,7 +1722,9 @@
     "scoringFruits": "Fruit",
     "scoringFruitTrees": "Fruit Trees",
     "scoringCanals": "Canals",
-    "tileFruitTree": "Fruit tree with {wood} wood"
+    "tileFruitTree": "Fruit tree with {wood} wood",
+    "interactionOccupiedSpaceEntry": "Choose how to use the occupied action space",
+    "interactionDrinkOnSpace": "Pay 1 cider to join at {action}"
   },
   "moor": {
     "specialActions": {
@@ -4466,7 +4468,12 @@
     "partnerFencesBuilt": "{player} builds {count} fences for {owner}",
     "cardEffectAction": "{card} effect",
     "effectPlantFruitTrees": "Plant {count} fruit tree(s)",
-    "effectGrowFruitTrees": "Fruit trees grow by {count} level(s) in total"
+    "effectGrowFruitTrees": "Fruit trees grow by {count} level(s) in total",
+    "drinkWithFriend": "{player} drinks 1 cider with {friend} at {space}. Each draws 1 minor improvement",
+    "drinkAlone": "{player} drinks 1 cider at {space} and draws 1 minor improvement",
+    "drinkWithFriendOneCard": "{player} drinks 1 cider with {friend} at {space} and draws the last minor improvement",
+    "drinkWithFriendNoCard": "{player} drinks 1 cider with {friend} at {space}. No minor improvement is left to draw",
+    "drinkAloneNoCard": "{player} drinks 1 cider at {space}. No minor improvement is left to draw"
   },
   "platform": {
     "cardEditionLabel": "Card edition",
