@@ -980,6 +980,7 @@
     "harvestHeatingTitle": "Heat Home",
     "harvestHeatingSubtitle": "{player} needs {count} fuel",
     "harvestHeatingFuelUsed": "Fuel to pay",
+    "harvestHeatingSourcePayment": "{resource} to pay from {source}",
     "harvestHeatingConfirm": "Confirm heating",
     "heldWorkerOnCard": "Worker on card",
     "interactionExchangeChoice": "Choose exchange",
@@ -1715,7 +1716,8 @@
       "stable": "{count} stable on this card",
       "canal": "{count} canal",
       "fruit": "{count} fruit",
-      "cider": "{count} cider"
+      "cider": "{count} cider",
+      "fuel": "{count} fuel"
     },
     "preferences": {
       "autoResolveReactions": "Resolve same-timing effects that need no choice automatically",
@@ -2424,6 +2426,10 @@
     "Major_Basket": {
       "name": "Basketmaker",
       "description": "[Harvest]\n<REED> <ARROW-1X> 3<FOOD>\n[Scoring]\n2/4/5<REED> <ARROW-1X> 1/2/3<SCORE>"
+    },
+    "Major_Moor_BiogasPlant": {
+      "name": "Biogas Plant",
+      "description": "At any time, you can exchange <GRAIN> for 2 <FUEL>. Return the <GRAIN> to the general supply and put the <FUEL> on this card.\nDuring Harvest, you can remove any number of <FUEL> from this card and use them to heat your House.\nAt the end of the game, you get 1/2/3 <SCORE> for 3/5/7 <FUEL> on this card."
     },
     "Major_Moor_HorseSlaughterhouse1": {
       "name": "Horse Slaughterhouse",
@@ -4454,6 +4460,7 @@
     "harvestFeedConvert": "{player} uses {source}: {cost} → {food}",
     "harvestFeedDetail": "{player} feeds {resources}",
     "harvestHeatingDetail": "{player} heats home: pays {fuelUsed}/{required} fuel, converts {woodToFuel} wood, sick workers {sickWorkers}",
+    "harvestHeatingWithCardFuel": "{player} heats home: pays {fuelUsed}/{required} fuel ({cardFuelUsed} provided by cards), converts {woodToFuel} wood, sick workers {sickWorkers}",
     "harvestHeatingWaived": "{player} heats home: {season} waives {waived} fuel requirement (normally {normalRequired})",
     "harvestBreedDetail": "{player} breeds {resources}",
     "animalBred": "{player} breeds {resources}",
