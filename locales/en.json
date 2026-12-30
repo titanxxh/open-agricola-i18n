@@ -888,7 +888,8 @@
       "room": "per room",
       "stable": "per stable",
       "fence": "per fence",
-      "canal": "per canal"
+      "canal": "per canal",
+      "fruitTree": "per tree"
     },
     "ruleQuantityLimit": "maximum {amount}",
     "ruleUseAvailableBakeAbility": "Choose quantity using an available baking ability",
@@ -1716,7 +1717,12 @@
     "preferences": {
       "autoResolveReactions": "Resolve same-timing effects that need no choice automatically",
       "autoResolveReactionsHint": "Applies to this game only, from the next timing on."
-    }
+    },
+    "interactionFruitUtilizationChoice": "Choose how to use fruit",
+    "scoringFruits": "Fruit",
+    "scoringFruitTrees": "Fruit Trees",
+    "scoringCanals": "Canals",
+    "tileFruitTree": "Fruit tree with {wood} wood"
   },
   "moor": {
     "specialActions": {
@@ -1777,7 +1783,9 @@
     "horse": "Horse",
     "fuel": "Fuel",
     "bonusVp": "Bonus VP",
-    "begging": "Begging"
+    "begging": "Begging",
+    "fruit": "Fruit",
+    "cider": "Cider"
   },
   "actions": {
     "future-meeples": {
@@ -2327,6 +2335,27 @@
     "marketplace": {
       "name": "Marketplace",
       "description": "Transfer goods to or from teammates. For each kind of goods, the giver pays 1 extra of the same kind."
+    },
+    "fruit-seeds": {
+      "name": "Fruit Seeds",
+      "description": "Gain 1 fruit or 1 cider"
+    },
+    "fruit-utilization": {
+      "name": "Fruit Utilization",
+      "description": "Plant fruit trees and/or press fruit into cider with a cooking improvement",
+      "rules": "Pressing fruit into cider needs a cooking improvement, such as a Fireplace."
+    },
+    "plant-fruit-trees": {
+      "name": "Plant Fruit Trees",
+      "description": "Plant fruit trees on empty farmyard spaces for 1 fruit each. The first tree can stand anywhere, every later one must be adjacent to a fruit tree"
+    },
+    "cut-fruit-trees": {
+      "name": "Cut Down Fruit Trees",
+      "description": "Remove whole fruit trees and take all of their wood"
+    },
+    "press-fruit": {
+      "name": "Press Cider",
+      "description": "Exchange any number of fruit for the same number of cider. This needs a cooking improvement"
     }
   },
   "improvements": {
@@ -4435,7 +4464,9 @@
     "partnerRoomsBuiltStone": "{player} builds {count} stone rooms for {owner}",
     "partnerStablesBuilt": "{player} builds {count} stables for {owner}",
     "partnerFencesBuilt": "{player} builds {count} fences for {owner}",
-    "cardEffectAction": "{card} effect"
+    "cardEffectAction": "{card} effect",
+    "effectPlantFruitTrees": "Plant {count} fruit tree(s)",
+    "effectGrowFruitTrees": "Fruit trees grow by {count} level(s) in total"
   },
   "platform": {
     "cardEditionLabel": "Card edition",

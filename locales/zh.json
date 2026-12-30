@@ -888,7 +888,8 @@
       "room": "每个房间",
       "stable": "每座畜栏",
       "fence": "每根围栏",
-      "canal": "每段水渠"
+      "canal": "每段水渠",
+      "fruitTree": "每棵"
     },
     "ruleQuantityLimit": "上限{amount}",
     "ruleUseAvailableBakeAbility": "使用可用的烤面包能力，选择数量",
@@ -1716,7 +1717,12 @@
     "preferences": {
       "autoResolveReactions": "自动结算无需选择的同时机效果",
       "autoResolveReactionsHint": "只影响本局，从下一个时机开始生效。"
-    }
+    },
+    "interactionFruitUtilizationChoice": "选择水果利用方式",
+    "scoringFruits": "水果",
+    "scoringFruitTrees": "果树",
+    "scoringCanals": "水渠",
+    "tileFruitTree": "果树，现有 {wood} 木材"
   },
   "moor": {
     "specialActions": {
@@ -1777,7 +1783,9 @@
     "horse": "马",
     "fuel": "燃料",
     "bonusVp": "奖励分",
-    "begging": "乞讨"
+    "begging": "乞讨",
+    "fruit": "水果",
+    "cider": "苹果酒"
   },
   "actions": {
     "future-meeples": {
@@ -2327,6 +2335,27 @@
     "marketplace": {
       "name": "集市",
       "description": "与队友互相转移货物。每种货物由给出方另付 1 个同种货物。"
+    },
+    "fruit-seeds": {
+      "name": "水果种子",
+      "description": "获得 1 水果或 1 苹果酒"
+    },
+    "fruit-utilization": {
+      "name": "水果利用",
+      "description": "种植果树，和/或用带烹饪符号的改良将水果酿成苹果酒",
+      "rules": "将水果酿成苹果酒需要带烹饪符号的改良，例如火炉。"
+    },
+    "plant-fruit-trees": {
+      "name": "种植果树",
+      "description": "在农场空地种植果树，每棵 1 水果。第一棵可种在任意空地，之后每棵须与已有果树相邻"
+    },
+    "cut-fruit-trees": {
+      "name": "砍伐果树",
+      "description": "移除整棵果树并取走全部木材"
+    },
+    "press-fruit": {
+      "name": "酿造苹果酒",
+      "description": "将任意数量的水果换成等量苹果酒。需要带烹饪符号的改良"
     }
   },
   "improvements": {
@@ -15108,7 +15137,9 @@
     "partnerRoomsBuiltStone": "{player} 替 {owner} 建了 {count} 间石房间",
     "partnerStablesBuilt": "{player} 替 {owner} 建了 {count} 个畜栏",
     "partnerFencesBuilt": "{player} 替 {owner} 建了 {count} 段围栏",
-    "cardEffectAction": "{card}的效果"
+    "cardEffectAction": "{card}的效果",
+    "effectPlantFruitTrees": "种植 {count} 棵果树",
+    "effectGrowFruitTrees": "果树共生长 {count} 级"
   },
   "platform": {
     "cardEditionLabel": "卡牌版本",
