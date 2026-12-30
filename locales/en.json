@@ -1712,7 +1712,10 @@
       "foodCount": "{count} food",
       "cards": "{count} cards",
       "borrowedVegetables": "Vegetables owed: {count}",
-      "stable": "{count} stable on this card"
+      "stable": "{count} stable on this card",
+      "canal": "{count} canal",
+      "fruit": "{count} fruit",
+      "cider": "{count} cider"
     },
     "preferences": {
       "autoResolveReactions": "Resolve same-timing effects that need no choice automatically",
@@ -1724,7 +1727,9 @@
     "scoringCanals": "Canals",
     "tileFruitTree": "Fruit tree with {wood} wood",
     "interactionOccupiedSpaceEntry": "Choose how to use the occupied action space",
-    "interactionDrinkOnSpace": "Pay 1 cider to join at {action}"
+    "interactionDrinkOnSpace": "Pay 1 cider to join at {action}",
+    "coveredByMill": "{mill} ({player})",
+    "tileMill": "{mill}, {level} water sides"
   },
   "moor": {
     "specialActions": {
@@ -1787,7 +1792,8 @@
     "bonusVp": "Bonus VP",
     "begging": "Begging",
     "fruit": "Fruit",
-    "cider": "Cider"
+    "cider": "Cider",
+    "canal": "Canal"
   },
   "actions": {
     "future-meeples": {
@@ -1821,11 +1827,13 @@
     },
     "fishing": {
       "name": "Fishing",
-      "description": "Gain food"
+      "description": "Gain food",
+      "coveredDescription": "Take the food here and/or build 1 canal for free. Accumulates 1 food each round."
     },
     "day-laborer": {
       "name": "Day Laborer",
-      "description": "Gain 2 food"
+      "description": "Gain 2 food",
+      "coveredDescription": "Take the food here. Accumulates 2 food each round."
     },
     "moor-infirmary": {
       "name": "Infirmary",
@@ -1837,7 +1845,8 @@
     },
     "irrigation": {
       "name": "Irrigation",
-      "description": "Build 1 to 3 canals for 1 wood each, then get 1 clay"
+      "description": "Build 1 to 3 canals for 1 wood each, then get 1 clay",
+      "coveredDescription": "Build up to 4 canals for 1 wood each, then get 1 clay, stone or reed."
     },
     "trenching": {
       "name": "Trenching",
@@ -1850,11 +1859,14 @@
     "meeting-place": {
       "name": "Meeting Place",
       "description": "Become start player and optionally play 1 improvement",
-      "rules": "Taking this space moves the Start Player Marker immediately, but the current round work order remains unchanged; the new start player acts first from the next round."
+      "rules": "The Start Player Marker moves immediately, but the current round work order remains unchanged; the new start player acts first from the next round.",
+      "coveredDescription": "Become the starting player and/or play 1 minor improvement for 1 building resource less."
     },
     "lessons": {
       "name": "Lessons",
-      "description": "Play 1 occupation (first is free)"
+      "description": "Play 1 occupation (first is free)",
+      "coveredDescription": "Play 1 occupation, then get 1/2/3/4 food for at least 1/3/5/7 occupations in play.",
+      "occupationFood": "Food for your occupations"
     },
     "occupation": {
       "name": "Play occupation"
@@ -1890,7 +1902,8 @@
     "forest": {
       "name": "Forest",
       "description": "Accumulate 3 wood each round",
-      "soloDescription": "Accumulate 2 wood each round"
+      "soloDescription": "Accumulate 2 wood each round",
+      "coveredDescription": "Take the wood here and get 1 wild boar."
     },
     "copse": {
       "name": "Copse",
@@ -1902,7 +1915,8 @@
     },
     "clay-pit": {
       "name": "Clay Pit",
-      "description": "Accumulate 1 clay each round"
+      "description": "Accumulate 1 clay each round",
+      "coveredDescription": "Take the clay here. Accumulates 2 clay each round."
     },
     "hollow": {
       "name": "Hollow",
@@ -1914,7 +1928,8 @@
     },
     "reed-bank": {
       "name": "Reed Bank",
-      "description": "Accumulate 1 reed each round"
+      "description": "Accumulate 1 reed each round",
+      "coveredDescription": "Take the goods here. Accumulates 1 wood and 1 reed each round."
     },
     "traveling-players": {
       "name": "Traveling Players",
@@ -1930,7 +1945,8 @@
     },
     "grain-seeds": {
       "name": "Grain Seeds",
-      "description": "Gain 1 grain"
+      "description": "Gain 1 grain",
+      "coveredDescription": "Get 1 grain, then you can sow grain."
     },
     "vegetable-seeds": {
       "name": "Vegetable Seeds",
@@ -2023,7 +2039,9 @@
     },
     "farmland": {
       "name": "Farmland",
-      "description": "Plow 1 field"
+      "description": "Plow 1 field",
+      "coveredDescription": "Plow 1 field, or pay 2 food to plow exactly 2 fields.",
+      "plowTwo": "Pay 2 food to plow 2 fields"
     },
     "cultivation": {
       "name": "Cultivation",
@@ -2340,12 +2358,14 @@
     },
     "fruit-seeds": {
       "name": "Fruit Seeds",
-      "description": "Gain 1 fruit or 1 cider"
+      "description": "Gain 1 fruit or 1 cider",
+      "coveredDescription": "Get 1 fruit and 1 cider."
     },
     "fruit-utilization": {
       "name": "Fruit Utilization",
       "description": "Plant fruit trees and/or press fruit into cider with a cooking improvement",
-      "rules": "Pressing fruit into cider needs a cooking improvement, such as a Fireplace."
+      "rules": "Pressing fruit into cider needs a cooking improvement, such as a Fireplace.",
+      "coveredDescription": "In any combination: play 1 minor improvement, plant fruit trees for 1 fruit each, press fruit into cider with a cooking improvement."
     },
     "plant-fruit-trees": {
       "name": "Plant Fruit Trees",
@@ -2358,6 +2378,10 @@
     "press-fruit": {
       "name": "Press Cider",
       "description": "Exchange any number of fruit for the same number of cider. This needs a cooking improvement"
+    },
+    "irrigation-mill-place": {
+      "name": "Place Mill",
+      "description": "Place the mill on an empty farmyard space next to water"
     }
   },
   "improvements": {
@@ -2488,6 +2512,74 @@
     "Major_Well2": {
       "name": "Well",
       "description": "[Put 1 <FOOD> on the 5 next turns. At the start of each turn, collect the <FOOD>]"
+    },
+    "Major_Irrigation_BrineMill": {
+      "name": "Brine Mill",
+      "description": "__Fishing__ (all players): take the <FOOD> there and/or build 1 canal for free.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 canal for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_GrainMill": {
+      "name": "Grain Mill",
+      "description": "__Grain Seeds__ (all players): get 1 <GRAIN> and can then sow <GRAIN>.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <GRAIN> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_CommonMill": {
+      "name": "Common Mill",
+      "description": "__Day Laborer__ (all players): take the <FOOD> there. The space accumulates 2 <FOOD> each round.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <GRAIN> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_PugMill": {
+      "name": "Pug Mill",
+      "description": "__Clay Pit__ (all players): take the <CLAY> there. The space accumulates 2 <CLAY> each round.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <CLAY> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_WoodMill": {
+      "name": "Wood Mill",
+      "description": "__Forest__ (all players): take the <WOOD> there and get 1 <PIG>.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <PIG> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_FiberMill": {
+      "name": "Fiber Mill",
+      "description": "__Reed Bank__ (all players): take the goods there. The space accumulates 1 <WOOD> and 1 <REED> each round.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <REED> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_CouncilMill": {
+      "name": "Council Mill",
+      "description": "__Meeting Place__ (all players): become the starting player and/or play 1 minor improvement for 1 building resource less.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <REED> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_FurrowMill": {
+      "name": "Furrow Mill",
+      "description": "__Farmland__ (all players): plow 1 <FIELD>, or pay 2 <FOOD> to plow exactly 2 <FIELD>.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <VEGETABLE> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_GuildMill": {
+      "name": "Guild Mill",
+      "description": "__Lessons__ (all players): play 1 occupation and then get 1/2/3/4 <FOOD> for at least 1/3/5/7 occupations in play.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <CLAY> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_OrchardMill": {
+      "name": "Orchard Mill",
+      "description": "__Fruit Utilization__ (all players): play 1 minor improvement, plant fruit trees for 1 <FRUIT> each and/or press <FRUIT> into <CIDER> with a cooking improvement.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <FRUIT> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_CiderMill": {
+      "name": "Cider Mill",
+      "description": "__Fruit Seeds__ (all players): get 1 <FRUIT> and 1 <CIDER>.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 <CIDER> for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_DrainageMill": {
+      "name": "Drainage Mill",
+      "description": "__Irrigation__ (all players): build up to 4 canals for 1 <WOOD> each and then get 1 <CLAY>, <STONE> or <REED>.\nWhen built and each time another player goes there, if empty: 1/2/2/3 <FOOD> for 1/2/3/4 water sides, 1 canal for 3 or 4. Take it in the harvest.\n2/4 water sides <ARROW-1X> 1/2 <SCORE>",
+      "prerequisite": "Free space next to water"
+    },
+    "Major_Irrigation_FoodPress": {
+      "name": "Food Press",
+      "description": "[Anytime]\n<GRAIN> <ARROW> 2<FOOD>      <VEGETABLE> <ARROW> 2<FOOD>      <FRUIT> <ARROW> 2<FOOD>\n[Harvest]\n<FRUIT> <ARROW-1X> <CIDER>"
+    },
+    "Major_Irrigation_FermentationVat": {
+      "name": "Fermentation Vat",
+      "description": "[Anytime]\n<GRAIN> <ARROW> 2<FOOD>      <VEGETABLE> <ARROW> 3<FOOD>      <FRUIT> <ARROW> 3<FOOD>\n[Harvest]\n<FRUIT> <ARROW-1X> <CIDER>"
     }
   },
   "minorImprovements": {
