@@ -3547,6 +3547,30 @@
     },
     "M063_PastoralLetter": {
       "description": "You may immediately move the Village Church above the __Well__. From the next round on, you may build the Village Church at its usual cost immediately after a person’s action. During scoring, the Church and Village Church are each worth 1 additional bonus <SCORE> for you."
+    },
+    "W018_FishingWeir": {
+      "description": "Each time you use the __space:fishing|Fishing__ accumulation space, you can also build 1 Canal at no cost."
+    },
+    "W023_HouseBrew": {
+      "description": "Once per Round, when you use the __space:day-laborer|Day Laborer__ action space, you also get 1 <CIDER>."
+    },
+    "W069_WaterCaltrop": {
+      "description": "Each time you take at least 3 <FOOD> from the __space:fishing|Fishing__ accumulation space, you also get 1 <FRUIT>."
+    },
+    "W088_ExpansionDitches": {
+      "description": "Each time you use the __space:grain-seeds,vegetable-seeds|Grain/Vegetable Seeds__ action space, you can pay 1 <FOOD>/2 <FOOD> to build 1 Canal per <FOOD> paid at no additional cost."
+    },
+    "W092_LocalMarket": {
+      "description": "Each time you use the __space:day-laborer|Day Laborer__ action space, you can use this card to exchange any number of Goods as follows:\n<FRUIT> <ARROW> <SHEEP>   <CIDER> <ARROW> <VEGETABLE>\n<CIDER> <ARROW> <PIG>   <FRUIT> & <CIDER> <ARROW> <CATTLE>"
+    },
+    "W094_Cornucopia": {
+      "description": "At the end of the Work Phase of each Round that ends with a Harvest, if you occupy both the __space:day-laborer|Day Laborer__ and the __space:fishing|Fishing__ action space, you get 1 <SCORE> and your choice of 1 <FRUIT> or 1 <GRAIN>."
+    },
+    "W126_SwineFattening": {
+      "description": "Each time after you use the __space:pig-market|Pig Market__ accumulation space, if you then have at least as much <FRUIT> in your supply as you have <PIG> on your Farm, you immediately get 1 <FOOD> per <PIG> that you have."
+    },
+    "W128_IrrigationContract": {
+      "description": "Each time you use the __space:major-improvement|Major Improvement__ action space to play a Minor Improvement, you immediately get 1 <FOOD> and you can also build 1 Canal at no cost."
     }
   },
   "occupations": {
