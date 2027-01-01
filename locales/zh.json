@@ -524,6 +524,8 @@
     "farmCanalVertical": "第 {row} 行第 {col} 列的纵向水渠",
     "interactionFenceConfirm": "确认围栏",
     "interactionCanalSelect": "在农场选择水渠位置后确认",
+    "interactionCanalRemoveSelect": "选择要移走的水渠后确认",
+    "interactionCanalReplaceSelect": "为移走的水渠选择新位置后确认",
     "interactionCanalSelectSubtitle": "已选 {selected} / 最多 {max}",
     "interactionCanalConfirm": "确认水渠",
     "interactionFenceCancel": "取消",
@@ -690,6 +692,7 @@
     "canalErrorInvalid": "选择的水渠位置无效",
     "canalErrorThroughHouse": "水渠不能穿过两个房间之间",
     "canalErrorNotConnected": "新水渠必须与河流或已有水渠相连",
+    "canalErrorMillDry": "每座磨坊都必须与水相邻",
     "canalErrorUnknown": "建造水渠失败，请重试",
     "stableErrorNoSelection": "请至少选择一个格子",
     "stableErrorInvalid": "选择位置无效",
@@ -1484,6 +1487,7 @@
       "cardSwapped": "卡牌交换：{from} -> {to}",
       "cardReturned": "卡牌归还：{card}",
       "cardPledged": "改良典当：{card}",
+      "cardRevealed": "翻开卡牌：{card}",
       "fencesUpdated": "农场围栏已更新"
     },
     "wechatCommunity": {
@@ -2077,6 +2081,10 @@
       "name": "建造水渠",
       "description": "建造与河流或已有水渠相连的水渠"
     },
+    "reroute-canals": {
+      "name": "移走水渠",
+      "description": "从农场移走水渠。之后的水渠必须与河流相连，磨坊必须与水相邻"
+    },
     "stables": {
       "name": "畜栏",
       "description": "建造 1 个畜栏"
@@ -2376,6 +2384,10 @@
     "cut-fruit-trees": {
       "name": "砍伐果树",
       "description": "移除整棵果树并取走全部木材"
+    },
+    "grow-fruit-trees": {
+      "name": "培育果树",
+      "description": "选择立即生长的果树。超过最高等级的果树改为结出 1 水果"
     },
     "press-fruit": {
       "name": "酿造苹果酒",
@@ -15682,6 +15694,8 @@
     "effectRenovate": "改建：{from} → {to}",
     "effectFencing": "建造 {count} 段围栏",
     "effectBuildCanals": "建造 {count} 段水渠",
+    "effectRemoveCanals": "移走 {count} 段水渠",
+    "effectMoveCanals": "重新铺设 {count} 段水渠",
     "effectPalisading": "建造 {count} 段木桩",
     "effectImprovement": "改良：{improvements}",
     "effectMinorImprovement": "小改良：{improvements}",
@@ -15704,6 +15718,8 @@
     "cardPledged": "{player} 用 {sourceCardId} 典当了 {cardId}",
     "cardDestroyed": "{player} 移除 {cardId}",
     "cardPassed": "{fromPlayer} 将 {cardId} 传给 {toPlayer}",
+    "cardRevealedAndKept": "{player} 翻开 {cardId}，放到 {sourceCardId} 下方",
+    "cardRevealedAndDiscarded": "{player} 翻开并弃掉 {cardId}",
     "farmCropAdded": "{player} 添加 {crops}",
     "farmCropRemoved": "{player} 移除 {crops}",
     "farmFenceConsumed": "{player} 消耗 {count} 根栅栏",

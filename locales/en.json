@@ -524,6 +524,8 @@
     "farmCanalVertical": "Vertical canal at row {row}, column {col}",
     "interactionFenceConfirm": "Confirm fences",
     "interactionCanalSelect": "Select canals on the farm and confirm",
+    "interactionCanalRemoveSelect": "Select the canals to take away and confirm",
+    "interactionCanalReplaceSelect": "Select new places for the canals you took away and confirm",
     "interactionCanalSelectSubtitle": "Selected {selected} / Max {max}",
     "interactionCanalConfirm": "Confirm canals",
     "interactionFenceCancel": "Cancel",
@@ -690,6 +692,7 @@
     "canalErrorInvalid": "Selected canal position is invalid",
     "canalErrorThroughHouse": "A canal cannot run between two rooms",
     "canalErrorNotConnected": "New canals must connect to the river or to one of your canals",
+    "canalErrorMillDry": "Each of your mills must have access to water",
     "canalErrorUnknown": "Building canals failed, please retry",
     "stableErrorNoSelection": "Select at least one tile",
     "stableErrorInvalid": "Selected tile is invalid",
@@ -1484,6 +1487,7 @@
       "cardSwapped": "Card swapped: {from} -> {to}",
       "cardReturned": "Card returned: {card}",
       "cardPledged": "Improvement pledged: {card}",
+      "cardRevealed": "Card revealed: {card}",
       "fencesUpdated": "Farm fences updated"
     },
     "wechatCommunity": {
@@ -2077,6 +2081,10 @@
       "name": "Build Canals",
       "description": "Build canals that connect to the river or to one of your canals"
     },
+    "reroute-canals": {
+      "name": "Take Away Canals",
+      "description": "Take canals from your farmyard. The canals you have afterwards must connect to the river, and your mills must have access to water"
+    },
     "stables": {
       "name": "Stables",
       "description": "Build 1 stable"
@@ -2376,6 +2384,10 @@
     "cut-fruit-trees": {
       "name": "Cut Down Fruit Trees",
       "description": "Remove whole fruit trees and take all of their wood"
+    },
+    "grow-fruit-trees": {
+      "name": "Grow Fruit Trees",
+      "description": "Select fruit trees that grow at once. A tree that grows beyond its last level yields 1 fruit instead"
     },
     "press-fruit": {
       "name": "Press Cider",
@@ -4512,6 +4524,8 @@
     "effectRenovate": "Renovate {from} → {to}",
     "effectFencing": "Build {count} fence(s)",
     "effectBuildCanals": "Build {count} canal(s)",
+    "effectRemoveCanals": "Take away {count} canal(s)",
+    "effectMoveCanals": "Move {count} canal(s)",
     "effectPalisading": "Build {count} wood palisade segment(s)",
     "effectImprovement": "Improve: {improvements}",
     "effectMinorImprovement": "Minor improvement: {improvements}",
@@ -4534,6 +4548,8 @@
     "cardPledged": "{player} pledges {cardId} with {sourceCardId}",
     "cardDestroyed": "{player} removes {cardId}",
     "cardPassed": "{fromPlayer} passes {cardId} to {toPlayer}",
+    "cardRevealedAndKept": "{player} reveals {cardId} and places it under {sourceCardId}",
+    "cardRevealedAndDiscarded": "{player} reveals and discards {cardId}",
     "farmCropAdded": "{player} adds {crops}",
     "farmCropRemoved": "{player} removes {crops}",
     "farmFenceConsumed": "{player} spends {count} fence(s)",
